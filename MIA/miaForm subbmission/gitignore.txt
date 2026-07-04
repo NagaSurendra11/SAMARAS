@@ -1,0 +1,4 @@
+node_modules/
+.env
+.xray_dynamic_exec_key
+api_calls.json

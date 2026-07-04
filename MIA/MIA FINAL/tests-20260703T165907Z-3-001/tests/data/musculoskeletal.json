@@ -1,0 +1,336 @@
+{
+    "section":  "Musculoskeletal",
+    "cases":  [
+                  {
+                      "caseNum":  1,
+                      "name":  "Back Pain",
+                      "conditionLabel":  "Back Pain (Myalgia of the Back)",
+                      "scopeAttr":  "data-back-pain-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Advil",
+                                   "select":  "Advil"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "2",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "200",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "tramadol",
+                                   "select":  "tramadol"
+                               },
+                      "med3":  {
+                                   "search":  "acetaminophen",
+                                   "select":  "acetaminophen"
+                               },
+                      "observeBelow":  "Bone Fracture",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  2,
+                      "name":  "Bone Fracture",
+                      "conditionLabel":  "Bone Fracture",
+                      "scopeAttr":  "data-bone-fracture-scope",
+                      "fractureLocation":  "left ankle",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "celecoxib",
+                                   "select":  "celecoxib"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "3",
+                                        "year":  "2025"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "50",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "oxycodone",
+                                   "select":  "oxycodone"
+                               },
+                      "med3":  {
+                                   "search":  "Lidocaine Pain Relief",
+                                   "select":  "Lidocaine Pain Relief"
+                               },
+                      "observeBelow":  "Chronic Pain",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  3,
+                      "name":  "Chronic Pain",
+                      "conditionLabel":  "Chronic Pain",
+                      "scopeAttr":  "data-chronic-pain-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "pregabalin",
+                                   "select":  "pregabalin"
+                               },
+                      "startDate":  {
+                                        "month":  "April",
+                                        "day":  "7",
+                                        "year":  "2025"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "25",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "duloxetine",
+                                   "select":  "duloxetine"
+                               },
+                      "med3":  {
+                                   "search":  "meloxicam",
+                                   "select":  "meloxicam"
+                               },
+                      "observeBelow":  "Fibromyalgia",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  4,
+                      "name":  "Fibromyalgia",
+                      "conditionLabel":  "Fibromyalgia",
+                      "scopeAttr":  "data-fibromyalgia-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "milnacipran",
+                                   "select":  "milnacipran"
+                               },
+                      "startDate":  {
+                                        "month":  "January",
+                                        "day":  "5",
+                                        "year":  "2023"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "25",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "baclofen",
+                                   "select":  "baclofen"
+                               },
+                      "med3":  {
+                                   "search":  "nortriptyline",
+                                   "select":  "nortriptyline"
+                               },
+                      "observeBelow":  "Gout",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  5,
+                      "name":  "Gout",
+                      "conditionLabel":  "Gout",
+                      "scopeAttr":  "data-gout-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "milnacipran",
+                                   "select":  "milnacipran"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "11",
+                                        "year":  "2021"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "40",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "probenecid",
+                                   "select":  "probenecid"
+                               },
+                      "med3":  {
+                                   "search":  "colchicine",
+                                   "select":  "colchicine"
+                               },
+                      "observeBelow":  "Osteoarthritis",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  6,
+                      "name":  "Osteoarthritis",
+                      "conditionLabel":  "Osteoarthritis",
+                      "scopeAttr":  "data-osteoarthritis-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "piroxicam",
+                                   "select":  "piroxicam"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "11",
+                                        "year":  "2023"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "10",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "etodolac",
+                                   "select":  "etodolac"
+                               },
+                      "med3":  {
+                                   "search":  "duloxetine",
+                                   "select":  "duloxetine"
+                               },
+                      "observeBelow":  "Osteoporosis",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  7,
+                      "name":  "Osteoporosis",
+                      "conditionLabel":  "Osteoporosis",
+                      "scopeAttr":  "data-osteoporosis-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "raloxifene",
+                                   "select":  "raloxifene"
+                               },
+                      "startDate":  {
+                                        "month":  "April",
+                                        "day":  "7",
+                                        "year":  "2020"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "60",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "ibandronate",
+                                   "select":  "ibandronate"
+                               },
+                      "med3":  {
+                                   "search":  "teriparatide",
+                                   "select":  "teriparatide"
+                               },
+                      "observeBelow":  "Osteopenia",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  8,
+                      "name":  "Osteopenia",
+                      "conditionLabel":  "Osteopenia",
+                      "scopeAttr":  "data-osteopenia-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "alendronate",
+                                   "select":  "alendronate"
+                               },
+                      "startDate":  {
+                                        "month":  "April",
+                                        "day":  "7",
+                                        "year":  "2020"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "5",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "Conexxence",
+                                   "select":  "Conexxence"
+                               },
+                      "med3":  {
+                                   "search":  "zoledronic acid",
+                                   "select":  "zoledronic acid"
+                               },
+                      "observeBelow":  "Rheumatoid Arthritis",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  9,
+                      "name":  "Rheumatoid Arthritis",
+                      "conditionLabel":  "Rheumatoid Arthritis",
+                      "scopeAttr":  "data-rheumatoid-arthritis-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "hydroxychloroquine",
+                                   "select":  "hydroxychloroquine"
+                               },
+                      "startDate":  {
+                                        "month":  "April",
+                                        "day":  "7",
+                                        "year":  "2020"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "200",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "Orencia",
+                                   "select":  "Orencia"
+                               },
+                      "med3":  {
+                                   "search":  "Cimzia Starter Kit",
+                                   "select":  "Cimzia Starter Kit"
+                               },
+                      "navigateNext":  true,
+                      "nextSectionLabel":  "Neurological/Psychological",
+                      "nextSectionKeywords":  [
+                                                  "neurological",
+                                                  "psychological",
+                                                  "neuro"
+                                              ],
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  }
+              ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "mia-automation",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:consent": "playwright test tests/consent/",
+    "test:smoke": "playwright test --grep @smoke",
+    "generate:allure": "allure generate reports/allure-results -o reports/allure-html --clean",
+    "report:allure": "allure open reports/allure-html",
+    "report": "allure serve reports/allure-results"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.0",
+    "allure-commandline": "^2.29.0",
+    "allure-playwright": "^3.0.0",
+    "dotenv": "^16.6.1"
+  }
+}

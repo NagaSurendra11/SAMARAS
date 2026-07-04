@@ -1,0 +1,17 @@
+{
+  "login.spec.js":                       { "execKey": "PIA-396" },
+  "dashboardValidation.spec.js":         { "execKey": "PIA-271" },
+  "test_pia_chat.spec.js":               { "execKey": "PIA-XXX" },
+  "test_pia_clinical_questions.spec.js": { "execKey": "PIA-XXX" },
+  "study_creation.spec.js":              { "execKey": "PIA-XXX" },
+  "studies_fields_validation.spec.js":   { "execKey": "PIA-XXX" },
+  "publish_draft_validation.spec.js":    { "execKey": "PIA-XXX" },
+  "test_in_chat_before_publish.spec.js": { "execKey": "PIA-XXX" },
+  "test_in_chat_after_publish.spec.js":  { "execKey": "PIA-XXX" },
+  "document_upload_processing.spec.js":  { "execKey": null },
+  "test_pia_sample.spec.js":             { "execKey": null },
+  "audit_log.spec.js":                   { "execKey": null },
+  "add_new_draft.spec.js":               { "execKey": null },
+  "rollback_version.spec.js":            { "execKey": null },
+  "delete_study.spec.js":               { "execKey": null }
+}

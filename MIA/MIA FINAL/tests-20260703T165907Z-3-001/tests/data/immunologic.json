@@ -1,0 +1,121 @@
+{
+    "section":  "Immunologic/Autoimmune",
+    "cases":  [
+                  {
+                      "caseNum":  1,
+                      "name":  "HIV/AIDS",
+                      "conditionLabel":  "HIV/AIDS",
+                      "scopeAttr":  "data-hiv-aids-scope",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "no",
+                      "step4aAnswer":  "yes",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "tenofovir disoproxil fumarate",
+                                   "select":  "tenofovir disoproxil fumarate"
+                               },
+                      "startDate":  {
+                                        "month":  "May",
+                                        "day":  "7",
+                                        "year":  "2023"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "300",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "emtricitabine",
+                                   "select":  "emtricitabine"
+                               },
+                      "med3":  {
+                                   "search":  "ritonavir",
+                                   "select":  "ritonavir"
+                               },
+                      "observeBelow":  "Lupus",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  2,
+                      "name":  "Lupus",
+                      "conditionLabel":  "Lupus",
+                      "scopeAttr":  "data-lupus-scope",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "no",
+                      "step4aAnswer":  "yes",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "hydroxychloroquine",
+                                   "select":  "hydroxychloroquine"
+                               },
+                      "startDate":  {
+                                        "month":  "May",
+                                        "day":  "7",
+                                        "year":  "2023"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "200",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "prednisone",
+                                   "select":  "prednisone"
+                               },
+                      "med3":  {
+                                   "search":  "mycophenolate mofetil",
+                                   "select":  "mycophenolate mofetil"
+                               },
+                      "observeBelow":  "Graves",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  3,
+                      "name":  "Graves",
+                      "conditionLabel":  "Graves",
+                      "scopeAttr":  "data-graves-scope",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "no",
+                      "step4aAnswer":  "yes",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "methimazole",
+                                   "select":  "methimazole"
+                               },
+                      "startDate":  {
+                                        "month":  "April",
+                                        "day":  "11",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "5",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "propylthiouracil",
+                                   "select":  "propylthiouracil"
+                               },
+                      "med3":  {
+                                   "search":  "carbimazole (bulk)",
+                                   "select":  "carbimazole (bulk)"
+                               },
+                      "navigateNext":  true,
+                      "nextSectionLabel":  "Allergies",
+                      "nextSectionKeywords":  [
+                                                  "allergies",
+                                                  "allergy"
+                                              ],
+                      "step5Answer":  null
+                  }
+              ]
+}

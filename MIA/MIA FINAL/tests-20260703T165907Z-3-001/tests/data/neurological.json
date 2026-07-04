@@ -1,0 +1,839 @@
+{
+    "section":  "Neurological/Psychological",
+    "cases":  [
+                  {
+                      "caseNum":  1,
+                      "name":  "Alzheimer",
+                      "conditionLabel":  "Alzheimer",
+                      "scopeAttr":  "data-alzheimers-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "donepezil",
+                                   "select":  "donepezil"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "8",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "5",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "memantine",
+                                   "select":  "memantine"
+                               },
+                      "med3":  {
+                                   "search":  "rivastigmine tartrate",
+                                   "select":  "rivastigmine tartrate"
+                               },
+                      "observeBelow":  "Attention Deficit Disorder",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  2,
+                      "name":  "Attention Deficit Disorder",
+                      "conditionLabel":  "Attention Deficit Disorder (ADHD)",
+                      "scopeAttr":  "data-adhd-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "atomoxetine",
+                                   "select":  "atomoxetine"
+                               },
+                      "startDate":  {
+                                        "month":  "April",
+                                        "day":  "9",
+                                        "year":  "2020"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "10",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "guanfacine",
+                                   "select":  "guanfacine"
+                               },
+                      "med3":  {
+                                   "search":  "dexmethylphenidate",
+                                   "select":  "dexmethylphenidate"
+                               },
+                      "observeBelow":  "Dementia",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  3,
+                      "name":  "Dementia",
+                      "conditionLabel":  "Dementia",
+                      "scopeAttr":  "data-dementia-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "galantamine",
+                                   "select":  "galantamine"
+                               },
+                      "startDate":  {
+                                        "month":  "April",
+                                        "day":  "12",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "4",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "Nuplazid",
+                                   "select":  "Nuplazid"
+                               },
+                      "med3":  {
+                                   "search":  "Rexulti",
+                                   "select":  "Rexulti"
+                               },
+                      "observeBelow":  "Generalized Anxiety (diagnosed)",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  4,
+                      "name":  "Generalized Anxiety",
+                      "conditionLabel":  "Generalized Anxiety (diagnosed)",
+                      "scopeAttr":  "data-generalized-anxiety-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "buspirone",
+                                   "select":  "buspirone"
+                               },
+                      "startDate":  {
+                                        "month":  "May",
+                                        "day":  "13",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "5",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "duloxetine",
+                                   "select":  "duloxetine"
+                               },
+                      "med3":  {
+                                   "search":  "hydroxyzine HCl",
+                                   "select":  "hydroxyzine HCl"
+                               },
+                      "observeBelow":  "Frequent Anxiety Symptoms (not diagnosed)",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  5,
+                      "name":  "Frequent Anxiety Symptoms",
+                      "conditionLabel":  "Frequent Anxiety Symptoms (not diagnosed)",
+                      "scopeAttr":  "data-frequent-anxiety-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "propranolol",
+                                   "select":  "propranolol"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "10",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "80",
+                      "route":  "Oral",
+                      "frequency":  "As needed",
+                      "med2":  {
+                                   "search":  "pregabalin",
+                                   "select":  "pregabalin"
+                               },
+                      "med3":  {
+                                   "search":  "clonazepam",
+                                   "select":  "clonazepam"
+                               },
+                      "observeBelow":  "Panic Attacks or Anxiety Disorders (diagnosed)",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  6,
+                      "name":  "Panic Attacks",
+                      "conditionLabel":  "Panic Attacks or Anxiety Disorders (diagnosed)",
+                      "scopeAttr":  "data-panic-attacks-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "sertraline",
+                                   "select":  "sertraline"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "11",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "25",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "alprazolam",
+                                   "select":  "alprazolam"
+                               },
+                      "med3":  {
+                                   "search":  "escitalopram oxalate",
+                                   "select":  "escitalopram oxalate"
+                               },
+                      "observeBelow":  "Schizophrenia (diagnosed by a doctor)",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  7,
+                      "name":  "Schizophrenia",
+                      "conditionLabel":  "Schizophrenia (diagnosed by a doctor)",
+                      "scopeAttr":  "data-schizophrenia-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "risperidone",
+                                   "select":  "risperidone"
+                               },
+                      "startDate":  {
+                                        "month":  "April",
+                                        "day":  "12",
+                                        "year":  "2025"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "4",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "olanzapine",
+                                   "select":  "olanzapine"
+                               },
+                      "med3":  {
+                                   "search":  "quetiapine",
+                                   "select":  "quetiapine"
+                               },
+                      "observeBelow":  "Bipolar Disorder (diagnosed)",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  8,
+                      "name":  "Bipolar Disorder",
+                      "conditionLabel":  "Bipolar Disorder (diagnosed)",
+                      "scopeAttr":  "data-bipolar-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "lamotrigine",
+                                   "select":  "lamotrigine"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "9",
+                                        "year":  "2023"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "25",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "lithium carbonate",
+                                   "select":  "lithium carbonate"
+                               },
+                      "med3":  {
+                                   "search":  "valproic acid",
+                                   "select":  "valproic acid"
+                               },
+                      "observeBelow":  "Mania (diagnosed)",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  9,
+                      "name":  "Mania",
+                      "conditionLabel":  "Mania (diagnosed)",
+                      "scopeAttr":  "data-mania-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "aripiprazole",
+                                   "select":  "aripiprazole"
+                               },
+                      "startDate":  {
+                                        "month":  "June",
+                                        "day":  "13",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "5",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "carbamazepine",
+                                   "select":  "carbamazepine"
+                               },
+                      "med3":  {
+                                   "search":  "ziprasidone HCl",
+                                   "select":  "ziprasidone HCl"
+                               },
+                      "observeBelow":  "Stroke",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  10,
+                      "name":  "Stroke",
+                      "conditionLabel":  "Stroke",
+                      "scopeAttr":  "data-stroke-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "clopidogrel",
+                                   "select":  "clopidogrel"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "10",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "75",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "aspirin-dipyridamole",
+                                   "select":  "aspirin-dipyridamole"
+                               },
+                      "med3":  {
+                                   "search":  "warfarin",
+                                   "select":  "warfarin"
+                               },
+                      "observeBelow":  "Transient Depression",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  11,
+                      "name":  "Transient Depression",
+                      "conditionLabel":  "Transient Depression",
+                      "scopeAttr":  "data-transient-depression-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Wellbutrin XL",
+                                   "select":  "Wellbutrin XL"
+                               },
+                      "startDate":  {
+                                        "month":  "May",
+                                        "day":  "13",
+                                        "year":  "2023"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "300",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "Trintellix",
+                                   "select":  "Trintellix"
+                               },
+                      "med3":  {
+                                   "search":  "trazodone",
+                                   "select":  "trazodone"
+                               },
+                      "observeBelow":  "Major Depressive Disorder (diagnosed)",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  12,
+                      "name":  "Major Depressive Disorder",
+                      "conditionLabel":  "Major Depressive Disorder (diagnosed)",
+                      "scopeAttr":  "data-major-depression-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Effexor XR",
+                                   "select":  "Effexor XR"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "10",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "75",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "mirtazapine",
+                                   "select":  "mirtazapine"
+                               },
+                      "med3":  {
+                                   "search":  "fluoxetine",
+                                   "select":  "fluoxetine"
+                               },
+                      "observeBelow":  "Diabetic Neuropathy (nerve damage from diabetes)",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  13,
+                      "name":  "Diabetic Neuropathy",
+                      "conditionLabel":  "Diabetic Neuropathy (nerve damage from diabetes)",
+                      "scopeAttr":  "data-diabetic-neuropathy-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "pregabalin",
+                                   "select":  "pregabalin"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "12",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "25",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "duloxetine",
+                                   "select":  "duloxetine"
+                               },
+                      "med3":  {
+                                   "search":  "gabapentin",
+                                   "select":  "gabapentin"
+                               },
+                      "observeBelow":  "Eating Disorders (any)",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  14,
+                      "name":  "Eating Disorders",
+                      "conditionLabel":  "Eating Disorders (any)",
+                      "scopeAttr":  "data-eating-disorders-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "fluoxetine",
+                                   "select":  "fluoxetine"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "8",
+                                        "year":  "2023"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "10",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "lisdexamfetamine",
+                                   "select":  "lisdexamfetamine"
+                               },
+                      "med3":  {
+                                   "search":  "olanzapine",
+                                   "select":  "olanzapine"
+                               },
+                      "observeBelow":  "Epilepsy",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  15,
+                      "name":  "Epilepsy",
+                      "conditionLabel":  "Epilepsy",
+                      "scopeAttr":  "data-epilepsy-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "levetiracetam",
+                                   "select":  "levetiracetam"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "11",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "500",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "lacosamide",
+                                   "select":  "lacosamide"
+                               },
+                      "med3":  {
+                                   "search":  "topiramate",
+                                   "select":  "topiramate"
+                               },
+                      "observeBelow":  "Seizures",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  16,
+                      "name":  "Seizures",
+                      "conditionLabel":  "Seizures",
+                      "scopeAttr":  "data-seizures-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Trileptal",
+                                   "select":  "Trileptal"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "6",
+                                        "year":  "2021"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "300",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "phenytoin",
+                                   "select":  "phenytoin"
+                               },
+                      "med3":  {
+                                   "search":  "zonisamide",
+                                   "select":  "zonisamide"
+                               },
+                      "observeBelow":  "Headaches",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  17,
+                      "name":  "Headaches",
+                      "conditionLabel":  "Headaches",
+                      "scopeAttr":  "data-headaches-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "sumatriptan succinate",
+                                   "select":  "sumatriptan succinate"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "7",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "25",
+                      "route":  "Oral",
+                      "frequency":  "As needed",
+                      "med2":  {
+                                   "search":  "rizatriptan",
+                                   "select":  "rizatriptan"
+                               },
+                      "med3":  {
+                                   "search":  "naproxen",
+                                   "select":  "naproxen"
+                               },
+                      "observeBelow":  "Migraine",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  18,
+                      "name":  "Migraine",
+                      "conditionLabel":  "Migraine",
+                      "scopeAttr":  "data-migraine-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Ubrelvy",
+                                   "select":  "Ubrelvy"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "6",
+                                        "year":  "2021"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "100",
+                      "route":  "Oral",
+                      "frequency":  "As needed",
+                      "med2":  {
+                                   "search":  "Aimovig Autoinjector",
+                                   "select":  "Aimovig Autoinjector"
+                               },
+                      "med3":  {
+                                   "search":  "Relpax",
+                                   "select":  "Relpax"
+                               },
+                      "observeBelow":  "Multiple Sclerosis",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  19,
+                      "name":  "Multiple Sclerosis",
+                      "conditionLabel":  "Multiple Sclerosis (MS)",
+                      "scopeAttr":  "data-ms-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Tecfidera",
+                                   "select":  "Tecfidera"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "8",
+                                        "year":  "2025"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "240",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "Ocrevus",
+                                   "select":  "Ocrevus"
+                               },
+                      "med3":  {
+                                   "search":  "Avonex",
+                                   "select":  "Avonex"
+                               },
+                      "observeBelow":  "Post Herpetic Neuralgia (nerve damage due to Herpes)",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  20,
+                      "name":  "Post Herpetic Neuralgia",
+                      "conditionLabel":  "Post Herpetic Neuralgia (nerve damage due to Herpes)",
+                      "scopeAttr":  "data-phn-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Lyrica",
+                                   "select":  "Lyrica"
+                               },
+                      "startDate":  {
+                                        "month":  "May",
+                                        "day":  "12",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "25",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "Qutenza",
+                                   "select":  "Qutenza"
+                               },
+                      "med3":  {
+                                   "search":  "duloxetine",
+                                   "select":  "duloxetine"
+                               },
+                      "observeBelow":  "Transient Ischemic Attack",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  21,
+                      "name":  "Transient Ischemic Attack",
+                      "conditionLabel":  "Transient Ischemic Attack (TIA)",
+                      "scopeAttr":  "data-tia-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Plavix",
+                                   "select":  "Plavix"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "9",
+                                        "year":  "2020"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "75",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "Effient",
+                                   "select":  "Effient"
+                               },
+                      "med3":  {
+                                   "search":  "Xarelto",
+                                   "select":  "Xarelto"
+                               },
+                      "observeBelow":  "Post-Traumatic Stress Disorder",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  22,
+                      "name":  "Post-Traumatic Stress Disorder",
+                      "conditionLabel":  "Traumatic Stress Disorder",
+                      "scopeAttr":  "data-ptsd-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "prazosin",
+                                   "select":  "prazosin"
+                               },
+                      "startDate":  {
+                                        "month":  "January",
+                                        "day":  "8",
+                                        "year":  "2025"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "1",
+                      "route":  "Oral",
+                      "frequency":  "At bedtime",
+                      "med2":  {
+                                   "search":  "Paxil",
+                                   "select":  "Paxil"
+                               },
+                      "med3":  {
+                                   "search":  "venlafaxine",
+                                   "select":  "venlafaxine"
+                               },
+                      "observeBelow":  "Insomnia",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  23,
+                      "name":  "Insomnia",
+                      "conditionLabel":  "Insomnia",
+                      "scopeAttr":  "data-insomnia-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Rozerem",
+                                   "select":  "Rozerem"
+                               },
+                      "startDate":  {
+                                        "month":  "April",
+                                        "day":  "11",
+                                        "year":  "2025"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "8",
+                      "route":  "Oral",
+                      "frequency":  "At bedtime",
+                      "med2":  {
+                                   "search":  "Belsomra",
+                                   "select":  "Belsomra"
+                               },
+                      "med3":  {
+                                   "search":  "zaleplon",
+                                   "select":  "zaleplon"
+                               },
+                      "navigateNext":  true,
+                      "nextSectionLabel":  "Dermatologic",
+                      "nextSectionKeywords":  [
+                                                  "dermatologic",
+                                                  "skin",
+                                                  "derm"
+                                              ],
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  }
+              ]
+}

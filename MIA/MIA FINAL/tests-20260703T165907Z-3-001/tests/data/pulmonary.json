@@ -1,0 +1,303 @@
+{
+    "section":  "Pulmonary/Respiratory",
+    "cases":  [
+                  {
+                      "caseNum":  1,
+                      "name":  "Asthma",
+                      "conditionLabel":  "Asthma",
+                      "scopeAttr":  "data-asthma-scope",
+                      "onset":  {
+                                    "month":  "May",
+                                    "day":  "30",
+                                    "year":  "2016"
+                                },
+                      "med1":  {
+                                   "search":  "tiotropium bromide",
+                                   "select":  "tiotropium bromide"
+                               },
+                      "startDate":  {
+                                        "month":  "Feb",
+                                        "day":  "14",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mcg",
+                      "dose":  "18",
+                      "route":  "Other",
+                      "otherRouteText":  "inhl",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "Perforomist",
+                                   "select":  "Perforomist"
+                               },
+                      "med3":  {
+                                   "search":  "montelukast",
+                                   "select":  "montelukast"
+                               },
+                      "observeBelow":  "Bronchitis",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  2,
+                      "name":  "Bronchitis",
+                      "conditionLabel":  "Bronchitis",
+                      "scopeAttr":  "data-bronchitis-scope",
+                      "onset":  {
+                                    "month":  "May",
+                                    "day":  "30",
+                                    "year":  "2016"
+                                },
+                      "med1":  {
+                                   "search":  "azithromycin",
+                                   "select":  "azithromycin"
+                               },
+                      "startDate":  {
+                                        "month":  "Feb",
+                                        "day":  "11",
+                                        "year":  "2021"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "250",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "Guaifenesin DAC",
+                                   "select":  "Guaifenesin DAC"
+                               },
+                      "med3":  {
+                                   "search":  "Pharbetol",
+                                   "select":  "Pharbetol"
+                               },
+                      "observeBelow":  "COPD",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  3,
+                      "name":  "COPD",
+                      "conditionLabel":  "COPD",
+                      "scopeAttr":  "data-copd-scope",
+                      "onset":  {
+                                    "month":  "May",
+                                    "day":  "30",
+                                    "year":  "2016"
+                                },
+                      "med1":  {
+                                   "search":  "tiotropium bromide",
+                                   "select":  "tiotropium bromide"
+                               },
+                      "startDate":  {
+                                        "month":  "Jan",
+                                        "day":  "12",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "mcg",
+                      "dose":  "18",
+                      "route":  "Other",
+                      "otherRouteText":  "inhl",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "roflumilast",
+                                   "select":  "roflumilast"
+                               },
+                      "med3":  {
+                                   "search":  "Serevent Diskus",
+                                   "select":  "Serevent Diskus"
+                               },
+                      "observeBelow":  "Emphysema",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  4,
+                      "name":  "Emphysema",
+                      "conditionLabel":  "Emphysema",
+                      "scopeAttr":  "data-emphysema-scope",
+                      "onset":  {
+                                    "month":  "May",
+                                    "day":  "30",
+                                    "year":  "2016"
+                                },
+                      "med1":  {
+                                   "search":  "Atrovent HFA",
+                                   "select":  "Atrovent HFA"
+                               },
+                      "startDate":  {
+                                        "month":  "Jan",
+                                        "day":  "6",
+                                        "year":  "2023"
+                                    },
+                      "doseUnit":  "Other",
+                      "otherDoseUnitText":  "mcg/actuation",
+                      "dose":  "17",
+                      "route":  "Other",
+                      "otherRouteText":  "inhl",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "Prednisone Intensol",
+                                   "select":  "Prednisone Intensol"
+                               },
+                      "med3":  {
+                                   "search":  "Serevent Diskus",
+                                   "select":  "Serevent Diskus"
+                               },
+                      "observeBelow":  "Pneumonia",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  5,
+                      "name":  "Pneumonia",
+                      "conditionLabel":  "Pneumonia",
+                      "scopeAttr":  "data-pneumonia-scope",
+                      "onset":  {
+                                    "month":  "May",
+                                    "day":  "30",
+                                    "year":  "2016"
+                                },
+                      "med1":  {
+                                   "search":  "levofloxacin",
+                                   "select":  "levofloxacin"
+                               },
+                      "startDate":  {
+                                        "month":  "Feb",
+                                        "day":  "13",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "750",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "NEB200 Nebulizer",
+                                   "select":  "NEB200 Nebulizer"
+                               },
+                      "med3":  {
+                                   "search":  "amoxicillin-pot clavulanate",
+                                   "select":  "amoxicillin-pot clavulanate"
+                               },
+                      "observeBelow":  "Sleep Apnea",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  6,
+                      "name":  "Sleep Apnea",
+                      "conditionLabel":  "Sleep Apnea",
+                      "scopeAttr":  "data-sleepapnea-scope",
+                      "onset":  {
+                                    "month":  "May",
+                                    "day":  "30",
+                                    "year":  "2016"
+                                },
+                      "med1":  {
+                                   "search":  "modafinil",
+                                   "select":  "modafinil"
+                               },
+                      "startDate":  {
+                                        "month":  "Jan",
+                                        "day":  "11",
+                                        "year":  "2020"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "200",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "armodafinil",
+                                   "select":  "armodafinil"
+                               },
+                      "med3":  {
+                                   "search":  "theophylline",
+                                   "select":  "theophylline"
+                               },
+                      "observeBelow":  "Tuberculosis",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  7,
+                      "name":  "Tuberculosis",
+                      "conditionLabel":  "Tuberculosis",
+                      "scopeAttr":  "data-tb-scope",
+                      "onset":  {
+                                    "month":  "May",
+                                    "day":  "30",
+                                    "year":  "2016"
+                                },
+                      "med1":  {
+                                   "search":  "isoniazid",
+                                   "select":  "isoniazid"
+                               },
+                      "startDate":  {
+                                        "month":  "Apr",
+                                        "day":  "5",
+                                        "year":  "2023"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "300",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "rifampin",
+                                   "select":  "rifampin"
+                               },
+                      "med3":  {
+                                   "search":  "pyrazinamide",
+                                   "select":  "pyrazinamide"
+                               },
+                      "observeBelow":  "Pulmonary Embolism",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  8,
+                      "name":  "Pulmonary Embolism",
+                      "conditionLabel":  "Pulmonary Embolism",
+                      "scopeAttr":  "data-pe-scope",
+                      "onset":  {
+                                    "month":  "May",
+                                    "day":  "30",
+                                    "year":  "2016"
+                                },
+                      "med1":  {
+                                   "search":  "Eliquis",
+                                   "select":  "Eliquis"
+                               },
+                      "startDate":  {
+                                        "month":  "Feb",
+                                        "day":  "15",
+                                        "year":  "2017"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "5",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "rivaroxaban",
+                                   "select":  "rivaroxaban"
+                               },
+                      "med3":  {
+                                   "search":  "heparin (porcine)",
+                                   "select":  "heparin (porcine)"
+                               },
+                      "navigateNext":  true,
+                      "nextSectionLabel":  "Cardiovascular",
+                      "nextSectionKeywords":  [
+                                                  "cardiovascular",
+                                                  "cardiac",
+                                                  "heart"
+                                              ],
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  }
+              ]
+}

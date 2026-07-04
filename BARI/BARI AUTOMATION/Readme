@@ -1,0 +1,45 @@
+To run Dormant Files to Validate Every Dormant status . one By one with Manual Cqall Interaction.
+
+# 1️⃣
+
+npx playwright test Tests/Dormant_Status/Domant_Participant_creation.spec.js
+
+# 2️⃣
+
+npx playwright test Tests/Dormant_Status/Dormant_Participant_Creation_For_Voicemail.spec.js
+
+# 3️⃣
+
+npx playwright test Tests/Dormant_Status/Dormant_Status_Appintment_Not_Schaduled.spec.js
+
+# 4️⃣
+
+npx playwright test Tests/Dormant_Status/Dormant_Status_Busy.spec.js
+
+# 5️⃣
+
+npx playwright test Tests/Dormant_Status/Dormant_Status_Not_Answered.spec.js
+
+# 6️⃣
+
+npx playwright test Tests/Dormant_Status/Dormant_Status_Not_Intrested.spec.js
+
+# 7️⃣
+
+npx playwright test Tests/Dormant_Status/Dormant_Status_Not_Qualified.spec.js
+
+# 8️⃣
+
+npx playwright test Tests/Dormant_Status/Dormant_Status_Not_Responded.spec.js
+
+# 9️⃣
+
+npx playwright test Tests/Dormant_Status/Dormant_Status_Not_Verified.spec.Js
+
+# 🔟
+
+npx playwright test Tests/Dormant_Status/Dormant_Status_Voicemail.spec.js
+
+
+
+ npx playwright test tests/Dormant_Status/OnBoard_Participant.spec.js        

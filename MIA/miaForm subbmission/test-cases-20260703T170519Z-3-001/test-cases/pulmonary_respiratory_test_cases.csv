@@ -1,0 +1,121 @@
+Case No,Condition,Step No,Step Description,Action,Input / Test Data,Expected Result
+PL-01,Asthma,1,Click YES for condition,Radio button click,Condition: Asthma | Answer: YES,Asthma sub-section expands with follow-up questions
+PL-01,Asthma,2,Onset Date,Select dropdowns,Month: April | Day: 5 | Year: 2014,Onset date set to April 5 2014
+PL-01,Asthma,3,Still experiencing?,Radio button click,Answer: YES,Radio selected YES
+PL-01,Asthma,4,Diagnosed by provider?,Radio button click,Answer: YES,Radio selected YES
+PL-01,Asthma,5,Currently taking medications?,Radio button click,Answer: YES,Medication entry form appears
+PL-01,Asthma,6,Medication name (currently taking),Type & select autocomplete,Search: albuterol | Select: Albuterol,Albuterol selected from autocomplete list
+PL-01,Asthma,7,Verify Dose auto-populated and Route,Read field + select if needed,Expected Route: Oral,Dose auto-filled; Route = Oral (manual if needed)
+PL-01,Asthma,8,Medication Start Date,Select dropdowns,Month: May | Day: 1 | Year: 2014,Start date set to May 1 2014
+PL-01,Asthma,9,Dose Unit and Dose,Select + text input,Dose Unit: mg | Dose: 2,Dose Unit = mg; Dose = 2
+PL-01,Asthma,10,Frequency,Select dropdown,Frequency: Twice a day,Frequency = Twice a day
+PL-01,Asthma,11,Medications not taking?,Radio button click,Answer: YES,Medication (not taking) entry appears
+PL-01,Asthma,12,Medication not taking,Type & select autocomplete,Search: budesonide | Select: budesonide,budesonide selected from autocomplete
+PL-01,Asthma,13,Medications that did not work?,Radio button click,Answer: YES,Medication (did not work) entry appears
+PL-01,Asthma,14,Medication that did not work,Type & select autocomplete,Search: salmeterol | Select: salmeterol,salmeterol selected from autocomplete
+PL-01,Asthma,15,Observe next condition row,Verify DOM visibility,Next condition: COPD,COPD row visible below and untouched (no radio checked)
+PL-02,COPD,1,Click YES for condition,Radio button click,Condition: COPD | Answer: YES,COPD sub-section expands with follow-up questions
+PL-02,COPD,2,Onset Date,Select dropdowns,Month: February | Day: 12 | Year: 2017,Onset date set to February 12 2017
+PL-02,COPD,3,Still experiencing?,Radio button click,Answer: YES,Radio selected YES
+PL-02,COPD,4,Diagnosed by provider?,Radio button click,Answer: YES,Radio selected YES
+PL-02,COPD,5,Currently taking medications?,Radio button click,Answer: YES,Medication entry form appears
+PL-02,COPD,6,Medication name (currently taking),Type & select autocomplete,Search: tiotropium | Select: Tiotropium,Tiotropium selected from autocomplete list
+PL-02,COPD,7,Verify Dose auto-populated and Route,Read field + select if needed,Expected Route: Oral,Dose auto-filled; Route = Oral (manual if needed)
+PL-02,COPD,8,Medication Start Date,Select dropdowns,Month: March | Day: 1 | Year: 2017,Start date set to March 1 2017
+PL-02,COPD,9,Dose Unit and Dose,Select + text input,Dose Unit: mg | Dose: 18,Dose Unit = mg; Dose = 18
+PL-02,COPD,10,Frequency,Select dropdown,Frequency: Once a day,Frequency = Once a day
+PL-02,COPD,11,Medications not taking?,Radio button click,Answer: YES,Medication (not taking) entry appears
+PL-02,COPD,12,Medication not taking,Type & select autocomplete,Search: salmeterol | Select: salmeterol,salmeterol selected from autocomplete
+PL-02,COPD,13,Medications that did not work?,Radio button click,Answer: YES,Medication (did not work) entry appears
+PL-02,COPD,14,Medication that did not work,Type & select autocomplete,Search: theophylline | Select: theophylline,theophylline selected from autocomplete
+PL-02,COPD,15,Observe next condition row,Verify DOM visibility,Next condition: Chronic Bronchitis,Chronic Bronchitis row visible below and untouched
+PL-03,Chronic Bronchitis,1,Click YES for condition,Radio button click,Condition: Chronic Bronchitis | Answer: YES,Chronic Bronchitis sub-section expands with follow-up questions
+PL-03,Chronic Bronchitis,2,Onset Date,Select dropdowns,Month: October | Day: 20 | Year: 2015,Onset date set to October 20 2015
+PL-03,Chronic Bronchitis,3,Still experiencing?,Radio button click,Answer: YES,Radio selected YES
+PL-03,Chronic Bronchitis,4,Diagnosed by provider?,Radio button click,Answer: YES,Radio selected YES
+PL-03,Chronic Bronchitis,5,Currently taking medications?,Radio button click,Answer: YES,Medication entry form appears
+PL-03,Chronic Bronchitis,6,Medication name (currently taking),Type & select autocomplete,Search: amoxicillin | Select: Amoxicillin,Amoxicillin selected from autocomplete list
+PL-03,Chronic Bronchitis,7,Verify Dose auto-populated and Route,Read field + select if needed,Expected Route: Oral,Dose auto-filled; Route = Oral (manual if needed)
+PL-03,Chronic Bronchitis,8,Medication Start Date,Select dropdowns,Month: November | Day: 1 | Year: 2015,Start date set to November 1 2015
+PL-03,Chronic Bronchitis,9,Dose Unit and Dose,Select + text input,Dose Unit: mg | Dose: 500,Dose Unit = mg; Dose = 500
+PL-03,Chronic Bronchitis,10,Frequency,Select dropdown,Frequency: Twice a day,Frequency = Twice a day
+PL-03,Chronic Bronchitis,11,Medications not taking?,Radio button click,Answer: YES,Medication (not taking) entry appears
+PL-03,Chronic Bronchitis,12,Medication not taking,Type & select autocomplete,Search: doxycycline hyclate | Select: doxycycline hyclate,doxycycline hyclate selected from autocomplete
+PL-03,Chronic Bronchitis,13,Medications that did not work?,Radio button click,Answer: YES,Medication (did not work) entry appears
+PL-03,Chronic Bronchitis,14,Medication that did not work,Type & select autocomplete,Search: azithromycin | Select: azithromycin,azithromycin selected from autocomplete
+PL-03,Chronic Bronchitis,15,Observe next condition row,Verify DOM visibility,Next condition: Emphysema,Emphysema row visible below and untouched
+PL-04,Emphysema,1,Click YES for condition,Radio button click,Condition: Emphysema | Answer: YES,Emphysema sub-section expands with follow-up questions
+PL-04,Emphysema,2,Onset Date,Select dropdowns,Month: July | Day: 8 | Year: 2016,Onset date set to July 8 2016
+PL-04,Emphysema,3,Still experiencing?,Radio button click,Answer: YES,Radio selected YES
+PL-04,Emphysema,4,Diagnosed by provider?,Radio button click,Answer: YES,Radio selected YES
+PL-04,Emphysema,5,Currently taking medications?,Radio button click,Answer: YES,Medication entry form appears
+PL-04,Emphysema,6,Medication name (currently taking),Type & select autocomplete,Search: roflumilast | Select: Roflumilast,Roflumilast selected from autocomplete list
+PL-04,Emphysema,7,Verify Dose auto-populated and Route,Read field + select if needed,Expected Route: Oral,Dose auto-filled; Route = Oral (manual if needed)
+PL-04,Emphysema,8,Medication Start Date,Select dropdowns,Month: August | Day: 1 | Year: 2016,Start date set to August 1 2016
+PL-04,Emphysema,9,Dose Unit and Dose,Select + text input,Dose Unit: mg | Dose: 0.5,Dose Unit = mg; Dose = 0.5
+PL-04,Emphysema,10,Frequency,Select dropdown,Frequency: Once a day,Frequency = Once a day
+PL-04,Emphysema,11,Medications not taking?,Radio button click,Answer: YES,Medication (not taking) entry appears
+PL-04,Emphysema,12,Medication not taking,Type & select autocomplete,Search: n-acetylcysteine | Select: n-acetylcysteine,n-acetylcysteine selected from autocomplete
+PL-04,Emphysema,13,Medications that did not work?,Radio button click,Answer: YES,Medication (did not work) entry appears
+PL-04,Emphysema,14,Medication that did not work,Type & select autocomplete,Search: theophylline | Select: theophylline,theophylline selected from autocomplete
+PL-04,Emphysema,15,Observe next condition row,Verify DOM visibility,Next condition: Sleep Apnea,Sleep Apnea row visible below and untouched
+PL-05,Sleep Apnea,1,Click YES for condition,Radio button click,Condition: Sleep Apnea | Answer: YES,Sleep Apnea sub-section expands with follow-up questions
+PL-05,Sleep Apnea,2,Onset Date,Select dropdowns,Month: September | Day: 15 | Year: 2020,Onset date set to September 15 2020
+PL-05,Sleep Apnea,3,Still experiencing?,Radio button click,Answer: YES,Radio selected YES
+PL-05,Sleep Apnea,4,Diagnosed by provider?,Radio button click,Answer: YES,Radio selected YES
+PL-05,Sleep Apnea,5,Currently taking medications?,Radio button click,Answer: YES,Medication entry form appears
+PL-05,Sleep Apnea,6,Medication name (currently taking),Type & select autocomplete,Search: modafinil | Select: Modafinil,Modafinil selected from autocomplete list
+PL-05,Sleep Apnea,7,Verify Dose auto-populated and Route,Read field + select if needed,Expected Route: Oral,Dose auto-filled; Route = Oral (manual if needed)
+PL-05,Sleep Apnea,8,Medication Start Date,Select dropdowns,Month: October | Day: 1 | Year: 2020,Start date set to October 1 2020
+PL-05,Sleep Apnea,9,Dose Unit and Dose,Select + text input,Dose Unit: mg | Dose: 200,Dose Unit = mg; Dose = 200
+PL-05,Sleep Apnea,10,Frequency,Select dropdown,Frequency: Once a day,Frequency = Once a day
+PL-05,Sleep Apnea,11,Medications not taking?,Radio button click,Answer: YES,Medication (not taking) entry appears
+PL-05,Sleep Apnea,12,Medication not taking,Type & select autocomplete,Search: armodafinil | Select: armodafinil,armodafinil selected from autocomplete
+PL-05,Sleep Apnea,13,Medications that did not work?,Radio button click,Answer: YES,Medication (did not work) entry appears
+PL-05,Sleep Apnea,14,Medication that did not work,Type & select autocomplete,Search: methylphenidate | Select: methylphenidate,methylphenidate selected from autocomplete
+PL-05,Sleep Apnea,15,Observe next condition row,Verify DOM visibility,Next condition: Pulmonary Hypertension,Pulmonary Hypertension row visible below and untouched
+PL-06,Pulmonary Hypertension,1,Click YES for condition,Radio button click,Condition: Pulmonary Hypertension | Answer: YES,Pulmonary Hypertension sub-section expands with follow-up questions
+PL-06,Pulmonary Hypertension,2,Onset Date,Select dropdowns,Month: March | Day: 3 | Year: 2019,Onset date set to March 3 2019
+PL-06,Pulmonary Hypertension,3,Still experiencing?,Radio button click,Answer: YES,Radio selected YES
+PL-06,Pulmonary Hypertension,4,Diagnosed by provider?,Radio button click,Answer: YES,Radio selected YES
+PL-06,Pulmonary Hypertension,5,Currently taking medications?,Radio button click,Answer: YES,Medication entry form appears
+PL-06,Pulmonary Hypertension,6,Medication name (currently taking),Type & select autocomplete,Search: sildenafil | Select: Sildenafil,Sildenafil selected from autocomplete list
+PL-06,Pulmonary Hypertension,7,Verify Dose auto-populated and Route,Read field + select if needed,Expected Route: Oral,Dose auto-filled; Route = Oral (manual if needed)
+PL-06,Pulmonary Hypertension,8,Medication Start Date,Select dropdowns,Month: April | Day: 1 | Year: 2019,Start date set to April 1 2019
+PL-06,Pulmonary Hypertension,9,Dose Unit and Dose,Select + text input,Dose Unit: mg | Dose: 20,Dose Unit = mg; Dose = 20
+PL-06,Pulmonary Hypertension,10,Frequency,Select dropdown,Frequency: Three times a day,Frequency = Three times a day
+PL-06,Pulmonary Hypertension,11,Medications not taking?,Radio button click,Answer: YES,Medication (not taking) entry appears
+PL-06,Pulmonary Hypertension,12,Medication not taking,Type & select autocomplete,Search: bosentan | Select: bosentan,bosentan selected from autocomplete
+PL-06,Pulmonary Hypertension,13,Medications that did not work?,Radio button click,Answer: YES,Medication (did not work) entry appears
+PL-06,Pulmonary Hypertension,14,Medication that did not work,Type & select autocomplete,Search: ambrisentan | Select: ambrisentan,ambrisentan selected from autocomplete
+PL-06,Pulmonary Hypertension,15,Observe next condition row,Verify DOM visibility,Next condition: Recurrent Pneumonia,Recurrent Pneumonia row visible below and untouched
+PL-07,Recurrent Pneumonia,1,Click YES for condition,Radio button click,Condition: Recurrent Pneumonia | Answer: YES,Recurrent Pneumonia sub-section expands with follow-up questions
+PL-07,Recurrent Pneumonia,2,Onset Date,Select dropdowns,Month: November | Day: 25 | Year: 2018,Onset date set to November 25 2018
+PL-07,Recurrent Pneumonia,3,Still experiencing?,Radio button click,Answer: YES,Radio selected YES
+PL-07,Recurrent Pneumonia,4,Diagnosed by provider?,Radio button click,Answer: YES,Radio selected YES
+PL-07,Recurrent Pneumonia,5,Currently taking medications?,Radio button click,Answer: YES,Medication entry form appears
+PL-07,Recurrent Pneumonia,6,Medication name (currently taking),Type & select autocomplete,Search: azithromycin | Select: Azithromycin,Azithromycin selected from autocomplete list
+PL-07,Recurrent Pneumonia,7,Verify Dose auto-populated and Route,Read field + select if needed,Expected Route: Oral,Dose auto-filled; Route = Oral (manual if needed)
+PL-07,Recurrent Pneumonia,8,Medication Start Date,Select dropdowns,Month: December | Day: 1 | Year: 2018,Start date set to December 1 2018
+PL-07,Recurrent Pneumonia,9,Dose Unit and Dose,Select + text input,Dose Unit: mg | Dose: 250,Dose Unit = mg; Dose = 250
+PL-07,Recurrent Pneumonia,10,Frequency,Select dropdown,Frequency: Once a day,Frequency = Once a day
+PL-07,Recurrent Pneumonia,11,Medications not taking?,Radio button click,Answer: YES,Medication (not taking) entry appears
+PL-07,Recurrent Pneumonia,12,Medication not taking,Type & select autocomplete,Search: amoxicillin | Select: amoxicillin,amoxicillin selected from autocomplete
+PL-07,Recurrent Pneumonia,13,Medications that did not work?,Radio button click,Answer: YES,Medication (did not work) entry appears
+PL-07,Recurrent Pneumonia,14,Medication that did not work,Type & select autocomplete,Search: levofloxacin | Select: levofloxacin,levofloxacin selected from autocomplete
+PL-07,Recurrent Pneumonia,15,Observe next condition row,Verify DOM visibility,Next condition: Pulmonary Fibrosis,Pulmonary Fibrosis row visible below and untouched
+PL-08,Pulmonary Fibrosis,1,Click YES for condition,Radio button click,Condition: Pulmonary Fibrosis | Answer: YES,Pulmonary Fibrosis sub-section expands with follow-up questions
+PL-08,Pulmonary Fibrosis,2,Onset Date,Select dropdowns,Month: June | Day: 10 | Year: 2022,Onset date set to June 10 2022
+PL-08,Pulmonary Fibrosis,3,Still experiencing?,Radio button click,Answer: YES,Radio selected YES
+PL-08,Pulmonary Fibrosis,4,Diagnosed by provider?,Radio button click,Answer: YES,Radio selected YES
+PL-08,Pulmonary Fibrosis,5,Currently taking medications?,Radio button click,Answer: YES,Medication entry form appears
+PL-08,Pulmonary Fibrosis,6,Medication name (currently taking),Type & select autocomplete,Search: pirfenidone | Select: Pirfenidone,Pirfenidone selected from autocomplete list
+PL-08,Pulmonary Fibrosis,7,Verify Dose auto-populated and Route,Read field + select if needed,Expected Route: Oral,Dose auto-filled; Route = Oral (manual if needed)
+PL-08,Pulmonary Fibrosis,8,Medication Start Date,Select dropdowns,Month: July | Day: 1 | Year: 2022,Start date set to July 1 2022
+PL-08,Pulmonary Fibrosis,9,Dose Unit and Dose,Select + text input,Dose Unit: mg | Dose: 267,Dose Unit = mg; Dose = 267
+PL-08,Pulmonary Fibrosis,10,Frequency,Select dropdown,Frequency: Three times a day,Frequency = Three times a day
+PL-08,Pulmonary Fibrosis,11,Medications not taking?,Radio button click,Answer: YES,Medication (not taking) entry appears
+PL-08,Pulmonary Fibrosis,12,Medication not taking,Type & select autocomplete,Search: nintedanib | Select: nintedanib,nintedanib selected from autocomplete
+PL-08,Pulmonary Fibrosis,13,Medications that did not work?,Radio button click,Answer: YES,Medication (did not work) entry appears
+PL-08,Pulmonary Fibrosis,14,Medication that did not work,Type & select autocomplete,Search: n-acetylcysteine | Select: n-acetylcysteine,n-acetylcysteine selected from autocomplete
+PL-08,Pulmonary Fibrosis,15,Navigate to next subsection,Click Go to Next Subsection button,Button: Go to next subsection,Pulmonary/Respiratory tick shown in sidebar; next section highlighted and loaded; data persists after reload

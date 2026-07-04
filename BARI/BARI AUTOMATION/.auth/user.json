@@ -1,0 +1,18 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "https://test.samaras.ai",
+      "localStorage": [
+        {
+          "name": "tenants",
+          "value": "[]"
+        },
+        {
+          "name": "jwtToken",
+          "value": "eyJhbGciOiJSUzI1NiIsImtpZCI6Ijg1NGFhNGMyM2VkZTdiOGNhODc1OWZiMDZlNmExZDU4OTI0MjVkMDYiLCJ0eXAiOiJKV1QifQ.eyJuYW1lIjoiT3JpZSBUZXN0aW5nIiwiZW5saXZSb2xlcyI6WyJhZG1pbmlzdHJhdG9yIiwibm9uX2NsaW5pY2FsX3N0YWZmIl0sImlzcyI6Imh0dHBzOi8vc2VjdXJldG9rZW4uZ29vZ2xlLmNvbS9lbmxpdi0zNDI4MDYiLCJhdWQiOiJlbmxpdi0zNDI4MDYiLCJhdXRoX3RpbWUiOjE3ODAzMTc2OTcsInVzZXJfaWQiOiIzMk5nQU5ubnNsVXlmdU52VHdvRjVRRFV1ZVMyIiwic3ViIjoiMzJOZ0FObm5zbFV5ZnVOdlR3b0Y1UURVdWVTMiIsImlhdCI6MTc4MDMxNzY5NywiZXhwIjoxNzgwMzIxMjk3LCJlbWFpbCI6InRlc3Rpbmcub3JpZUB5b3BtYWlsLmNvbSIsImVtYWlsX3ZlcmlmaWVkIjp0cnVlLCJwaG9uZV9udW1iZXIiOiIrMTUwNTY0ODQxMjYiLCJmaXJlYmFzZSI6eyJpZGVudGl0aWVzIjp7ImVtYWlsIjpbInRlc3Rpbmcub3JpZUB5b3BtYWlsLmNvbSJdLCJwaG9uZSI6WyIrMTUwNTY0ODQxMjYiXX0sInNpZ25faW5fcHJvdmlkZXIiOiJwYXNzd29yZCIsInRlbmFudCI6Im9yaWUtdGVzdGluZy0zZWtibyJ9fQ.JqEBXQX6M5r9hw5MvOczBhwQrBaNPKWlZFBoMxJXUgjf-JzUb1O0UQGbK-xxWSKdPYDX3hzBL0P2kJfSGNKRFZvv5IDeCO-vOcKk4XgG6G_E1-FjeMXb4E0NM8pdq-XB4pIv0HR-42Tyv8G_cfcb4vaDqP0rCRpNLRDEJ5epqn5ZspDhgG1hCbAz1jZSCeSgb1YCjmBgN9bV8YYbPgvHak_TbCNTBFzBBNq2kU-EtHXxB_buLx-nXp3s9U4byR8-xtTMgwjvDdqZLgwFoKNl9kTygAsN2WJdFvLhgePUHf0LkcVKlROlB9q0PfZhTp7mwQu323EDiL7e849QEyxwbA"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+    "section":  "Cancer",
+    "cases":  [
+                  {
+                      "caseNum":  1,
+                      "name":  "Breast Cancer",
+                      "conditionLabel":  "Have you ever been diagnosed with cancer?",
+                      "typeLocation":  "breast cancer",
+                      "diagnosisDate":  {
+                                            "month":  "February",
+                                            "day":  "10",
+                                            "year":  "2020"
+                                        },
+                      "treatment":  "chemotherapy",
+                      "ongoing":  "Yes",
+                      "treatmentDidNotWork":  "Yes",
+                      "treatmentThatDidNotWork":  {
+                                                      "search":  "tamoxifen",
+                                                      "select":  "tamoxifen"
+                                                  },
+                      "navigateNext":  true,
+                      "nextSectionLabel":  "Musculoskeletal",
+                      "nextSectionKeywords":  [
+                                                  "musculoskeletal",
+                                                  "muscle",
+                                                  "bone",
+                                                  "joint"
+                                              ],
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  }
+              ]
+}

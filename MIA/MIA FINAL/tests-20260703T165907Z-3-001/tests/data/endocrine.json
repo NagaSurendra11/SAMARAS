@@ -1,0 +1,229 @@
+{
+    "section":  "Endocrine/Metabolic",
+    "cases":  [
+                  {
+                      "caseNum":  1,
+                      "name":  "Diabetes Type 1",
+                      "conditionLabel":  "Diabetes Type 1",
+                      "scopeAttr":  "data-diabetes-type1-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "insulin glargine",
+                                   "select":  "insulin glargine"
+                               },
+                      "startDate":  {
+                                        "month":  "January",
+                                        "day":  "13",
+                                        "year":  "2023"
+                                    },
+                      "doseUnit":  "Other",
+                      "otherDoseUnitText":  "unit/mL",
+                      "dose":  "100",
+                      "route":  "Subcutaneous",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "insulin aspart U-100",
+                                   "select":  "insulin aspart U-100"
+                               },
+                      "med3":  {
+                                   "search":  "insulin degludec",
+                                   "select":  "insulin degludec"
+                               },
+                      "observeBelow":  "Diabetes Type 2",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  2,
+                      "name":  "Diabetes Type 2",
+                      "conditionLabel":  "Diabetes Type 2",
+                      "scopeAttr":  "data-diabetes-type2-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "metformin",
+                                   "select":  "metformin"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "8",
+                                        "year":  "2021"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "500",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "Glyxambi",
+                                   "select":  "Glyxambi"
+                               },
+                      "med3":  {
+                                   "search":  "glipizide",
+                                   "select":  "glipizide"
+                               },
+                      "observeBelow":  "Goiter (enlarged thyroid)",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  3,
+                      "name":  "Goiter",
+                      "conditionLabel":  "Goiter (enlarged thyroid)",
+                      "scopeAttr":  "data-goiter-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "levothyroxine",
+                                   "select":  "levothyroxine"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "8",
+                                        "year":  "2023"
+                                    },
+                      "doseUnit":  "mcg",
+                      "dose":  "25",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "methimazole",
+                                   "select":  "methimazole"
+                               },
+                      "med3":  {
+                                   "search":  "propylthiouracil",
+                                   "select":  "propylthiouracil"
+                               },
+                      "observeBelow":  "Hyperthyroid (overactive thyroid)",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  4,
+                      "name":  "Hyperthyroid",
+                      "conditionLabel":  "Hyperthyroid (overactive thyroid)",
+                      "scopeAttr":  "data-hyperthyroid-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "methimazole",
+                                   "select":  "methimazole"
+                               },
+                      "startDate":  {
+                                        "month":  "January",
+                                        "day":  "8",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "5",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "propranolol",
+                                   "select":  "propranolol"
+                               },
+                      "med3":  {
+                                   "search":  "propylthiouracil",
+                                   "select":  "propylthiouracil"
+                               },
+                      "observeBelow":  "Hypoglycemia (low blood sugar)",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  5,
+                      "name":  "Hypoglycemia",
+                      "conditionLabel":  "Hypoglycemia (low blood sugar)",
+                      "scopeAttr":  "data-hypoglycemia-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "glucagon HCl",
+                                   "select":  "glucagon HCl"
+                               },
+                      "startDate":  {
+                                        "month":  "January",
+                                        "day":  "9",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "1",
+                      "route":  "Other",
+                      "otherRouteText":  "inj",
+                      "frequency":  "Three times a day",
+                      "med2":  {
+                                   "search":  "diazoxide",
+                                   "select":  "diazoxide"
+                               },
+                      "med3":  {
+                                   "search":  "dextrose (bulk)",
+                                   "select":  "dextrose (bulk)"
+                               },
+                      "observeBelow":  "Obesity",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  6,
+                      "name":  "Obesity",
+                      "conditionLabel":  "Obesity",
+                      "scopeAttr":  "data-obesity-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Wegovy HD",
+                                   "select":  "Wegovy HD"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "11",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "Other",
+                      "otherDoseUnitText":  "mg/0.75 mL",
+                      "dose":  "2.4",
+                      "route":  "Subcutaneous",
+                      "frequency":  "Once a week",
+                      "med2":  {
+                                   "search":  "Contrave",
+                                   "select":  "Contrave"
+                               },
+                      "med3":  {
+                                   "search":  "orlistat (bulk)",
+                                   "select":  "orlistat (bulk)"
+                               },
+                      "navigateNext":  true,
+                      "nextSectionLabel":  "Hepatic",
+                      "nextSectionKeywords":  [
+                                                  "hepatic",
+                                                  "liver"
+                                              ],
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  }
+              ]
+}

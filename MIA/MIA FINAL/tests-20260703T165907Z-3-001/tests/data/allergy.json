@@ -1,0 +1,96 @@
+{
+    "section":  "Allergy",
+    "cases":  [
+                  {
+                      "caseNum":  1,
+                      "name":  "Environmental Seasonal Allergy",
+                      "conditionLabel":  "Environmental/Seasonal",
+                      "allergenType":  "Environmental/Seasonal",
+                      "allergen":  "Pollen",
+                      "scopeAttr":  "data-pollen-allergy-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "observeBelow":  "Food",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  2,
+                      "name":  "Food Allergy",
+                      "conditionLabel":  "Food",
+                      "allergenType":  "Food",
+                      "allergen":  "Peanuts",
+                      "scopeAttr":  "data-peanut-allergy-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "observeBelow":  "Drug",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  3,
+                      "name":  "Drug Allergy",
+                      "conditionLabel":  "Drug",
+                      "allergenType":  "Drug",
+                      "allergen":  "Penicillin",
+                      "scopeAttr":  "data-penicillin-allergy-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "observeBelow":  "Animal/Insect",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  4,
+                      "name":  "Animal Insect Allergy",
+                      "conditionLabel":  "Animal/Insect",
+                      "allergenType":  "Animal/Insect",
+                      "allergen":  "Bee stings",
+                      "scopeAttr":  "data-bee-sting-allergy-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "observeBelow":  "Latex",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  5,
+                      "name":  "Latex Allergy",
+                      "conditionLabel":  "Latex",
+                      "allergenType":  "Latex",
+                      "allergen":  "Latex (rubber gloves)",
+                      "scopeAttr":  "data-latex-allergy-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "navigateNext":  true,
+                      "nextSectionLabel":  "Infectious Diseases/STD",
+                      "nextSectionKeywords":  [
+                                                  "infectious",
+                                                  "std",
+                                                  "disease"
+                                              ],
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  }
+              ]
+}

@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__claude_ai_Atlassian_Rovo__getJiraIssue",
+      "mcp__claude_ai_Atlassian_Rovo__getAccessibleAtlassianResources",
+      "Bash(powershell -Command \"Get-Content -Path 'D:\\\\Samaras\\\\bari-automation\\\\.claude\\\\settings.json' -ErrorAction SilentlyContinue | ConvertFrom-Json | ConvertTo-Json\")",
+      "Bash(curl -s -H \"Authorization: Bearer placeholder\" \"https://samaras-ai.atlassian.net/rest/api/3/issue/SAM-2869\")",
+      "Bash(powershell -Command \"Get-ChildItem -Path 'D:\\\\Samaras\\\\bari-automation' -Name '.env*'\")"
+    ]
+  }
+}

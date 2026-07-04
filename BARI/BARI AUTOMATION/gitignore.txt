@@ -1,0 +1,5 @@
+.env
+node_modules/
+reports/
+xray_test_config.json
+test-results/

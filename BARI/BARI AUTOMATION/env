@@ -1,0 +1,35 @@
+# BARI test environment URLs
+APP_BASE_URL=https://test.samaras.ai
+API_BASE_URL=https://test.samaras.ai
+FIREBASE_API_KEY=AIzaSyCWUzeZ7-Xf8fZCWJULHYDbc7poG4F3_ik
+TEST_TENANT_ID=orie-testing-3ekbo
+
+# User WITH site:create permission (admin / tenant admin)
+ADMIN_EMAIL=testing.orie@yopmail.com
+ADMIN_PASSWORD=Test@123
+
+# User WITHOUT site:create permission (read-only / CRA role)
+READONLY_EMAIL=dev.orie@yopmail.com
+READONLY_PASSWORD=Test@123
+
+# Cross-tenant test credentials (Tenant B)
+# CROSS_TENANT_ID            = app FHIR org ID for Tenant B (used in URL paths /api/fhir/tenants/{id}/...)
+# CROSS_TENANT_FIREBASE_ID   = Firebase Identity Platform tenant for Tenant B auth:
+#                              leave empty  → auth without tenantId (project-level Firebase user)
+#                              set a value  → auth under that specific Firebase tenant
+# CROSS_TENANT_EMAIL/PASSWORD = a valid user account that belongs to Tenant B
+CROSS_TENANT_ID=orie-devs-o7p2k
+CROSS_TENANT_FIREBASE_ID=orie-devs-o7p2k
+CROSS_TENANT_EMAIL=dev.orie@yopmail.com
+CROSS_TENANT_PASSWORD=Test@123
+
+# Xray Cloud integration (not in use)
+XRAY_CLIENT_ID=307D4AFDD044429AB4E7700887D3AA46
+XRAY_CLIENT_SECRET=a835a2c4060d28b8b982b185481bae0fd5645667b550545fd04e1434814c99a2
+XRAY_BASE_URL=https://xray.cloud.getxray.app/api/v2
+JIRA_PROJECT_KEY=SAM
+XRAY_TEST_EXEC_KEY=<test-execution-key>
+
+# Jira integration (not in use)
+JIRA_BASE_URL=https://samaras-ai.atlassian.net
+JIRA_EMAIL=snigdha.uppula@thinkhat.ai

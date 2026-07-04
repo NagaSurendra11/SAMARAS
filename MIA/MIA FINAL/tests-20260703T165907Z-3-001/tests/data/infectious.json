@@ -1,0 +1,299 @@
+{
+    "section":  "Infectious Diseases/STD",
+    "cases":  [
+                  {
+                      "caseNum":  1,
+                      "name":  "MRSA",
+                      "conditionLabel":  "MRSA (Methicillin Resistant Staphylococcus Aureus)",
+                      "scopeAttr":  "data-mrsa-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "linezolid",
+                                   "select":  "linezolid"
+                               },
+                      "startDate":  {
+                                        "month":  "January",
+                                        "day":  "1",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "600",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "daptomycin",
+                                   "select":  "daptomycin"
+                               },
+                      "med3":  {
+                                   "search":  "Cleocin HCl",
+                                   "select":  "Cleocin HCl"
+                               },
+                      "observeBelow":  "Staph Infection",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  2,
+                      "name":  "Staph Infection",
+                      "conditionLabel":  "Staph Infection",
+                      "scopeAttr":  "data-staph-infection-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "cephalexin",
+                                   "select":  "cephalexin"
+                               },
+                      "startDate":  {
+                                        "month":  "January",
+                                        "day":  "1",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "500",
+                      "route":  "Oral",
+                      "frequency":  "Four times a day",
+                      "med2":  {
+                                   "search":  "nafcillin",
+                                   "select":  "nafcillin"
+                               },
+                      "med3":  {
+                                   "search":  "doxycycline hyclate",
+                                   "select":  "doxycycline hyclate"
+                               },
+                      "observeBelow":  "Herpes Simplex 1",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  3,
+                      "name":  "Herpes Simplex 1",
+                      "conditionLabel":  "Herpes Simplex 1 (HSV1 - Oral)",
+                      "scopeAttr":  "data-hsv1-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Valtrex",
+                                   "select":  "Valtrex"
+                               },
+                      "startDate":  {
+                                        "month":  "January",
+                                        "day":  "1",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "g",
+                      "dose":  "1",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "famciclovir",
+                                   "select":  "famciclovir"
+                               },
+                      "med3":  {
+                                   "search":  "acyclovir",
+                                   "select":  "acyclovir"
+                               },
+                      "observeBelow":  "Herpes Simplex 2",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  4,
+                      "name":  "Herpes Simplex 2",
+                      "conditionLabel":  "Herpes Simplex 2 (HSV2 - Genital)",
+                      "scopeAttr":  "data-hsv2-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "acyclovir",
+                                   "select":  "acyclovir"
+                               },
+                      "startDate":  {
+                                        "month":  "January",
+                                        "day":  "1",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "400",
+                      "route":  "Oral",
+                      "frequency":  "Three times a day",
+                      "med2":  {
+                                   "search":  "Zovirax",
+                                   "select":  "Zovirax"
+                               },
+                      "med3":  {
+                                   "search":  "valacyclovir",
+                                   "select":  "valacyclovir"
+                               },
+                      "observeBelow":  "HPV",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  5,
+                      "name":  "HPV",
+                      "conditionLabel":  "HPV/Genital Warts",
+                      "scopeAttr":  "data-hpv-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "imiquimod",
+                                   "select":  "imiquimod"
+                               },
+                      "startDate":  {
+                                        "month":  "January",
+                                        "day":  "1",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "%",
+                      "dose":  "5",
+                      "route":  "Topical",
+                      "frequency":  "Three times a day",
+                      "med2":  {
+                                   "search":  "podofilox",
+                                   "select":  "podofilox"
+                               },
+                      "med3":  {
+                                   "search":  "Veregen",
+                                   "select":  "Veregen"
+                               },
+                      "observeBelow":  "Chlamydia Infection",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  6,
+                      "name":  "Chlamydia Infection",
+                      "conditionLabel":  "Chlamydia Infection",
+                      "scopeAttr":  "data-chlamydia-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "erythromycin",
+                                   "select":  "erythromycin"
+                               },
+                      "startDate":  {
+                                        "month":  "January",
+                                        "day":  "1",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "500",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "azithromycin",
+                                   "select":  "azithromycin"
+                               },
+                      "med3":  {
+                                   "search":  "levofloxacin",
+                                   "select":  "levofloxacin"
+                               },
+                      "observeBelow":  "Trichomoniasis",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  7,
+                      "name":  "Trichomoniasis",
+                      "conditionLabel":  "Trichomoniasis",
+                      "scopeAttr":  "data-trichomoniasis-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "metronidazole",
+                                   "select":  "metronidazole"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "12",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "250",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "tinidazole",
+                                   "select":  "tinidazole"
+                               },
+                      "med3":  {
+                                   "search":  "Solosec",
+                                   "select":  "Solosec"
+                               },
+                      "observeBelow":  "Gonorrhea",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  8,
+                      "name":  "Gonorrhea",
+                      "conditionLabel":  "Gonorrhea",
+                      "scopeAttr":  "data-gonorrhea-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "ceftriaxone",
+                                   "select":  "ceftriaxone"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "11",
+                                        "year":  "2023"
+                                    },
+                      "doseUnit":  "g",
+                      "dose":  "2",
+                      "route":  "Intravenous",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "cefixime",
+                                   "select":  "cefixime"
+                               },
+                      "med3":  {
+                                   "search":  "ciprofloxacin",
+                                   "select":  "ciprofloxacin"
+                               },
+                      "navigateNext":  true,
+                      "nextSectionLabel":  "Genitourinary",
+                      "nextSectionKeywords":  [
+                                                  "genitourinary",
+                                                  "genital",
+                                                  "urinary"
+                                              ],
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  }
+              ]
+}

@@ -1,0 +1,2194 @@
+{
+    "section": "Genitourinary",
+    "cases": [
+        {
+            "caseNum": 1,
+            "name": "Incontinence",
+            "conditionLabel": "Incontinence",
+            "scopeAttr": "data-incontinence-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "oxybutynin chloride",
+                "select": "oxybutynin chloride"
+            },
+            "startDate": {
+                "month": "January",
+                "day": "11",
+                "year": "2025"
+            },
+            "doseUnit": "mg",
+            "dose": "5",
+            "route": "Oral",
+            "frequency": "Twice a day",
+            "med2": {
+                "search": "mirabegron",
+                "select": "mirabegron"
+            },
+            "med3": {
+                "search": "tolterodine",
+                "select": "tolterodine"
+            },
+            "observeBelow": "Frequent Kidney Infections",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 2,
+            "name": "Frequent Kidney Infections",
+            "conditionLabel": "Frequent Kidney Infections (Pyelonephritis)",
+            "scopeAttr": "data-frequent-kidney-infections-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "Cipro (ciprofloxacin)",
+                "select": "Cipro (ciprofloxacin)"
+            },
+            "startDate": {
+                "month": "February",
+                "day": "9",
+                "year": "2024"
+            },
+            "doseUnit": "mg",
+            "dose": "500",
+            "route": "Oral",
+            "frequency": "Twice a day",
+            "med2": {
+                "search": "nitrofurantoin",
+                "select": "nitrofurantoin"
+            },
+            "med3": {
+                "search": "cephalexin",
+                "select": "cephalexin"
+            },
+            "observeBelow": "Chronic Kidney Disease",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 3,
+            "name": "Chronic Kidney Disease",
+            "conditionLabel": "Chronic Kidney Disease (CKD)",
+            "scopeAttr": "data-ckd-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "lisinopril",
+                "select": "lisinopril"
+            },
+            "startDate": {
+                "month": "March",
+                "day": "14",
+                "year": "2023"
+            },
+            "doseUnit": "mg",
+            "dose": "10",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "losartan",
+                "select": "losartan"
+            },
+            "med3": {
+                "search": "furosemide",
+                "select": "furosemide"
+            },
+            "observeBelow": "Nephrolithiasis",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 4,
+            "name": "Nephrolithiasis",
+            "conditionLabel": "Nephrolithiasis (Kidney Stones)",
+            "scopeAttr": "data-nephrolithiasis-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "tamsulosin",
+                "select": "tamsulosin"
+            },
+            "startDate": {
+                "month": "March",
+                "day": "13",
+                "year": "2024"
+            },
+            "doseUnit": "mg",
+            "dose": "0.4",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "Aloprim",
+                "select": "Aloprim"
+            },
+            "med3": {
+                "search": "hydrochlorothiazide",
+                "select": "hydrochlorothiazide"
+            },
+            "observeBelow": "Frequent UTI",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 5,
+            "name": "Frequent UTI",
+            "conditionLabel": "Frequent Urinary Tract Infections (UTI)",
+            "scopeAttr": "data-frequent-uti-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "methenamine hippurate",
+                "select": "methenamine hippurate"
+            },
+            "startDate": {
+                "month": "February",
+                "day": "10",
+                "year": "2023"
+            },
+            "doseUnit": "g",
+            "dose": "1",
+            "route": "Oral",
+            "frequency": "Twice a day",
+            "med2": {
+                "search": "fosfomycin tromethamine",
+                "select": "fosfomycin tromethamine"
+            },
+            "med3": {
+                "search": "Cipro",
+                "select": "Cipro"
+            },
+            "observeBelow": "Kidney Failure",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 6,
+            "name": "Kidney Failure",
+            "conditionLabel": "Kidney Failure",
+            "scopeAttr": "data-kidney-failure-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "sevelamer carbonate",
+                "select": "sevelamer carbonate"
+            },
+            "startDate": {
+                "month": "May",
+                "day": "15",
+                "year": "2022"
+            },
+            "doseUnit": "mg",
+            "dose": "800",
+            "route": "Oral",
+            "frequency": "Three times a day",
+            "med2": {
+                "search": "calcitriol",
+                "select": "calcitriol"
+            },
+            "med3": {
+                "search": "calcium acetate",
+                "select": "calcium acetate"
+            },
+            "observeBelow": "Abnormal Pap Smear",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 7,
+            "name": "Abnormal Pap Smear",
+            "conditionLabel": "Abnormal Pap Smear",
+            "scopeAttr": "data-abnormal-pap-smear-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "observeBelow": "Abortion Spontaneous",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "imiquimod",
+                "select": "imiquimod"
+            },
+            "startDate": {
+                "month": "February",
+                "day": "10",
+                "year": "2024"
+            },
+            "doseUnit": "%",
+            "dose": "5",
+            "route": "Topical",
+            "frequency": "Three times a day",
+            "med2": {
+                "search": "trichloroacetic acid (bulk)",
+                "select": "trichloroacetic acid (bulk)"
+            },
+            "med3": {
+                "search": "podofilox",
+                "select": "podofilox"
+            }
+        },
+        {
+            "caseNum": 8,
+            "name": "Abortion Spontaneous",
+            "conditionLabel": "Abortion - Spontaneous (Miscarriage)",
+            "scopeAttr": "data-abortion-spontaneous-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "observeBelow": "Abortion Surgical",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "progesterone micronized",
+                "select": "progesterone micronized"
+            },
+            "startDate": {
+                "month": "July",
+                "day": "17",
+                "year": "2023"
+            },
+            "doseUnit": "mg",
+            "dose": "200",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "misoprostol",
+                "select": "misoprostol"
+            },
+            "med3": {
+                "search": "misoprostol",
+                "select": "misoprostol"
+            }
+        },
+        {
+            "caseNum": 9,
+            "name": "Abortion Surgical",
+            "conditionLabel": "Abortion - Surgical D & C",
+            "scopeAttr": "data-abortion-surgical-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "ferrous sulfate",
+                "select": "ferrous sulfate"
+            },
+            "startDate": {
+                "month": "May",
+                "day": "14",
+                "year": "2022"
+            },
+            "doseUnit": "Other",
+            "otherDoseUnitText": "mg (65 mg iron)",
+            "dose": "325",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "ferrous sulfate",
+                "select": "ferrous sulfate"
+            },
+            "med3": {
+                "search": "Prenatal 19",
+                "select": "Prenatal 19"
+            },
+            "observeBelow": "Bacterial Vaginosis",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 10,
+            "name": "Bacterial Vaginosis",
+            "conditionLabel": "Bacterial Vaginosis (Frequent)",
+            "scopeAttr": "data-bacterial-vaginosis-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "metronidazole",
+                "select": "metronidazole"
+            },
+            "startDate": {
+                "month": "May",
+                "day": "14",
+                "year": "2022"
+            },
+            "doseUnit": "mg",
+            "dose": "250",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "Clindacin P",
+                "select": "Clindacin P"
+            },
+            "med3": {
+                "search": "boric acid (bulk)",
+                "select": "boric acid (bulk)"
+            },
+            "observeBelow": "Cervical Polyp",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 11,
+            "name": "Cervical Polyp",
+            "conditionLabel": "Cervical Polyp",
+            "scopeAttr": "data-cervical-polyp-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "observeBelow": "Cysts Lumps Breasts",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "IBU",
+                "select": "IBU"
+            },
+            "startDate": {
+                "month": "February",
+                "day": "11",
+                "year": "2024"
+            },
+            "doseUnit": "mg",
+            "dose": "400",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "medroxyprogesterone",
+                "select": "medroxyprogesterone"
+            },
+            "med3": {
+                "search": "medroxyprogesterone",
+                "select": "medroxyprogesterone"
+            }
+        },
+        {
+            "caseNum": 12,
+            "name": "Cysts Lumps Breasts",
+            "conditionLabel": "Cysts or Lumps in Breasts",
+            "scopeAttr": "data-cysts-lumps-breasts-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "observeBelow": "C-Section",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "tamoxifen",
+                "select": "tamoxifen"
+            },
+            "startDate": {
+                "month": "April",
+                "day": "14",
+                "year": "2024"
+            },
+            "doseUnit": "mg",
+            "dose": "10",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "danazol",
+                "select": "danazol"
+            },
+            "med3": {
+                "search": "danazol",
+                "select": "danazol"
+            }
+        },
+        {
+            "caseNum": 13,
+            "name": "C-Section",
+            "conditionLabel": "C-Section",
+            "scopeAttr": "data-c-section-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "observeBelow": "Dysmenorrhea",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "oxycodone",
+                "select": "oxycodone"
+            },
+            "startDate": {
+                "month": "March",
+                "day": "14",
+                "year": "2021"
+            },
+            "doseUnit": "mg",
+            "dose": "5",
+            "route": "Oral",
+            "frequency": "As needed",
+            "med2": {
+                "search": "docusate sodium (bulk)",
+                "select": "docusate sodium (bulk)"
+            },
+            "med3": {
+                "search": "docusate sodium (bulk)",
+                "select": "docusate sodium (bulk)"
+            }
+        },
+        {
+            "caseNum": 14,
+            "name": "Dysmenorrhea",
+            "conditionLabel": "Dysmenorrhea (Painful Periods)",
+            "scopeAttr": "data-dysmenorrhea-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "naproxen",
+                "select": "naproxen"
+            },
+            "startDate": {
+                "month": "April",
+                "day": "14",
+                "year": "2022"
+            },
+            "doseUnit": "mg",
+            "dose": "375",
+            "route": "Oral",
+            "frequency": "Twice a day",
+            "med2": {
+                "search": "mefenamic acid",
+                "select": "mefenamic acid"
+            },
+            "med3": {
+                "search": "Pamprin Multi-Symptom",
+                "select": "Pamprin Multi-Symptom"
+            },
+            "observeBelow": "Dyspareunia",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 15,
+            "name": "Dyspareunia",
+            "conditionLabel": "Dyspareunia (Painful Intercourse)",
+            "scopeAttr": "data-dyspareunia-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "Lidocaine Plus",
+                "select": "Lidocaine Plus"
+            },
+            "startDate": {
+                "month": "June",
+                "day": "16",
+                "year": "2021"
+            },
+            "doseUnit": "%",
+            "dose": "4",
+            "route": "Topical",
+            "frequency": "As needed",
+            "med2": {
+                "search": "Osphena",
+                "select": "Osphena"
+            },
+            "med3": {
+                "search": "prasterone (DHEA)",
+                "select": "prasterone (DHEA)"
+            },
+            "observeBelow": "Endometriosis",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 16,
+            "name": "Endometriosis",
+            "conditionLabel": "Endometriosis",
+            "scopeAttr": "data-endometriosis-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "Orilissa",
+                "select": "Orilissa"
+            },
+            "startDate": {
+                "month": "March",
+                "day": "11",
+                "year": "2023"
+            },
+            "doseUnit": "mg",
+            "dose": "150",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "Eligard (3 month)",
+                "select": "Eligard (3 month)"
+            },
+            "med3": {
+                "search": "medroxyprogest, ac micro(bulk)",
+                "select": "medroxyprogest, ac micro(bulk)"
+            },
+            "observeBelow": "Endometrial Ablation",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 17,
+            "name": "Endometrial Ablation",
+            "conditionLabel": "Endometrial Ablation",
+            "scopeAttr": "data-endometrial-ablation-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "observeBelow": "Endometrial Biopsy",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "celecoxib",
+                "select": "celecoxib"
+            },
+            "startDate": {
+                "month": "March",
+                "day": "10",
+                "year": "2021"
+            },
+            "doseUnit": "mg",
+            "dose": "50",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "tranexamic acid",
+                "select": "tranexamic acid"
+            },
+            "med3": {
+                "search": "tranexamic acid",
+                "select": "tranexamic acid"
+            }
+        },
+        {
+            "caseNum": 18,
+            "name": "Endometrial Biopsy",
+            "conditionLabel": "Endometrial Biopsy",
+            "scopeAttr": "data-endometrial-biopsy-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "observeBelow": "Endometrial Polyp",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "ketorolac",
+                "select": "ketorolac"
+            },
+            "startDate": {
+                "month": "January",
+                "day": "1",
+                "year": "2024"
+            },
+            "doseUnit": "mg",
+            "dose": "10",
+            "route": "Oral",
+            "frequency": "As needed",
+            "med2": {
+                "search": "tranexamic acid",
+                "select": "tranexamic acid"
+            },
+            "med3": {
+                "search": "misoprostol",
+                "select": "misoprostol"
+            }
+        },
+        {
+            "caseNum": 19,
+            "name": "Endometrial Polyp",
+            "conditionLabel": "Endometrial Polyp",
+            "scopeAttr": "data-endometrial-polyp-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "observeBelow": "Endometriosis Lesion Ablation",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "progesterone",
+                "select": "progesterone"
+            },
+            "startDate": {
+                "month": "February",
+                "day": "7",
+                "year": "2023"
+            },
+            "doseUnit": "Other",
+            "otherDoseUnitText": "mg",
+            "dose": "50",
+            "route": "Intramuscular",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "levonorgestrel",
+                "select": "levonorgestrel"
+            },
+            "med3": {
+                "search": "levonorgestrel",
+                "select": "levonorgestrel"
+            }
+        },
+        {
+            "caseNum": 20,
+            "name": "Endometriosis Lesion Ablation",
+            "conditionLabel": "Endometriosis Lesion Ablation",
+            "scopeAttr": "data-endometriosis-lesion-ablation-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "observeBelow": "HIFU Fibroid",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "norethindrone acetate",
+                "select": "norethindrone acetate"
+            },
+            "startDate": {
+                "month": "March",
+                "day": "13",
+                "year": "2021"
+            },
+            "doseUnit": "mg",
+            "dose": "5",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "Vabriynty (3 month)",
+                "select": "Vabriynty (3 month)"
+            },
+            "med3": {
+                "search": "Vabriynty (3 month)",
+                "select": "Vabriynty (3 month)"
+            }
+        },
+        {
+            "caseNum": 21,
+            "name": "HIFU Fibroid",
+            "conditionLabel": "High-Intensity Focused Ultrasound for Fibroid Destruction",
+            "scopeAttr": "data-hifu-fibroid-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "observeBelow": "Hot Flushes",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "Zoladex",
+                "select": "Zoladex"
+            },
+            "startDate": {
+                "month": "January",
+                "day": "10",
+                "year": "2020"
+            },
+            "doseUnit": "mg",
+            "dose": "3.6",
+            "route": "Subcutaneous",
+            "frequency": "Once a month",
+            "med2": {
+                "search": "Orgovyx",
+                "select": "Orgovyx"
+            },
+            "med3": {
+                "search": "Orgovyx",
+                "select": "Orgovyx"
+            }
+        },
+        {
+            "caseNum": 22,
+            "name": "Hot Flushes",
+            "conditionLabel": "Hot Flushes (Flashes)",
+            "scopeAttr": "data-hot-flushes-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "Paxil",
+                "select": "Paxil"
+            },
+            "startDate": {
+                "month": "March",
+                "day": "11",
+                "year": "2021"
+            },
+            "doseUnit": "mg",
+            "dose": "30",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "Veozah",
+                "select": "Veozah"
+            },
+            "med3": {
+                "search": "gabapentin",
+                "select": "gabapentin"
+            },
+            "observeBelow": "Human Papillomavirus",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 23,
+            "name": "Human Papillomavirus",
+            "conditionLabel": "Human Papillomavirus (HPV)",
+            "scopeAttr": "data-hpv-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "Veregen",
+                "select": "Veregen"
+            },
+            "startDate": {
+                "month": "February",
+                "day": "9",
+                "year": "2021"
+            },
+            "doseUnit": "%",
+            "dose": "15",
+            "route": "Topical",
+            "frequency": "Three times a day",
+            "med2": {
+                "search": "Gardasil 9 (PF)",
+                "select": "Gardasil 9 (PF)"
+            },
+            "med3": {
+                "search": "Condylox",
+                "select": "Condylox"
+            },
+            "observeBelow": "Hysteroscopy",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 24,
+            "name": "Hysteroscopy",
+            "conditionLabel": "Hysteroscopy",
+            "scopeAttr": "data-hysteroscopy-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "observeBelow": "Hysterectomy Partial",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "doxycycline hyclate",
+                "select": "doxycycline hyclate"
+            },
+            "startDate": {
+                "month": "January",
+                "day": "7",
+                "year": "2020"
+            },
+            "doseUnit": "mg",
+            "dose": "20",
+            "route": "Oral",
+            "frequency": "Twice a day",
+            "med2": {
+                "search": "Lofena",
+                "select": "Lofena"
+            },
+            "med3": {
+                "search": "Lofena",
+                "select": "Lofena"
+            }
+        },
+        {
+            "caseNum": 25,
+            "name": "Hysterectomy Partial",
+            "conditionLabel": "Hysterectomy - Partial Uterus Only",
+            "scopeAttr": "data-hysterectomy-partial-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "observeBelow": "Hysterectomy Oophorectomy",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "estradiol",
+                "select": "estradiol"
+            },
+            "startDate": {
+                "month": "February",
+                "day": "14",
+                "year": "2021"
+            },
+            "doseUnit": "mg",
+            "dose": "1",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "progesterone",
+                "select": "progesterone"
+            },
+            "med3": {
+                "search": "Premarin",
+                "select": "Premarin"
+            }
+        },
+        {
+            "caseNum": 26,
+            "name": "Hysterectomy Oophorectomy",
+            "conditionLabel": "Hysterectomy with Oophorectomy (Includes Ovaries)",
+            "scopeAttr": "data-hysterectomy-oophorectomy-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "observeBelow": "HSDD",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "conjugated estrogens",
+                "select": "conjugated estrogens"
+            },
+            "startDate": {
+                "month": "February",
+                "day": "11",
+                "year": "2020"
+            },
+            "doseUnit": "mg",
+            "dose": "0.9",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "Climara",
+                "select": "Climara"
+            },
+            "med3": {
+                "search": "Climara",
+                "select": "Climara"
+            }
+        },
+        {
+            "caseNum": 27,
+            "name": "HSDD",
+            "conditionLabel": "Hypoactive Sexual Desire Disorder (HSDD)",
+            "scopeAttr": "data-hsdd-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "Addyi",
+                "select": "Addyi"
+            },
+            "startDate": {
+                "month": "March",
+                "day": "12",
+                "year": "2023"
+            },
+            "doseUnit": "mg",
+            "dose": "100",
+            "route": "Oral",
+            "frequency": "At bedtime",
+            "med2": {
+                "search": "Vyleesi",
+                "select": "Vyleesi"
+            },
+            "med3": {
+                "search": "bupropion HCl",
+                "select": "bupropion HCl"
+            },
+            "observeBelow": "Intermenstrual Bleeding",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 28,
+            "name": "Intermenstrual Bleeding",
+            "conditionLabel": "Intermenstrual Bleeding",
+            "scopeAttr": "data-intermenstrual-bleeding-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "tranexamic acid",
+                "select": "tranexamic acid"
+            },
+            "startDate": {
+                "month": "January",
+                "day": "8",
+                "year": "2023"
+            },
+            "doseUnit": "mg",
+            "dose": "650",
+            "route": "Oral",
+            "frequency": "Three times a day",
+            "med2": {
+                "search": "norethindrone acetate",
+                "select": "norethindrone acetate"
+            },
+            "med3": {
+                "search": "mefenamic acid",
+                "select": "mefenamic acid"
+            },
+            "observeBelow": "Irregular Bleeding",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 29,
+            "name": "Irregular Bleeding",
+            "conditionLabel": "Irregular Bleeding",
+            "scopeAttr": "data-irregular-bleeding-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "Gallifrey",
+                "select": "Gallifrey"
+            },
+            "startDate": {
+                "month": "January",
+                "day": "10",
+                "year": "2021"
+            },
+            "doseUnit": "mg",
+            "dose": "5",
+            "route": "Oral",
+            "frequency": "Twice a day",
+            "med2": {
+                "search": "levonorgestrel",
+                "select": "levonorgestrel"
+            },
+            "med3": {
+                "search": "tranexamic acid",
+                "select": "tranexamic acid"
+            },
+            "observeBelow": "Infertility",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 30,
+            "name": "Infertility",
+            "conditionLabel": "Infertility",
+            "scopeAttr": "data-infertility-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "clomiphene citrate",
+                "select": "clomiphene citrate"
+            },
+            "startDate": {
+                "month": "May",
+                "day": "13",
+                "year": "2021"
+            },
+            "doseUnit": "mg",
+            "dose": "50",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "Gonal-F RFF Redi-ject",
+                "select": "Gonal-F RFF Redi-ject"
+            },
+            "med3": {
+                "search": "letrozole",
+                "select": "letrozole"
+            },
+            "observeBelow": "Menorrhagia",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 31,
+            "name": "Menorrhagia",
+            "conditionLabel": "Menorrhagia (Heavy Menstrual Bleeding)",
+            "scopeAttr": "data-menorrhagia-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "aminocaproic acid",
+                "select": "aminocaproic acid"
+            },
+            "startDate": {
+                "month": "January",
+                "day": "10",
+                "year": "2023"
+            },
+            "doseUnit": "mg",
+            "dose": "500",
+            "route": "Oral",
+            "frequency": "Three times a day",
+            "med2": {
+                "search": "oxaprozin",
+                "select": "oxaprozin"
+            },
+            "med3": {
+                "search": "oxaprozin",
+                "select": "oxaprozin"
+            },
+            "observeBelow": "Menopause",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 32,
+            "name": "Menopause",
+            "conditionLabel": "Menopause (No Period for Over a Year)",
+            "scopeAttr": "data-menopause-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "estradiol valerate",
+                "select": "estradiol valerate"
+            },
+            "startDate": {
+                "month": "March",
+                "day": "16",
+                "year": "2025"
+            },
+            "doseUnit": "Other",
+            "otherDoseUnitText": "mg",
+            "dose": "10",
+            "route": "Intramuscular",
+            "frequency": "Once a month",
+            "med2": {
+                "search": "paroxetine mesylate(menop.sym)",
+                "select": "paroxetine mesylate(menop.sym)"
+            },
+            "med3": {
+                "search": "paroxetine mesylate(menop.sym)",
+                "select": "paroxetine mesylate(menop.sym)"
+            },
+            "observeBelow": "Metrorrhagia",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 33,
+            "name": "Metrorrhagia",
+            "conditionLabel": "Metrorrhagia (Abnormal Uterine Bleeding)",
+            "scopeAttr": "data-metrorrhagia-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "megestrol",
+                "select": "megestrol"
+            },
+            "startDate": {
+                "month": "January",
+                "day": "11",
+                "year": "2024"
+            },
+            "doseUnit": "mg",
+            "dose": "20",
+            "route": "Oral",
+            "frequency": "Twice a day",
+            "med2": {
+                "search": "desmopressin",
+                "select": "desmopressin"
+            },
+            "med3": {
+                "search": "desmopressin",
+                "select": "desmopressin"
+            },
+            "observeBelow": "Myomectomy",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 34,
+            "name": "Myomectomy",
+            "conditionLabel": "Myomectomy (Removal of Fibroids Surgically)",
+            "scopeAttr": "data-myomectomy-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "observeBelow": "Ovarian Cyst",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "meloxicam",
+                "select": "meloxicam"
+            },
+            "startDate": {
+                "month": "May",
+                "day": "11",
+                "year": "2020"
+            },
+            "doseUnit": "mg",
+            "dose": "15",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "meloxicam",
+                "select": "meloxicam"
+            },
+            "med3": {
+                "search": "meloxicam",
+                "select": "meloxicam"
+            }
+        },
+        {
+            "caseNum": 35,
+            "name": "Ovarian Cyst",
+            "conditionLabel": "Ovarian Cyst(s)",
+            "scopeAttr": "data-ovarian-cyst-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "norgestimate-ethinyl estradiol",
+                "select": "norgestimate-ethinyl estradiol"
+            },
+            "startDate": {
+                "month": "January",
+                "day": "11",
+                "year": "2023"
+            },
+            "doseUnit": "mg",
+            "dose": "0.25-0.035",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "Syeda",
+                "select": "Syeda"
+            },
+            "med3": {
+                "search": "Syeda",
+                "select": "Syeda"
+            },
+            "observeBelow": "Ovarian Cyst Removed",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 36,
+            "name": "Ovarian Cyst Removed",
+            "conditionLabel": "Ovarian Cyst Removed Surgically",
+            "scopeAttr": "data-ovarian-cyst-removed-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "observeBelow": "Ovulatory Dysfunction",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "Lofena",
+                "select": "Lofena"
+            },
+            "startDate": {
+                "month": "February",
+                "day": "8",
+                "year": "2024"
+            },
+            "doseUnit": "mg",
+            "dose": "25",
+            "route": "Oral",
+            "frequency": "Three times a day",
+            "med2": {
+                "search": "Lofena",
+                "select": "Lofena"
+            },
+            "med3": {
+                "search": "Lofena",
+                "select": "Lofena"
+            }
+        },
+        {
+            "caseNum": 37,
+            "name": "Ovulatory Dysfunction",
+            "conditionLabel": "Ovulatory Dysfunction",
+            "scopeAttr": "data-ovulatory-dysfunction-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "Femara",
+                "select": "Femara"
+            },
+            "startDate": {
+                "month": "April",
+                "day": "6",
+                "year": "2021"
+            },
+            "doseUnit": "mg",
+            "dose": "2.5",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "Clomid",
+                "select": "Clomid"
+            },
+            "med3": {
+                "search": "Clomid",
+                "select": "Clomid"
+            },
+            "observeBelow": "Pelvic Cramping",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 38,
+            "name": "Pelvic Cramping",
+            "conditionLabel": "Pelvic Cramping",
+            "scopeAttr": "data-pelvic-cramping-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "dicyclomine",
+                "select": "dicyclomine"
+            },
+            "startDate": {
+                "month": "April",
+                "day": "12",
+                "year": "2020"
+            },
+            "doseUnit": "mg",
+            "dose": "40",
+            "route": "Oral",
+            "frequency": "Four times a day",
+            "med2": {
+                "search": "Levsin",
+                "select": "Levsin"
+            },
+            "med3": {
+                "search": "Levsin",
+                "select": "Levsin"
+            },
+            "observeBelow": "Pelvic Inflammatory Disease",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 39,
+            "name": "Pelvic Inflammatory Disease",
+            "conditionLabel": "Pelvic Inflammatory Disease (PID)",
+            "scopeAttr": "data-pid-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "ceftriaxone",
+                "select": "ceftriaxone"
+            },
+            "startDate": {
+                "month": "January",
+                "day": "8",
+                "year": "2024"
+            },
+            "doseUnit": "g",
+            "dose": "2",
+            "route": "Intravenous",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "cefixime",
+                "select": "cefixime"
+            },
+            "med3": {
+                "search": "cefixime",
+                "select": "cefixime"
+            },
+            "observeBelow": "Pelvic Pain",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 40,
+            "name": "Pelvic Pain",
+            "conditionLabel": "Pelvic Pain",
+            "scopeAttr": "data-pelvic-pain-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "diclofenac potassium",
+                "select": "diclofenac potassium"
+            },
+            "startDate": {
+                "month": "January",
+                "day": "9",
+                "year": "2022"
+            },
+            "doseUnit": "mg",
+            "dose": "50",
+            "route": "Oral",
+            "frequency": "Three times a day",
+            "med2": {
+                "search": "piroxicam",
+                "select": "piroxicam"
+            },
+            "med3": {
+                "search": "piroxicam",
+                "select": "piroxicam"
+            },
+            "observeBelow": "Pelvic Pressure",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 41,
+            "name": "Pelvic Pressure",
+            "conditionLabel": "Pelvic Pressure",
+            "scopeAttr": "data-pelvic-pressure-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "mirabegron",
+                "select": "mirabegron"
+            },
+            "startDate": {
+                "month": "April",
+                "day": "12",
+                "year": "2023"
+            },
+            "doseUnit": "mg",
+            "dose": "25",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "solifenacin",
+                "select": "solifenacin"
+            },
+            "med3": {
+                "search": "solifenacin",
+                "select": "solifenacin"
+            },
+            "observeBelow": "Polypectomy",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 42,
+            "name": "Polypectomy",
+            "conditionLabel": "Polypectomy",
+            "scopeAttr": "data-polypectomy-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "observeBelow": "PCOS",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "ketoprofen",
+                "select": "ketoprofen"
+            },
+            "startDate": {
+                "month": "January",
+                "day": "10",
+                "year": "2024"
+            },
+            "doseUnit": "mg",
+            "dose": "50",
+            "route": "Oral",
+            "frequency": "Three times a day",
+            "med2": {
+                "search": "ketoprofen",
+                "select": "ketoprofen"
+            },
+            "med3": {
+                "search": "ketoprofen",
+                "select": "ketoprofen"
+            }
+        },
+        {
+            "caseNum": 43,
+            "name": "PCOS",
+            "conditionLabel": "Polycystic Ovarian Syndrome (PCOS)",
+            "scopeAttr": "data-pcos-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "metformin",
+                "select": "metformin"
+            },
+            "startDate": {
+                "month": "March",
+                "day": "6",
+                "year": "2024"
+            },
+            "doseUnit": "mg",
+            "dose": "500",
+            "route": "Oral",
+            "frequency": "Twice a day",
+            "med2": {
+                "search": "Actos",
+                "select": "Actos"
+            },
+            "med3": {
+                "search": "Actos",
+                "select": "Actos"
+            },
+            "observeBelow": "Premenstrual Syndrome",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 44,
+            "name": "Premenstrual Syndrome",
+            "conditionLabel": "Premenstrual Syndrome (PMS)",
+            "scopeAttr": "data-pms-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "fluoxetine",
+                "select": "fluoxetine"
+            },
+            "startDate": {
+                "month": "February",
+                "day": "8",
+                "year": "2023"
+            },
+            "doseUnit": "mg",
+            "dose": "10",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "Zoloft",
+                "select": "Zoloft"
+            },
+            "med3": {
+                "search": "Zoloft",
+                "select": "Zoloft"
+            },
+            "observeBelow": "Salpingo-oophorectomy",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 45,
+            "name": "Salpingo-oophorectomy",
+            "conditionLabel": "Salpingo-oophorectomy Unilateral",
+            "scopeAttr": "data-salpingo-oophorectomy-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "observeBelow": "STD",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "venlafaxine",
+                "select": "venlafaxine"
+            },
+            "startDate": {
+                "month": "February",
+                "day": "11",
+                "year": "2023"
+            },
+            "doseUnit": "mg",
+            "dose": "75",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "venlafaxine",
+                "select": "venlafaxine"
+            },
+            "med3": {
+                "search": "venlafaxine",
+                "select": "venlafaxine"
+            }
+        },
+        {
+            "caseNum": 46,
+            "name": "STD",
+            "conditionLabel": "Sexually Transmitted Disease (Chlamydia)",
+            "scopeAttr": "data-std-scope",
+            "onset": {
+                "month": "January",
+                "day": "7",
+                "year": "2014"
+            },
+            "med1": {
+                "search": "azithromycin",
+                "select": "azithromycin"
+            },
+            "startDate": {
+                "month": "February",
+                "day": "10",
+                "year": "2017"
+            },
+            "doseUnit": "mg",
+            "dose": "250",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "levofloxacin",
+                "select": "levofloxacin"
+            },
+            "med3": {
+                "search": "levofloxacin",
+                "select": "levofloxacin"
+            },
+            "observeBelow": "Unilateral Oophorectomy",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 47,
+            "name": "Unilateral Oophorectomy",
+            "conditionLabel": "Unilateral Oophorectomy",
+            "scopeAttr": "data-unilateral-oophorectomy-scope",
+            "onset": {
+                "month": "January",
+                "day": "11",
+                "year": "2014"
+            },
+            "observeBelow": "Uterine Artery Embolization",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "Depo-Estradiol",
+                "select": "Depo-Estradiol"
+            },
+            "startDate": {
+                "month": "March",
+                "day": "12",
+                "year": "2021"
+            },
+            "doseUnit": "Other",
+            "otherDoseUnitText": "mL",
+            "dose": "5",
+            "route": "Intramuscular",
+            "frequency": "Once a month",
+            "med2": {
+                "search": "Depo-Estradiol",
+                "select": "Depo-Estradiol"
+            },
+            "med3": {
+                "search": "Depo-Estradiol",
+                "select": "Depo-Estradiol"
+            }
+        },
+        {
+            "caseNum": 48,
+            "name": "Uterine Artery Embolization",
+            "conditionLabel": "Uterine Artery Embolization",
+            "scopeAttr": "data-uae-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "observeBelow": "Uterine Dilation Curettage",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "etodolac",
+                "select": "etodolac"
+            },
+            "startDate": {
+                "month": "February",
+                "day": "12",
+                "year": "2021"
+            },
+            "doseUnit": "mg",
+            "dose": "400",
+            "route": "Oral",
+            "frequency": "Twice a day",
+            "med2": {
+                "search": "etodolac",
+                "select": "etodolac"
+            },
+            "med3": {
+                "search": "etodolac",
+                "select": "etodolac"
+            }
+        },
+        {
+            "caseNum": 49,
+            "name": "Uterine Dilation Curettage",
+            "conditionLabel": "Uterine Dilation and Curettage",
+            "scopeAttr": "data-udc-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "observeBelow": "Uterine Fibroids",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "Cleocin HCl",
+                "select": "Cleocin HCl"
+            },
+            "startDate": {
+                "month": "February",
+                "day": "6",
+                "year": "2023"
+            },
+            "doseUnit": "mg",
+            "dose": "75",
+            "route": "Oral",
+            "frequency": "Twice a day",
+            "med2": {
+                "search": "Cleocin HCl",
+                "select": "Cleocin HCl"
+            },
+            "med3": {
+                "search": "Cleocin HCl",
+                "select": "Cleocin HCl"
+            }
+        },
+        {
+            "caseNum": 50,
+            "name": "Uterine Fibroids",
+            "conditionLabel": "Uterine Fibroids (Leiomyomas)",
+            "scopeAttr": "data-uterine-fibroids-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "Ella",
+                "select": "Ella"
+            },
+            "startDate": {
+                "month": "January",
+                "day": "9",
+                "year": "2024"
+            },
+            "doseUnit": "mg",
+            "dose": "30",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "leuprolide acetate (3 month)",
+                "select": "leuprolide acetate (3 month)"
+            },
+            "med3": {
+                "search": "leuprolide acetate (3 month)",
+                "select": "leuprolide acetate (3 month)"
+            },
+            "observeBelow": "Uterine Polyps",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 51,
+            "name": "Uterine Polyps",
+            "conditionLabel": "Uterine Polyps",
+            "scopeAttr": "data-uterine-polyps-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "ketorolac",
+                "select": "ketorolac"
+            },
+            "startDate": {
+                "month": "February",
+                "day": "2",
+                "year": "2022"
+            },
+            "doseUnit": "mg",
+            "dose": "10",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "naproxen",
+                "select": "naproxen"
+            },
+            "med3": {
+                "search": "naproxen",
+                "select": "naproxen"
+            },
+            "observeBelow": "Vaginal Atrophy",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 52,
+            "name": "Vaginal Atrophy",
+            "conditionLabel": "Vaginal Atrophy (From Menopause)",
+            "scopeAttr": "data-vaginal-atrophy-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "Premarin",
+                "select": "Premarin"
+            },
+            "startDate": {
+                "month": "April",
+                "day": "10",
+                "year": "2022"
+            },
+            "doseUnit": "mg",
+            "dose": "0.3",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "Imvexxy Maintenance Pack",
+                "select": "Imvexxy Maintenance Pack"
+            },
+            "med3": {
+                "search": "Imvexxy Maintenance Pack",
+                "select": "Imvexxy Maintenance Pack"
+            },
+            "observeBelow": "Vaginal Dryness",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 53,
+            "name": "Vaginal Dryness",
+            "conditionLabel": "Vaginal Dryness",
+            "scopeAttr": "data-vaginal-dryness-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "Premarin",
+                "select": "Premarin"
+            },
+            "startDate": {
+                "month": "April",
+                "day": "10",
+                "year": "2022"
+            },
+            "doseUnit": "mg",
+            "dose": "0.3",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "Imvexxy Maintenance Pack",
+                "select": "Imvexxy Maintenance Pack"
+            },
+            "med3": {
+                "search": "Imvexxy Maintenance Pack",
+                "select": "Imvexxy Maintenance Pack"
+            },
+            "observeBelow": "Vaginal Birth",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 54,
+            "name": "Vaginal Birth",
+            "conditionLabel": "Vaginal Birth (Postpartum Hemorrhage)",
+            "scopeAttr": "data-vaginal-birth-scope",
+            "onset": {
+                "month": "June",
+                "day": "6",
+                "year": "2021"
+            },
+            "observeBelow": "Vaginismus",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "Lidocaine Pain Relief",
+                "select": "Lidocaine Pain Relief"
+            },
+            "startDate": {
+                "month": "June",
+                "day": "7",
+                "year": "2021"
+            },
+            "doseUnit": "%",
+            "dose": "4",
+            "route": "Topical",
+            "frequency": "Twice a day",
+            "med2": {
+                "search": "Lidocaine Pain Relief",
+                "select": "Lidocaine Pain Relief"
+            },
+            "med3": {
+                "search": "Lidocaine Pain Relief",
+                "select": "Lidocaine Pain Relief"
+            }
+        },
+        {
+            "caseNum": 55,
+            "name": "Vaginismus",
+            "conditionLabel": "Vaginismus (Fear of Vaginal Penetration)",
+            "scopeAttr": "data-vaginismus-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "diazepam",
+                "select": "diazepam"
+            },
+            "startDate": {
+                "month": "March",
+                "day": "6",
+                "year": "2022"
+            },
+            "doseUnit": "mg",
+            "dose": "2",
+            "route": "Oral",
+            "frequency": "Once a day",
+            "med2": {
+                "search": "baclofen",
+                "select": "baclofen"
+            },
+            "med3": {
+                "search": "baclofen",
+                "select": "baclofen"
+            },
+            "observeBelow": "Frequent Yeast Infections",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 56,
+            "name": "Frequent Yeast Infections",
+            "conditionLabel": "Frequent Yeast Infections",
+            "scopeAttr": "data-yeast-infections-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "med1": {
+                "search": "fluconazole",
+                "select": "fluconazole"
+            },
+            "startDate": {
+                "month": "March",
+                "day": "12",
+                "year": "2022"
+            },
+            "doseUnit": "mg",
+            "dose": "50",
+            "route": "Oral",
+            "frequency": "Once a week",
+            "med2": {
+                "search": "clotrimazole",
+                "select": "clotrimazole"
+            },
+            "med3": {
+                "search": "clotrimazole",
+                "select": "clotrimazole"
+            },
+            "observeBelow": "Surgical Sterilization",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null
+        },
+        {
+            "caseNum": 57,
+            "name": "Have you had your first menstrual period?",
+            "conditionLabel": "Have you had your first menstrual period?",
+            "question": "Have you had your first menstrual period?",
+            "answer": "yes",
+            "date": {
+                "month": "January",
+                "day": "1",
+                "year": "2023"
+            }
+        },
+        {
+            "caseNum": 58,
+            "name": "Are you still menstruating?",
+            "conditionLabel": "Are you still menstruating?",
+            "question": "Are you still menstruating?",
+            "answer": "yes"
+        },
+        {
+            "caseNum": 59,
+            "name": "Last Pap Smear",
+            "type": "mandatory",
+            "papSmearDateQuestion": "What was the date of your last Pap smear?",
+            "papSmearResultQuestion": "What was the result of your last Pap smear?",
+            "papSmearDate": {
+                "month": "January",
+                "day": "1",
+                "year": "2023"
+            },
+            "papSmearResult": "Normal"
+        },
+        {
+            "caseNum": 60,
+            "name": "Are you able to conceive children?",
+            "type": "mandatory",
+            "conditionLabel": "Are you able to conceive children?",
+            "question": "Are you able to conceive children?",
+            "answer": "no",
+            "reason": "other",
+            "reasonQuestion": "What is the reason you are unable to conceive?"
+        },
+        {
+            "caseNum": 61,
+            "name": "Are you using birth control currently?",
+            "conditionLabel": "Are you using birth control currently?",
+            "question": "Are you using birth control currently?",
+            "answer": "yes",
+            "birthControlType": "Oral Contraceptives",
+            "startDate": {
+                "month": "January",
+                "day": "1",
+                "year": "2023"
+            }
+        },
+        {
+            "caseNum": 62,
+            "name": "Surgical Sterilization",
+            "conditionLabel": "Surgical Sterilization (Tubal Ligation)",
+            "scopeAttr": "data-surgical-sterilization-scope",
+            "onset": {
+                "month": "March",
+                "day": "11",
+                "year": "2019"
+            },
+            "observeBelow": "Tubal Ligation",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "Lofena",
+                "select": "Lofena"
+            },
+            "startDate": {
+                "month": "July",
+                "day": "9",
+                "year": "2024"
+            },
+            "doseUnit": "mg",
+            "dose": "25",
+            "route": "Oral",
+            "frequency": "Twice a day",
+            "med2": {
+                "search": "Lofena",
+                "select": "Lofena"
+            },
+            "med3": {
+                "search": "Lofena",
+                "select": "Lofena"
+            }
+        },
+        {
+            "caseNum": 63,
+            "name": "Tubal Ligation",
+            "conditionLabel": "Tubal Ligation (Tied Tubes)",
+            "scopeAttr": "data-tubal-ligation-scope",
+            "onset": {
+                "month": "June",
+                "day": "16",
+                "year": "2018"
+            },
+            "observeBelow": "Complete Hysterectomy",
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "tramadol",
+                "select": "tramadol"
+            },
+            "startDate": {
+                "month": "April",
+                "day": "14",
+                "year": "2022"
+            },
+            "doseUnit": "mg",
+            "dose": "50",
+            "route": "Oral",
+            "frequency": "As needed",
+            "med2": {
+                "search": "tramadol",
+                "select": "tramadol"
+            },
+            "med3": {
+                "search": "tramadol",
+                "select": "tramadol"
+            }
+        },
+        {
+            "caseNum": 64,
+            "name": "Complete Hysterectomy",
+            "conditionLabel": "Complete Hysterectomy",
+            "scopeAttr": "data-complete-hysterectomy-scope",
+            "onset": {
+                "month": "January",
+                "day": "1",
+                "year": "2020"
+            },
+            "navigateNext": true,
+            "nextSectionLabel": "Other/Surgery",
+            "nextSectionKeywords": [
+                "other",
+                "surgery"
+            ],
+            "step3Answer": "yes",
+            "step4Answer": "yes",
+            "step5Answer": null,
+            "med1": {
+                "search": "Depo-Estradiol",
+                "select": "Depo-Estradiol"
+            },
+            "startDate": {
+                "month": "January",
+                "day": "8",
+                "year": "2022"
+            },
+            "doseUnit": "Other",
+            "otherDoseUnitText": "mL",
+            "dose": "5",
+            "route": "Intramuscular",
+            "frequency": "Once a month",
+            "med2": {
+                "search": "Depo-Estradiol",
+                "select": "Depo-Estradiol"
+            },
+            "med3": {
+                "search": "Depo-Estradiol",
+                "select": "Depo-Estradiol"
+            }
+        }
+    ]
+}

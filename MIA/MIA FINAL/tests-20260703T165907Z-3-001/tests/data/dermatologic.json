@@ -1,0 +1,378 @@
+{
+    "section":  "Dermatologic",
+    "cases":  [
+                  {
+                      "caseNum":  1,
+                      "name":  "Acne",
+                      "conditionLabel":  "Acne",
+                      "scopeAttr":  "data-acne-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "clindamycin HCl",
+                                   "select":  "clindamycin HCl"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "10",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "75",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "isotretinoin",
+                                   "select":  "isotretinoin"
+                               },
+                      "med3":  {
+                                   "search":  "salicylic acid",
+                                   "select":  "salicylic acid"
+                               },
+                      "observeBelow":  "Actinic Keratosis",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  2,
+                      "name":  "Actinic Keratosis",
+                      "conditionLabel":  "Actinic Keratosis (Dry Patches Caused by Sun)",
+                      "scopeAttr":  "data-actinic-keratosis-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "fluorouracil",
+                                   "select":  "fluorouracil"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "10",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "%",
+                      "dose":  "5",
+                      "route":  "Topical",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "imiquimod",
+                                   "select":  "imiquimod"
+                               },
+                      "med3":  {
+                                   "search":  "Klisyri (250 mg)",
+                                   "select":  "Klisyri (250 mg)"
+                               },
+                      "observeBelow":  "Dry Skin",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  3,
+                      "name":  "Dry Skin",
+                      "conditionLabel":  "Dry Skin",
+                      "scopeAttr":  "data-dry-skin-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Dupixent Pen",
+                                   "select":  "Dupixent Pen"
+                               },
+                      "startDate":  {
+                                        "month":  "May",
+                                        "day":  "6",
+                                        "year":  "2021"
+                                    },
+                      "doseUnit":  "Other",
+                      "otherDoseUnitText":  "mg",
+                      "dose":  "300",
+                      "route":  "Subcutaneous",
+                      "frequency":  "Twice a week",
+                      "med2":  {
+                                   "search":  "tacrolimus",
+                                   "select":  "tacrolimus"
+                               },
+                      "med3":  {
+                                   "search":  "prednisone",
+                                   "select":  "prednisone"
+                               },
+                      "observeBelow":  "Vitiligo",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  4,
+                      "name":  "Vitiligo",
+                      "conditionLabel":  "Vitiligo",
+                      "scopeAttr":  "data-vitiligo-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Opzelura",
+                                   "select":  "Opzelura"
+                               },
+                      "startDate":  {
+                                        "month":  "June",
+                                        "day":  "7",
+                                        "year":  "2021"
+                                    },
+                      "doseUnit":  "%",
+                      "dose":  "1.5",
+                      "route":  "Topical",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "Azasan",
+                                   "select":  "Azasan"
+                               },
+                      "med3":  {
+                                   "search":  "methoxsalen (bulk)",
+                                   "select":  "methoxsalen (bulk)"
+                               },
+                      "observeBelow":  "Eczema",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  5,
+                      "name":  "Eczema",
+                      "conditionLabel":  "Eczema",
+                      "scopeAttr":  "data-eczema-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "pimecrolimus",
+                                   "select":  "pimecrolimus"
+                               },
+                      "startDate":  {
+                                        "month":  "April",
+                                        "day":  "12",
+                                        "year":  "2021"
+                                    },
+                      "doseUnit":  "%",
+                      "dose":  "1",
+                      "route":  "Topical",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "Eucrisa",
+                                   "select":  "Eucrisa"
+                               },
+                      "med3":  {
+                                   "search":  "CeraVe",
+                                   "select":  "CeraVe"
+                               },
+                      "observeBelow":  "Hives",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  6,
+                      "name":  "Hives",
+                      "conditionLabel":  "Hives/Urticaria",
+                      "scopeAttr":  "data-hives-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Xolair",
+                                   "select":  "Xolair"
+                               },
+                      "startDate":  {
+                                        "month":  "May",
+                                        "day":  "6",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "Other",
+                      "otherDoseUnitText":  "mg/2ml",
+                      "dose":  "150",
+                      "route":  "Subcutaneous",
+                      "frequency":  "Once a month",
+                      "med2":  {
+                                   "search":  "Loratadine-D",
+                                   "select":  "Loratadine-D"
+                               },
+                      "med3":  {
+                                   "search":  "famotidine",
+                                   "select":  "famotidine"
+                               },
+                      "observeBelow":  "Psoriasis",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  7,
+                      "name":  "Psoriasis",
+                      "conditionLabel":  "Psoriasis",
+                      "scopeAttr":  "data-psoriasis-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Cosentyx UnoReady Pen",
+                                   "select":  "Cosentyx UnoReady Pen"
+                               },
+                      "startDate":  {
+                                        "month":  "May",
+                                        "day":  "7",
+                                        "year":  "2021"
+                                    },
+                      "doseUnit":  "Other",
+                      "otherDoseUnitText":  "mg/2ml",
+                      "dose":  "300",
+                      "route":  "Subcutaneous",
+                      "frequency":  "Once a month",
+                      "med2":  {
+                                   "search":  "Otezla",
+                                   "select":  "Otezla"
+                               },
+                      "med3":  {
+                                   "search":  "adalimumab-aacf",
+                                   "select":  "adalimumab-aacf"
+                               },
+                      "observeBelow":  "Rosacea",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  8,
+                      "name":  "Rosacea",
+                      "conditionLabel":  "Rosacea",
+                      "scopeAttr":  "data-rosacea-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Finacea",
+                                   "select":  "Finacea"
+                               },
+                      "startDate":  {
+                                        "month":  "May",
+                                        "day":  "6",
+                                        "year":  "2021"
+                                    },
+                      "doseUnit":  "%",
+                      "dose":  "15",
+                      "route":  "Topical",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "sulfacetamide sodium",
+                                   "select":  "sulfacetamide sodium"
+                               },
+                      "med3":  {
+                                   "search":  "azelaic acid",
+                                   "select":  "azelaic acid"
+                               },
+                      "observeBelow":  "Psoriasis Variant",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  9,
+                      "name":  "Tattoo",
+                      "conditionLabel":  "Tattoo(s)",
+                      "scopeAttr":  "data-tattoo-scope",
+                      "onset":  {
+                                    "month":  "March",
+                                    "day":  "5",
+                                    "year":  "2021"
+                                },
+                      "med1":  {
+                                   "search":  "bacitracin",
+                                   "select":  "Antibiotic (bacitracin zinc)"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "15",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "Other",
+                      "otherDoseUnitText":  "unit/gram",
+                      "dose":  "500",
+                      "route":  "Topical",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "hydrocortisone",
+                                   "select":  "hydrocortisone"
+                               },
+                      "med3":  {
+                                   "search":  "vitamin E",
+                                   "select":  "Vitamin E"
+                               },
+                      "step3Keyword":  "ongoing issues",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  "yes",
+                      "observeBelow":  "Pruritis"
+                  },
+                  {
+                      "caseNum":  10,
+                      "name":  "Pruritis",
+                      "conditionLabel":  "Pruritis (Itching)",
+                      "scopeAttr":  "data-pruritis-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "diphenhydramine HCl",
+                                   "select":  "diphenhydramine HCl"
+                               },
+                      "startDate":  {
+                                        "month":  "May",
+                                        "day":  "5",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "Other",
+                      "otherDoseUnitText":  "mg",
+                      "dose":  "25",
+                      "route":  "Other",
+                      "otherRouteText":  "inj",
+                      "frequency":  "Once a month",
+                      "med2":  {
+                                   "search":  "Calamine Clear",
+                                   "select":  "Calamine Clear"
+                               },
+                      "med3":  {
+                                   "search":  "hydroxyzine pamoate",
+                                   "select":  "hydroxyzine pamoate"
+                               },
+                      "navigateNext":  true,
+                      "nextSectionLabel":  "Hematologic/Lymphatic",
+                      "nextSectionKeywords":  [
+                                                  "hematologic",
+                                                  "hematology",
+                                                  "lymphatic"
+                                              ],
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  }
+              ]
+}

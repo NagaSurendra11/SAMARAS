@@ -1,0 +1,195 @@
+﻿"Key","Summary","Description","URL"
+"SAM-2880","(MIA)Manual intake form>Begin form> Enable 'Talk to Mia'>While MIA is responding, clicking ""Go to Next Section"" causes continuous ""Validating"" and then shows error ""Voice Agent unmounted while waiting for validation.""-(Medium)","(MIA)Manual intake form>Begin form> Enable 'Talk to Mia'>Musculoskeletal>Answer the question """"Back pain"""" as Yes and fill all the follow up questions > For rest of the questions chose as """"No"""">Before clicking on """"Go to Next section >Interact with the MIA(Ask any question)>while the MIA is responding click on """"Go to Next section"""">Here continuously displaying as """"Validating """" after few seconds  displayed the error message â€œVoice Agent unmounted while waiting for validation.â€-(Medium)  
+Note: Not consistent""
+","https://samaras-ai.atlassian.net/browse/SAM-2880"
+"SAM-2890","MIA > Medical history form > Even after providing proper medications and treatments, the system sometimes allows proceeding to the next section and sometimes throws an error - High","MIA > Medical history form > Even after providing proper medications and treatments, the system sometimes allows proceeding to the next section and sometimes throws an error - High","https://samaras-ai.atlassian.net/browse/SAM-2890"
+"SAM-2894","(MIA)Manual intake form>Begin form> complete few sections>Current section(i.e,.Cancer)>Move using left navigation go to previous sections(Ex: Cardiovascular)>Here displaying list of issues:-(Medium)","(MIA)Manual intake form>Begin form> complete few sections>Current section(i.e,.Cancer)>Move using left navigation go to previous sections(Ex: Cardiovascular)>Here displaying list of issues:-(Medium)Here showing 'Warning' icon for completed sections('Cardiovascular section')Unable to move back to current section ' Cancer' using left navigation section","https://samaras-ai.atlassian.net/browse/SAM-2894"
+"SAM-2896","(MIA)Manual intake form>Enable 'Talk to Mia'>Questionnaire>select a condition> for Was it diagnosed by a healthcare provider? question answered as 'No'>here displaying 'Symptom reported only'>it should display an 'Input box' to mention symptoms-(Medium)","(MIA)Manual intake form>Begin form> Enable 'Talk to Mia'>Questionnaire>select a condition as 'Yes'(Ex: Hearing Loss)> for Was it diagnosed by a healthcare provider? question answered as 'No'>here displaying 'Symptom reported only (no medical diagnosis)?'>here cannot respond with 'No' and showing error validation, instead it should display an 'Input box' to mention symptoms-(Medium)","https://samaras-ai.atlassian.net/browse/SAM-2896"
+"SAM-2900","MIA (1920x 1080, 1680 x 1050, 1400 x 1050) resolutions > AI Voice Intake Agent popup > Talk to Mia >  start a new session > End session, is overlapping with Back button - (Medium)","MIA (1920x 1080, 1680 x 1050, 1400 x 1050) resolutions > AI Voice Intake Agent popup > Talk to Mia >  start a new session > End session, is overlapping with Back button - (Medium)1440 x 1050","https://samaras-ai.atlassian.net/browse/SAM-2900"
+"SAM-2907","(MIA)Manual>Begin form>Enable 'Talk to Mia'> Questionnaire>Glasses/Contacts>Medication name>enter eye drops name without the percentage>Go to next section>Displaying validation for both instead should display for only medication name-(Medium)","(MIA)Manual intake form>Begin form> Enable 'Talk to Mia'> Questionnaire>Eyes ,ears and throat and Nose section>Glasses/Contacts >Medication name >enter the eye drops name  without the percentage(Ex: Lubricating eye drops)>Go to next section>Displaying the validation for both medication name and the dosage instead it should display the for only medication name-(Medium)","https://samaras-ai.atlassian.net/browse/SAM-2907"
+"SAM-2908","(MIA) Manual intake form > Begin form > Enable Talk to Mia > Select a section > choose â€œNot sureâ€ for â€œany medications you are not taking?â€ > Go to next section > return via left nav > click Next again > validation message appears (Medium)","(MIA)Manual intake form>Begin form> Enable 'Talk to Mia'>Select a section> fill as 'Not sure' for 'any medications you are not taking that you should be taking?' and click on 'Go to next session'>here able to move to next section>using left navigation, go back to previous section and click on 'Go to next session' again>now showing validation message-(Medium)","https://samaras-ai.atlassian.net/browse/SAM-2908"
+"SAM-2909","(MIA)Manual intake form>Begin form> Enable 'Talk to Mia'>Cardiovascular>Coronary Artery Bypass Graft Surgery (CABG) >Here ,the question """"was it diagnosed or the confirmed by the health care provider question is not required -(Medium)","(MIA)Manual intake form>Begin form> Enable 'Talk to Mia'>Cardiovascular>Coronary Artery Bypass Graft Surgery (CABG) >Here ,the question """"was it diagnosed or the confirmed by the health care provider question is not required -(Medium)  
+Note:As  CABG is a surgical procedure performed by a healthcare provider","https://samaras-ai.atlassian.net/browse/SAM-2909"
+"SAM-2911","(MIA)Manual intake form>Begin form> Enable 'Talk to Mia'>questionnaire>If the medication is gel>Dosage field accepts only percentage values as valid input, instead of allowing free-text dosage instructions.(Ex: apply thin layer)-(Medium)","(MIA)Manual intake form>Begin form> Enable 'Talk to Mia'>questionnaire>If the medication is gel>Dosage field accepts only percentage values as valid input, instead of allowing free-text dosage instructions.(Ex: apply thin layer)-(Medium)","https://samaras-ai.atlassian.net/browse/SAM-2911"
+"SAM-2912","(MIA)Manual intake form > Enable 'Talk to Mia'>Answer questionnaire>If user inactive for a few minutes, MIA becomes offline and displays â€œBack to Homeâ€ option>click on ""Go to Next section"">Here displaying error â€œVoice Agent is not connected.â€-(High)","(MIA)Manual intake form>Begin form> Enable 'Talk to Mia'>Answer the questionnaire>If the user is inactive for a few minutes, MIA becomes offline and displays the â€œBack to Homeâ€ option. >click on ""Go to Next section"">Here displaying the error â€œVoice Agent is not connected.â€-(High)","https://samaras-ai.atlassian.net/browse/SAM-2912"
+"SAM-2914","QA Suggestion: MIA > Fill the form > Medication Details > Frequency dropdown > It would be better to include an â€œEvery afternoonâ€ option.","QA Suggestion: MIA > Fill the form > Medication Details > Frequency dropdown > It would be better to include an â€œEvery afternoonâ€ option.
+","https://samaras-ai.atlassian.net/browse/SAM-2914"
+"SAM-2975","MIA > Fill the form > Start Date field> The helper text â€œPick Unknown for any part the patient cannot recallâ€ is displayed both before and after entering  valid date>Should this message be visible even after the field is filled>Is this expected Behaviour?","MIA > Fill the form > Start Date field> The helper text â€œPick Unknown for any part the patient cannot recallâ€ is displayed both before and after entering a valid date> Should this message be visible even after the field is filled>Is this expected Behaviour?
+","https://samaras-ai.atlassian.net/browse/SAM-2975"
+"SAM-2977"," MIA > Fill the form > Medication Details > The asterisk (*) for the Dosage field is not displayed in red like other mandatory fields.-(Low)"," MIA > Fill the form > Medication Details > The asterisk (\*) for the Dosage field is not displayed in red like other mandatory fields.-(Low)
+","https://samaras-ai.atlassian.net/browse/SAM-2977"
+"SAM-2987","(MIA) > Enable the Agent > Agent voice  sometimes sounds harsh/distorted while saying â€œI am here to helpâ€ â€“ (Medium)","(MIA) > Enable the Agent > Agent voice  sometimes sounds harsh/distorted while saying â€œI am here to helpâ€ â€“ (Medium)","https://samaras-ai.atlassian.net/browse/SAM-2987"
+"SAM-2998","(MIA) > Demographics >Contact Information> For the Cellular Phone Number field, there is no country code selection option, and the field is accepting Vonage/virtual numbers as valid and moving to the next section Is this expected behaviour?","(MIA) > Demographics >Contact Information> For the Cellular Phone Number field, there is no country code selection option, and the field is accepting Vonage/virtual numbers as valid and moving to the next section Is this expected behaviour?
+","https://samaras-ai.atlassian.net/browse/SAM-2998"
+"SAM-3000"," MIA > Enable MIA > Medical History Form > Eyes, Ears, Nose & Throat > Fill the data and click Go to Next Subsection â€” it navigates directly to the next section, but the agent does not saying â€œMoving to next sectionâ€ before proceeding- (Medium)"," MIA > Enable MIA > Medical History Form > Eyes, Ears, Nose & Throat > Fill the data and click Go to Next Subsection â€” it navigates directly to the next section, but the agent does not saying â€œMoving to next sectionâ€ before proceeding- (Medium)
+","https://samaras-ai.atlassian.net/browse/SAM-3000"
+"SAM-3001","(Only Windows ) MIA > Patient consent Form, is not showing completely and displaying the Inner scroll- Medium","(Only Windows ) MIA > Patient consent Form, is not showing completely and displaying the Inner scroll- Medium","https://samaras-ai.atlassian.net/browse/SAM-3001"
+"SAM-3003","(UI) MIA > In any section > Enter off-label medications > Go to Next Subsection > Off-Label Medications right drawer is displayed > UI text/count formatting is unclear and inconsistent-(Medium)","(UI) MIA > In any section > Enter off-label medications > Go to Next Subsection > Off-Label Medications right drawer is displayed > UI text/count formatting is unclear and inconsistent-(Medium)  
+1.Below Off-Label Medications, it displays â€œ1 need attention Â· 1 resolvedâ€, which is not very clear/readable.  
+2.The label shows â€œNeeds Your Attention .1â€ with an improper separator, while Resolved 1 has no separator at all, causing inconsistency. Expected a clear and consistent separator format such as Needs Your Attention - 1 / Resolved - 1 or Needs Your Attention: 1 / Resolved: 1.
+","https://samaras-ai.atlassian.net/browse/SAM-3003"
+"SAM-3005","MIA Agent Introduction? It is not saying completely and changed the text-(Medium)","MIA Agent Introduction? It is not saying completely and changed the text-(Medium)""Hi, there! I'm MIA, your medical intake assistant. I'm here to help you fill out your medical history as part of the clinical trial enrollment process. A few things to know before we start: I can answer questions about the form and use my clinical knowledge to flag anything that may need attention, but I'm not a medical provider â€” this session is for trial intake only, not for medical care or clinical decisions. With that said, let's walk through this together. Feel free to ask me anything as we go.""","https://samaras-ai.atlassian.net/browse/SAM-3005"
+"SAM-3006"," MIA >any section > Enter two off-label medications> Go to Next Subsection > Off-Label Medications right drawer displayed > Marked as  off-label &Resolved, the right drawer does not automatically close  ,until the user manually clicks the X icon.(Medium)"," MIA > In any section > Enter two off-label medications > Go to Next Subsection > Off-Label Medications right drawer is displayed > After marking both medications as off-label and they are moved to Resolved, the right drawer does not automatically close and remains open until the user manually clicks the X icon. Expected the drawer to auto-close once all medications are resolved-(Medium)
+","https://samaras-ai.atlassian.net/browse/SAM-3006"
+"SAM-3009","MIA>Fill the form>In any section > Enter two off-label medications>resolve them>close the Off medication Drawer>Here still displaying the warning symbol with the tool tip 'show 0 off label warnings' instead it should  disappear -(Medium)","MIA>Fill the form>In any section > Enter two off-label medications>resolve them>close the Off medication Drawer>Here still displaying the warning symbol with the tool tip 'show 0 off label warnings' instead it should  disappear -(Medium)
+","https://samaras-ai.atlassian.net/browse/SAM-3009"
+"SAM-3018","MIA > Enable MIA > Ears, Eyes, Nose & Throat Section > When asked which section I am currently in, the agent responds incorrectly as â€œYou are currently in the Medical History section focusing on peptic ulcersâ€ instead of the current section. (High)","MIA > Enable MIA > Ears, Eyes, Nose & Throat Section > When asked which section I am currently in, the agent responds incorrectly as â€œYou are currently in the Medical History section focusing on peptic ulcersâ€ instead of the current Ears, Eyes, Nose & Throat section. (High)
+","https://samaras-ai.atlassian.net/browse/SAM-3018"
+"SAM-3022","MIA>Genitourinary section>For 'Spontaneous Abortion/Surgical Abortion(D&C)>the question 'Are there any medications you are not taking that you should be taking ?'is missing>Is this Expected?","MIA>Genitourinary section>For 'Spontaneous Abortion/Surgical Abortion(D&C)>the question 'Are there any medications you are not taking that you should be taking ?'is missing>Is this Expected?
+","https://samaras-ai.atlassian.net/browse/SAM-3022"
+"SAM-3023","MIA > Fill form > In any section (e.g., Ears/Eyes/Nose), enter medication; dose auto-fills. Leave mandatory fields (Frequency/Start Date) blank, click Add. Toast shown, but fields arenâ€™t highlighted- (Medium).","MIA > Fill the Form > Any Section (Ex: Ears, Eyes, Nose & Throat) > Enter medication name >dose unit and dosage  are Auto filled and  leave other Mandatory fields( Frequency )blank > Click Add Medication > A toast message â€œPlease fill in the current/previous medication details before adding anotherâ€ is displayed, but the mandatory fields (Frequency/Start Date) is not specifically highlighted/pointed out for user correction. -(Medium)
+","https://samaras-ai.atlassian.net/browse/SAM-3023"
+"SAM-3025","MIA>Genitourinary section >For the Below mentioned conditions >Question 'Were there any other medicines/treatments that did not work?' is missing-(Medium)","MIA>Genitourinary section >For the Below mentioned conditions >Question 'Were there any other medicines/treatments that did not work?' is missing-(Medium))  
+Condition Names:  
+Menorrhagia (Heavy Menstrual Bleeding)â€‰\*  
+Menopause (No Period for Over a Year)â€‰  
+Metrorrhagia (Abnormal Uterine Bleeding)â€‰\*  
+Myomectomy (Removal of Fibroids Surgically)â€‰  
+Ovarian Cyst(s)â€‰\*  
+Ovulatory Dysfunctionâ€‰\*  
+Pelvic Crampingâ€‰\*  
+Pelvic Inflammatory Disease (PID)â€‰\*  
+Pelvic Painâ€‰\*  
+Pelvic Pressureâ€‰\*  
+Polycystic Ovarian Syndrome (PCOS)â€‰\*  
+Premenstrual Syndrome (PMS)â€‰\*  
+Sexually Transmitted Diseaseâ€‰\*  
+Uterine Fibroids (Leiomyomas)â€‰\*  
+Uterine Polypsâ€‰\*  
+Vaginal Atrophy (From Menopause)â€‰\*  
+Vaginal Drynessâ€‰\*  
+Vaginismus (Fear of Vaginal Penetration)â€‰\*  
+Frequent Yeast Infections
+","https://samaras-ai.atlassian.net/browse/SAM-3025"
+"SAM-3027","MIA > Genitourinary, for procedural history options/Conditions> only the following three questions are displayed>Is this Expected ?","MIA > Genitourinary, for procedural history options/Conditions> only the following three questions are displayed>Is this Expected ?  
+Questions Displayed:  
+When did it occur (date)?  
+Did you receive any follow-up care or medications?  
+Were there any other medicines/treatments that did not work?  
+Conditions/Procedures:  
+Vaginal Birthâ€‰\*  
+Surgical Sterilizationâ€‰\*  
+Tubal Ligation (Tied Tubes)â€‰\*  
+Complete Hysterectomyâ€‰\*  
+Uterine Dilation and Curettageâ€‰\*  
+Uterine Artery Embolizationâ€‰\*  
+Unilateral Oophorectomyâ€‰\*  
+Salpingo-oophorectomy Unilateralâ€‰\*  
+Polypectomyâ€‰\*  
+Ovarian Cyst Removed Surgicallyâ€‰\*  
+Myomectomy (Removal of Fibroids Surgically)â€‰\*  
+Hysterectomy with Oophorectomy (Includes Ovaries)â€‰\*  
+Hysterectomy â€“ Partial Uterus Onlyâ€‰\*  
+Hysteroscopy  
+High-Intensity Focused Ultrasound for Fibroid Destructionâ€‰\*  
+Endometriosis Lesion Ablationâ€‰\*  
+Endometrial Biopsyâ€‰\*  
+Endometrial Ablationâ€‰\*  
+Abortion - Surgical D & Câ€‰\*
+","https://samaras-ai.atlassian.net/browse/SAM-3027"
+"SAM-3028","MIA>Genitourinary section >For the Below mentioned conditions >Question 'Are there any medications you are not taking that you should be taking?' is missing-(Medium)","MIA>Genitourinary section >For the Below mentioned conditions >Question 'Are there any medications you are not taking that you should be taking?' is missing-(Medium)  
+conditions:  
+Cysts or Lumps in Breasts   
+Endometrial Polyp
+","https://samaras-ai.atlassian.net/browse/SAM-3028"
+"SAM-3029"," MIA > Genitourinary > For some of the conditions > On selecting Yes for Have you received any treatment or follow-up procedures> Medication Details section is displayed instead of treatment/follow-up procedure input fields. -(Medium)","MIA > Genitourinary > For some of the conditions > On selecting Yes for Have you received any treatment or follow-up procedures> Medication Details section is displayed instead of treatment/follow-up procedure input fields. -(Medium)  
+Condition names:  
+Abnormal Pap smear  
+Cervical Polypâ€‰\*  
+Cysts or Lumps in Breastsâ€‰\*  
+Endometrial Polypâ€‰\*  
+Human Papillomavirus (HPV)â€‰\*  
+Ovarian Cyst(s)â€‰\*  
+Infertilityâ€‰\*
+
+","https://samaras-ai.atlassian.net/browse/SAM-3029"
+"SAM-3031","MIA >Medical History > Genitourinary >   Infertility Treatment > â€œWhat type of treatment was received?â€ dropdown opens with blank/empty options list instead of displaying selectable values -(Medium)","MIA >Medical History > Genitourinary >   Infertility Treatment > â€œWhat type of treatment was received?â€ dropdown opens with blank/empty options list instead of displaying selectable values -(Medium)
+","https://samaras-ai.atlassian.net/browse/SAM-3031"
+"SAM-3033","(MIA) > Form > Medical History > Medication 1 > Enter an off-label medication (e.g., Dolo) > Click + Add Medication > Medication 2 > Enter the same medication > Navigate to another field (e.g., Dose) >Medication 2 name disappears ","(MIA) > Form > Medical History > Medication 1 > Enter an off-label medication (e.g., Dolo) > Click + Add Medication > Medication 2 > Enter the same medication > Navigate to another field (e.g., Dose) >Medication 2 name disappears -(Medium) 
+","https://samaras-ai.atlassian.net/browse/SAM-3033"
+"SAM-3035","(MIA)CQ: Medical History > Form Filling > Enter an off-label medication > Click Go to Next Subsection â†’ Right drawer shows Navigate / Enter (Jump) / Esc options but they are not workingâ€” is this expected behavior? ","(MIA)CQ:  Medical History > Form Filling > Enter an off-label medication > Click Go to Next Subsection â†’ Right drawer shows Navigate / Enter (Jump) / Esc options but they are not workingâ€” is this expected behavior?","https://samaras-ai.atlassian.net/browse/SAM-3035"
+"SAM-3036","(MIA) > Fill Form > Add off-label medication > Next Subsection > Verify drawer opens under Needs Your Attention > Click right arrow > Change to another off-label medication > Verify item shows under Resolved (1) with â€œ1 changedâ€ and warning count reduced.","(MIA) > Fill the Form > Enter an off-label medication > Click Go to Next Subsection > Right drawer opens under Needs Your Attention > Click right arrow > Change the medication name to another off-label medication > In the right drawer it is displayed under Resolved (1) with status â€œ1 changedâ€ and the warning label count also decreasedÂ -(Medium)Â ","https://samaras-ai.atlassian.net/browse/SAM-3036"
+"SAM-3039","(MIA) > Fill Form > Enter off-label medication > Next Subsection > Verify drawer opens under Needs Your Attention > Click Right Arrow / No, let me change > Change to another off-label medication > Verify Start Date and Frequency are not reset to default.","MIA) > Fill the Form > Enter an off-label medication > Click Go to Next Subsection > Right drawer opens under Needs Your Attention > Click Right Arrow / No, let me change > Edit medication with another off-label value >Start Date and Frequency fields are not reset to default -(Medium)","https://samaras-ai.atlassian.net/browse/SAM-3039"
+"SAM-3041","(MIA) Form> Enter an off-label medication > Click Go to Next Subsection > Right drawer opens under Needs Your Attention > â€œNo, let me changeâ€>drawer closes and navigates to field, whereas clicking the right arrow icon keeps the drawer open -(Medium)","(MIA) > Fill the Form > Enter an off-label medication > Click Go to Next Subsection > Right drawer opens under Needs Your Attention > Click â€œNo, let me changeâ€>drawer closes and navigates to field, whereas clicking the right arrow icon keeps the drawer open -(Medium)
+","https://samaras-ai.atlassian.net/browse/SAM-3041"
+"SAM-3044","MIA >Test Environment > Pulmonary/Respiratory â€” after marking all questions as â€œNoâ€ and navigating to the next subsection, the system successfully moves forward but the agent fails to say â€œProceed with the next sectionâ€ (Medium)","MIA >Test Environment > Pulmonary/Respiratory â€” after marking all questions as â€œNoâ€ and navigating to the next subsection, the system successfully moves forward but the agent fails to say â€œProceed with the next sectionâ€ (Medium)
+","https://samaras-ai.atlassian.net/browse/SAM-3044"
+"SAM-3046","(MIA)CQ:  Consent > After navigating to Patient Demographics, Back button is disabled and user cannot return to Consent. If this is expected behavior, clarify the purpose of displaying a disabled Back button to avoid user confusion.","(MIA)CQ:  Form > Consent > After completing Consent and navigating to Patient Demographics, the Back button is disabled, preventing navigation to the Consent section.>Is this expected?  
+Note:If it is expected then what is the purpose of back buttonÂ ","https://samaras-ai.atlassian.net/browse/SAM-3046"
+"SAM-3057","MIA> CQ: Can you confirm, why positive findings not enable for patient demographics details, of course it is not form, is it expected?","CQ: Can you confirm, why positive findings not enable for patient demographics details, of course it is not form, is it expected?  
+count not effected for the below questions?  
+Do you have any drug allergies?  
+Do you have any other severe (deadly) allergies?
+","https://samaras-ai.atlassian.net/browse/SAM-3057"
+"SAM-3060","(MIA) > Patient consent > First select 'I am filling the form on behalf of my child' > enter first, last, DOB details then go to next displaying the details then refresh the browser going back to the consent ","(MIA) > Patient consent > First select 'I am filling the form on behalf of my child' > enter first, last, DOB details then go to next displaying the details then refresh the browser going back to the consent
+","https://samaras-ai.atlassian.net/browse/SAM-3060"
+"SAM-3119","MIA (Test env) > Add medication > enter medication name and tried to clear using back space, it is not removing - (Medium)","(test samaras) MIA > Add medication > enter medication name and tried to clear using back space, it is not removing - (Medium)
+","https://samaras-ai.atlassian.net/browse/SAM-3119"
+"SAM-3124","  MIA (Microphone)> Windows > GC Browser/Mac > Safari > During AI speaking, when the microphone was muted, it did not ask to refresh the browser, and MIA was not able to capture my voice - (Medium)"," (Microphone) MIA > Windows > GC Browser/Mac > Safari > During AI speaking, when the microphone was muted, it did not ask to refresh the browser, and MIA was not able to capture my voice - (Medium)
+","https://samaras-ai.atlassian.net/browse/SAM-3124"
+"SAM-3126"," MIA(Microphone)> Windows > GC Browser/Mac > Safari > During AI speaking,  system microphone off using keyboard, not showing any message - (Medium)","(Microphone) MIA > Windows > GC Browser/Mac > Safari > During AI speaking,  system microphone off using keyboard, not showing any message - (Medium)
+","https://samaras-ai.atlassian.net/browse/SAM-3126"
+"SAM-3127","MIA>(Test Env) (Only in Mac-Safari)> Microphone Settings> set to â€œAskâ€ in Safari  settings> Selected â€œNever Allow for This Websiteâ€ in MIA > â€œMicrophone access is blockedâ€ popup displayed > The steps in pop up is  Chrome-oriented than safari.-(Medium)","MIA (Test Environment) (Only in Mac-Safari)> Microphone Settings> set to â€œAskâ€ in Safari  settings> Selected â€œNever Allow for This Websiteâ€ in MIA > â€œMicrophone access is blockedâ€ popup displayed > The permission enablement steps shown in the popup appear to be Chrome-oriented and may not fully match Safariâ€™s microphone permission flow, which could cause confusion for Safari users.-(Medium)Steps:  
+To talk to Mia, please re-enable microphone access for this site.  
+Click the lock or site-info icon in your browser's address bar.  
+Find Microphone and switch it to Allow.  
+Reload the page if needed, then tap Try again below.
+
+","https://samaras-ai.atlassian.net/browse/SAM-3127"
+"SAM-3129","MIA (Test Env) (Mac Safari/iPad) > Microphone set to â€œAskâ€ > User selects â€œDonâ€™t Allowâ€ in prompt > App shows message stating request was closed without a choice, instead of reflecting â€œDonâ€™t Allowâ€ selection.","MIA (Test Environment) (Mac - Safari /iPad ) > Microphone Settings set to â€œAskâ€ in Safari settings > Selected â€œDonâ€™t Allowâ€ /Cancel in browser microphone popup > Application displayed incorrect message saying the microphone request was closed without a choice, even though â€œDonâ€™t Allowâ€ was selected.-(Medium)  
+Microphone request was closed  
+We just need to ask one more time  
+It looks like the browser's permission popup was closed without a choice â€” that's why nothing has changed in your site settings yet.  
+Tap Try again below and choose Allow when your browser asks for microphone access.
+","https://samaras-ai.atlassian.net/browse/SAM-3129"
+"SAM-3132","MIA>CQ: Microphone permission set to Allow > Same MIA form opened in two tabs in the same browser > Ask one question >same link open in another tab >talk to MIA > Both tabs responded simultaneously>Is this Expected behaviour?.","CQ:MIA (Test Environment) > Microphone permission set to Allow > Same MIA form opened in two tabs in the same browser > Ask one question (what is claudication in one tab)>same link open in another tab >talk to MIA > > Both tabs responded simultaneously>Is this Expected behaviour?.
+","https://samaras-ai.atlassian.net/browse/SAM-3132"
+"SAM-3133","(MIA)CQ:(Test Env)(Mac-Safari Only): Safari mic permission set to â€œAskâ€ and â€œAllowâ€ clicked. During active MIA conversation, mic muted via Safari URL bar. Mic permission popup did not appear immediately and appeared only after page refresh. Expected?","CQ:MIA (Test Environment)(Mac-Safari Only )> Microphone Settings> set to â€œAskâ€ in Safari  settings>click on 'Allow'>During Active MIA  Conversation >Mute the Microphone using the Safari URL bar microphone icon>The Safari permission popup â€œAllow â€˜demo.samaras.aiâ€™ to use your microphone?â€ was not displayed immediately and appeared only after page refresh.>Is this Expected?
+","https://samaras-ai.atlassian.net/browse/SAM-3133"
+"SAM-3296","(MIA)Form link>Skip social history>Medical history>Questionnaire>Answer few sections(Ex: Cardiovascular)>Refresh page>Here it is redirected to social history tab instead it should remain in Medical history tab -(Medium)","(MIA)Form link>Skip social history>Medical history>Questionnaire>Answer few sections(Ex: Cardiovascular)>Refresh page>Here it is redirected to social history tab instead it should remain in Medical history tab -(Medium)
+
+Note: Social history mandatory section, shouldnâ€™t go to next section section without filling
+
+![](blob:https://media.staging.atl-paas.net/?type=file&localId=79474f027f30&id=7b28fb9f-2317-4699-ab65-6686eeb9125b&&collection=&height=908&occurrenceKey=null&width=1920&__contextId=null&__displayType=null&__external=false&__fileMimeType=null&__fileName=null&__fileSize=null&__mediaTraceId=null&url=null)
+","https://samaras-ai.atlassian.net/browse/SAM-3296"
+"SAM-3298","(MIA)Form>Medical history>select a subsection>Asked MIA 'I'm not sure about the onset date'>MIA responds as 'If your not sure you can enter as 'Unknown or Not sure as your answer', which is fine but we don't have that option 'not sure'.-(Medium)","(MIA)Form>Medical history>select a subsection(Ex: Pulmonary/Respiratory - Asthma)>Asked MIA 'I'm not sure about the onset date'>MIA responds as 'If your not sure you can enter as 'Unknown or Not sure as your answer', which is fine but we don't have that option 'not sure'.-(Medium)
+
+![](blob:https://media.staging.atl-paas.net/?type=file&localId=afaea39a66ac&id=ebeb93e4-dd47-4729-a9cf-41c608539c6c&&collection=&height=592&occurrenceKey=null&width=1280&__contextId=null&__displayType=null&__external=false&__fileMimeType=null&__fileName=null&__fileSize=null&__mediaTraceId=null&url=null)
+","https://samaras-ai.atlassian.net/browse/SAM-3298"
+"SAM-3299","(MIA)Form>Medical history>select a subsection>Are you still experiencing it? as 'Yes'/Medications>enter past date from Onset date>displaying error validation message>Here date format is in 'YYYY-MM-DD' instead of 'MM-DD-YYYY' -(Medium)","(MIA)Form>Medical history>select a subsection(Ex: Pulmonary/Respiratory - Asthma)>Are you still experiencing it? as 'Yes'/Medications>enter past date from Onset date>displaying error validation message>Here date format is in 'YYYY-MM-DD' instead of 'MM-DD-YYYY' -(Medium)
+
+![](blob:https://media.staging.atl-paas.net/?type=file&localId=237269587350&id=0cda56ef-adf3-4eff-9173-709c1c6dcdf4&&collection=&height=968&occurrenceKey=null&width=1844&__contextId=null&__displayType=null&__external=false&__fileMimeType=null&__fileName=null&__fileSize=null&__mediaTraceId=null&url=null)
+","https://samaras-ai.atlassian.net/browse/SAM-3299"
+"SAM-3300","(MIA)Form> Medical history>Questionnaire>Answer any subsection(Ex: Ears, Eyes, Nose & Throat)>Enable Talk to MIA>Click on 'Go to next subsection'>Here displaying error toast message as 'DailyVoiceAgent is not connected' -(Medium)","(MIA)Form> Medical history>Questionnaire>Answer any subsection(Ex: Ears, Eyes, Nose & Throat)>Enable Talk to MIA>Immediately Click on 'Go to next subsection'>Here displaying error toast message as 'DailyVoiceAgent is not connected' -(Medium)
+
+![](blob:https://media.staging.atl-paas.net/?type=file&localId=16fe2e95191b&id=b49649fd-bf1d-481f-bc84-602c85b1a425&&collection=&height=968&occurrenceKey=null&width=1783&__contextId=null&__displayType=null&__external=false&__fileMimeType=null&__fileName=null&__fileSize=null&__mediaTraceId=null&url=null)
+","https://samaras-ai.atlassian.net/browse/SAM-3300"
+"SAM-3301","(MIA)Form> Medical history>Select a subsection(Ex: Pulmonary/Respiratory)>Enter invalid details (Ex: invalid date/Medications & dosage)>Click on Go to next subsection>Here initially displaying error validation only for Medications -(Medium)","(MIA)Form> Medical history>Select a subsection(Ex: Pulmonary/Respiratory)>Enter invalid details (Ex: invalid date/Medications & dosage)>Click on Go to next subsection>Here initially displaying error validation only for Medications -(Medium)
+
+Note- After adjusting the medications and clicking on Go to next subsection option then it is displaying error toast message for date
+
+![](blob:https://media.staging.atl-paas.net/?type=file&localId=476a1e03957a&id=c2b5cd45-db08-42d8-ae10-bb2493f4bbba&&collection=&height=968&occurrenceKey=null&width=1844&__contextId=null&__displayType=null&__external=false&__fileMimeType=null&__fileName=null&__fileSize=null&__mediaTraceId=null&url=null)
+![](blob:https://media.staging.atl-paas.net/?type=file&localId=6178aaee98bf&id=244a0090-fd62-4d52-9e71-54073080eeef&&collection=&height=968&occurrenceKey=null&width=1844&__contextId=null&__displayType=null&__external=false&__fileMimeType=null&__fileName=null&__fileSize=null&__mediaTraceId=null&url=null)
+","https://samaras-ai.atlassian.net/browse/SAM-3301"
+"SAM-3319","(MIA)Form>Medical history>Agent response>Validation message/Answering any question asked by the user>Here agent's voice intermittently breaks and becomes unclear during the conversation -(High)","(MIA)Form>Medical history>Agent response>Validation message/Answering any question asked by the user>Here agent's voice intermittently breaks and becomes unclear during the conversation -(High)
+
+![](blob:https://media.staging.atl-paas.net/?type=file&localId=3d8bf8e206f9&id=ab30a443-61ea-4c44-89f4-9bc1b3cff3fe&&collection=&height=600&occurrenceKey=null&width=1280&__contextId=null&__displayType=null&__external=false&__fileMimeType=null&__fileName=null&__fileSize=null&__mediaTraceId=null&url=null)
+","https://samaras-ai.atlassian.net/browse/SAM-3319"
+"SAM-3326","(MIA)Form>Select a subsection>Refresh browser>Agent gives introduction>While introduction>Fill all the details and click on 'Go to next subsection'>here displaying error toast message as 'DailyVoiceAgent unmounted while waiting for validations' -(Medium)","(MIA)Form>Select a subsection(Ex: Allergies)>Refresh the browser>Agent gives introduction again>While agent is giving introduction>Fill all the details and click on 'Go to next subsection'>here displaying error toast message as 'DailyVoiceAgent unmounted while waiting for validations' -(Medium)
+
+![](blob:https://media.staging.atl-paas.net/?type=file&localId=8aaf8a72c0d4&id=1bd6530e-c1a1-48b2-a994-4e72b1e082e6&&collection=&height=600&occurrenceKey=null&width=1280&__contextId=null&__displayType=null&__external=false&__fileMimeType=null&__fileName=null&__fileSize=null&__mediaTraceId=null&url=null)
+","https://samaras-ai.atlassian.net/browse/SAM-3326"
+"SAM-3334","(MIA)Form>Medical history>Other/Surgery>For 'Are there any other medical conditions not listed above?>Enter Hypertension>Here displaying error toast - 'medicalHistory.other.medications' expects a medication, but a medical condition is provided' -(Medium)","(MIA)Form>Medical history>Other/Surgery section>Select as 'Yes' for Are there any other medical conditions not listed above?>Enter as Hypertension (Medical condition)>Here displaying error toast message as 'medicalHistory.other.medications' expects a medication, but a medical condition is provided' -(Medium)
+
+![](blob:https://media.staging.atl-paas.net/?type=file&localId=b5049b6a55af&id=1ae92c57-138f-4329-ba07-0ab10d010f06&&collection=&height=968&occurrenceKey=null&width=1844&__contextId=null&__displayType=null&__external=false&__fileMimeType=null&__fileName=null&__fileSize=null&__mediaTraceId=null&url=null)
+","https://samaras-ai.atlassian.net/browse/SAM-3334"
+"SAM-3335","(MIA)Form>Medical history>Select any section>Ask MIA Ex:-""Explain how to fill Medication details using examples"">Here MIA agent's voice response has inconsistent tone variations, and some words are unclear or difficult to understand -(Medium)","(MIA)Form>Medical history>Select any section(Ex: Endocrine/Metabolic)>Ask MIA -""Explain how to fill Medication details using examples"">Here MIA agent's voice response has inconsistent tone variations, and some words are unclear or difficult to understand -(Medium)
+
+![](blob:https://media.staging.atl-paas.net/?type=file&localId=ba856f4a4702&id=e9a01347-c6aa-441a-a7a8-040fce91fb75&&collection=&height=608&occurrenceKey=null&width=1280&__contextId=null&__displayType=null&__external=false&__fileMimeType=null&__fileName=null&__fileSize=null&__mediaTraceId=null&url=null)
+","https://samaras-ai.atlassian.net/browse/SAM-3335"
+"SAM-3336","(MIA) Form â€“ If an invalid medication is entered multiple times (e.g., 4â€“5 attempts) within any section, and valid medication is entered, click""Go to Next Section"" - ""Validating"" state. eventually stops, but no message or navigation to the next section","(MIA) Form â€“ If an invalid medication is entered multiple times (e.g., 4â€“5 attempts) within any section, and then a valid medication is entered, clicking ""Go to Next Section"" causes the form to remain in the ""Validating"" state. The loading indicator eventually stops, but no success message, error message, or navigation to the next section is displayed
+
+![](blob:https://media.staging.atl-paas.net/?type=file&localId=9a3688e01515&id=40a351b5-73ef-47ea-9b52-1cc99ae6b360&&collection=&height=954&occurrenceKey=null&width=1918&__contextId=null&__displayType=null&__external=false&__fileMimeType=null&__fileName=null&__fileSize=null&__mediaTraceId=null&url=null)
+<custom data-type=""smartlink"" data-id=""id-0"">https://demo.samaras.ai/patient-intake/tenant/orie-testing-3ekbo/formLink/bdd175af43f2e01c021a2c7e30c06d3d</custom> 
+
+![](blob:https://media.staging.atl-paas.net/?type=file&localId=null&id=504f40c1-3967-414b-af66-69170a811a91&&collection=&height=null&occurrenceKey=null&width=null&__contextId=null&__displayType=null&__external=false&__fileMimeType=null&__fileName=null&__fileSize=null&__mediaTraceId=null&url=null)â€Œ","https://samaras-ai.atlassian.net/browse/SAM-3336"

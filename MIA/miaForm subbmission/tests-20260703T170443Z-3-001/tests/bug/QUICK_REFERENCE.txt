@@ -1,0 +1,115 @@
+╔════════════════════════════════════════════════════════════════════╗
+║           BUG VALIDATION SUITE - QUICK REFERENCE CARD              ║
+╚════════════════════════════════════════════════════════════════════╝
+
+📍 LOCATION: tests/bug/
+
+📊 WHAT'S HERE: 55 independent Playwright validation scripts
+   One script per Jira bug (SAM-2880 to SAM-3336)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚡ BASIC USAGE:
+
+1. Run single bug test:
+   node tests/bug/sam-2880_*.spec.js
+
+2. Run all 55 tests:
+   npx playwright test tests/bug/
+
+3. With visible browser (for debugging):
+   HEADLESS=false node tests/bug/sam-2880_*.spec.js
+
+4. View HTML report:
+   npx playwright show-report
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 EXPECTED OUTPUT:
+
+✓ PASS: Bug SAM-XXXX is FIXED
+→ Update Jira status to "Done"
+
+✗ FAIL: Bug SAM-XXXX still EXISTS
+→ Notify developer with error details
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔧 WHEN BUG DETAILS CHANGE:
+
+1. Update the test file directly
+2. Modify reproduction steps
+3. Update assertions
+4. Test: node tests/bug/sam-XXXX_*.spec.js
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 DOCUMENTATION:
+
+- BUGS_VALIDATION_GUIDE.md  (comprehensive guide)
+- DELIVERY_SUMMARY.md       (what was delivered)
+- README.md                 (this folder's guide)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🐛 WHICH SCRIPT FOR WHICH BUG?
+
+Looking for SAM-2880?
+→ ls tests/bug/sam-2880*
+
+All scripts follow naming:
+sam-{BUG_ID}_{DESCRIPTION}.spec.js
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ KEY FEATURES:
+
+✓ Independent - Each test runs alone
+✓ Reusable framework - No duplication
+✓ CI/CD Ready - Integrates with pipelines
+✓ Extensible - Easy to customize
+✓ Clear output - PASS or FAIL with details
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+❓ COMMON TASKS:
+
+Find a bug test:
+  ls tests/bug/sam-2880*
+
+Run a quick check:
+  node tests/bug/sam-2880_*.spec.js
+
+Run all tests fast:
+  npx playwright test tests/bug/ --workers=4
+
+Stop on first failure:
+  npx playwright test tests/bug/ --x
+
+Run specific range:
+  npx playwright test tests/bug/ -g "sam-289"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 WORKFLOW:
+
+Dev marks bug "Fixed"
+        ↓
+QA runs: node tests/bug/sam-XXXX_*.spec.js
+        ↓
+  PASS? → Done
+  FAIL? → Back to dev
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📞 NEED HELP?
+
+1. Check README.md in this folder
+2. Review BUGS_VALIDATION_GUIDE.md
+3. Inspect a sample script
+4. Read error output carefully
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+👉 START HERE:
+   cat BUGS_VALIDATION_GUIDE.md

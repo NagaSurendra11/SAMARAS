@@ -1,0 +1,262 @@
+{
+    "section":  "Hepatic",
+    "cases":  [
+                  {
+                      "caseNum":  1,
+                      "name":  "Cirrhosis of the Liver",
+                      "conditionLabel":  "Cirrhosis of the Liver",
+                      "scopeAttr":  "data-cirrhosis-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "spironolactone",
+                                   "select":  "spironolactone"
+                               },
+                      "startDate":  {
+                                        "month":  "January",
+                                        "day":  "9",
+                                        "year":  "2021"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "25",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "furosemide",
+                                   "select":  "furosemide"
+                               },
+                      "med3":  {
+                                   "search":  "Kristalose",
+                                   "select":  "Kristalose"
+                               },
+                      "observeBelow":  "Elevated Liver Enzymes",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  2,
+                      "name":  "Elevated Liver Enzymes",
+                      "conditionLabel":  "Elevated Liver Enzymes (AST and/or ALT)",
+                      "scopeAttr":  "data-elevated-liver-enzymes-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "pioglitazone",
+                                   "select":  "pioglitazone"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "11",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "15",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "vitamin E",
+                                   "select":  "vitamin E"
+                               },
+                      "med3":  {
+                                   "search":  "Lovaza",
+                                   "select":  "Lovaza"
+                               },
+                      "observeBelow":  "Non-Alcoholic Fatty Liver Disease",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  3,
+                      "name":  "Non-Alcoholic Fatty Liver Disease",
+                      "conditionLabel":  "Non-Alcoholic Fatty Liver Disease (NAFLD)",
+                      "scopeAttr":  "data-nafld-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Ozempic",
+                                   "select":  "Ozempic"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "14",
+                                        "year":  "2020"
+                                    },
+                      "doseUnit":  "Other",
+                      "otherDoseUnitText":  "mg/dose (4 mg/3 mL)",
+                      "dose":  "1",
+                      "route":  "Subcutaneous",
+                      "frequency":  "As needed",
+                      "med2":  {
+                                   "search":  "liraglutide",
+                                   "select":  "liraglutide"
+                               },
+                      "med3":  {
+                                   "search":  "atorvastatin",
+                                   "select":  "atorvastatin"
+                               },
+                      "observeBelow":  "Non-Alcoholic SteatoHepatitis",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  4,
+                      "name":  "Non-Alcoholic SteatoHepatitis",
+                      "conditionLabel":  "Non-Alcoholic SteatoHepatitis (NASH or MASH)",
+                      "scopeAttr":  "data-nash-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "pioglitazone",
+                                   "select":  "pioglitazone"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "8",
+                                        "year":  "2023"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "15",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "Rezdiffra",
+                                   "select":  "Rezdiffra"
+                               },
+                      "med3":  {
+                                   "search":  "vitamin E",
+                                   "select":  "vitamin E"
+                               },
+                      "observeBelow":  "Hepatitis A",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  5,
+                      "name":  "Hepatitis A",
+                      "conditionLabel":  "Hepatitis A",
+                      "scopeAttr":  "data-hepatitis-a-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "ondansetron",
+                                   "select":  "ondansetron"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "10",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "4",
+                      "route":  "Oral",
+                      "frequency":  "As needed",
+                      "med2":  {
+                                   "search":  "metoclopramide HCl",
+                                   "select":  "metoclopramide HCl"
+                               },
+                      "med3":  {
+                                   "search":  "promethazine",
+                                   "select":  "promethazine"
+                               },
+                      "observeBelow":  "Hepatitis B",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  6,
+                      "name":  "Hepatitis B",
+                      "conditionLabel":  "Hepatitis B",
+                      "scopeAttr":  "data-hepatitis-b-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "tenofovir disoproxil fumarate",
+                                   "select":  "tenofovir disoproxil fumarate"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "7",
+                                        "year":  "2021"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "300",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "entecavir",
+                                   "select":  "entecavir"
+                               },
+                      "med3":  {
+                                   "search":  "adefovir",
+                                   "select":  "adefovir"
+                               },
+                      "observeBelow":  "Hepatitis C",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  7,
+                      "name":  "Hepatitis C",
+                      "conditionLabel":  "Hepatitis C",
+                      "scopeAttr":  "data-hepatitis-c-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Epclusa",
+                                   "select":  "Epclusa"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "15",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "50",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "ledipasvir–sofosbuvir",
+                                   "select":  "ledipasvir–sofosbuvir"
+                               },
+                      "med3":  {
+                                   "search":  "ribavirin",
+                                   "select":  "ribavirin"
+                               },
+                      "navigateNext":  true,
+                      "nextSectionLabel":  "Cancer",
+                      "nextSectionKeywords":  [
+                                                  "cancer"
+                                              ],
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  }
+              ]
+}

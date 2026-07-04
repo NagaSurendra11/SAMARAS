@@ -1,0 +1,898 @@
+{
+  "info": {
+    "name": "BARI API",
+    "description": "Complete BARI backend API collection for QA testing. All endpoints from the BARI_API_REFERENCE.md.\n\n**Setup:**\n1. Import this collection.\n2. Create a Postman Environment with variables listed below.\n3. Run §2.1 (Get Tenants) and §2.2 (Firebase Login) first, then the pre-request script on the login request will auto-set `idToken`.\n\n**Required environment variables:**\n- `baseUrl` → `https://test.samaras.ai`\n- `tenantId` → your EHR tenant ID\n- `firebaseApiKey` → Firebase Web API key\n- `firebaseTenantId` → Firebase Identity Platform tenant ID\n- `email` → test user email\n- `password` → test user password\n- `idToken` → auto-set after Firebase Login\n- `organizationId` → FHIR Organization UUID\n- `patientId` → FHIR Patient resource ID\n- `locationId` → FHIR Location resource ID\n- `taskId` → FHIR Task resource ID\n- `compositionId` → FHIR Composition resource ID\n- `questionnaireId` → FHIR Questionnaire resource ID\n- `studyId` → FHIR ResearchStudy resource ID\n- `formLinkId` → SMS form link ID (sha)\n- `recaptchaToken` → freshly captured reCAPTCHA v3 token\n- `encounterId` → FHIR Encounter resource ID",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "https://test.samaras.ai", "type": "string" }
+  ],
+  "item": [
+
+    {
+      "name": "2. Auth & User Management",
+      "item": [
+
+        {
+          "name": "2.1 Get Tenants by Email (unauthenticated)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/auth/user/tenants?email={{email}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "auth", "user", "tenants"],
+              "query": [
+                { "key": "email",        "value": "{{email}}", "description": "Required. URL-encode + aliases as %2B" },
+                { "key": "_count",       "value": "100",       "disabled": true, "description": "Optional. FHIR page size" },
+                { "key": "_page_token",  "value": "",          "disabled": true, "description": "Optional. Pagination cursor" },
+                { "key": "_sort",        "value": "",          "disabled": true, "description": "Optional. Sort param" }
+              ]
+            },
+            "description": "First call in login flow. Returns array of EHR tenant IDs for the given email. No auth required.\n\nExpected: 200 [\"tenant-id-1\",...] | 200 [] | 400 {code,message}"
+          }
+        },
+
+        {
+          "name": "2.2 Firebase Login (get idToken)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "    const body = pm.response.json();",
+                  "    pm.environment.set('idToken', body.idToken);",
+                  "    pm.environment.set('localId', body.localId);",
+                  "    console.log('idToken saved to environment variable');",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"clientType\": \"CLIENT_TYPE_WEB\",\n  \"email\": \"{{email}}\",\n  \"password\": \"{{password}}\",\n  \"returnSecureToken\": true,\n  \"tenantId\": \"{{firebaseTenantId}}\"\n}"
+            },
+            "url": {
+              "raw": "https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key={{firebaseApiKey}}",
+              "host": ["identitytoolkit.googleapis.com"],
+              "path": ["v1", "accounts:signInWithPassword"],
+              "query": [
+                { "key": "key", "value": "{{firebaseApiKey}}", "description": "Firebase Web API key" }
+              ]
+            },
+            "description": "Google Firebase Identity Toolkit REST endpoint. On success the test script saves `idToken` to environment.\n\nExpected: 200 {idToken, expiresIn, refreshToken, localId, ...} | 400 {error:{code,message,errors[]}}"
+          }
+        },
+
+        {
+          "name": "2.3 Logout",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/auth/tenants/{{tenantId}}/logout",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "auth", "tenants", "{{tenantId}}", "logout"]
+            },
+            "description": "Revokes all refresh tokens for the current user and records revokeTime in Firebase RTDB. Auth required.\n\nExpected: 200 (empty body) | 401 {code:\"auth/...\",message}"
+          }
+        },
+
+        {
+          "name": "2.4.1 FHIR Person Lookup by Firebase UID",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/Person?identifier={{localId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", "Person"],
+              "query": [
+                { "key": "identifier",  "value": "{{localId}}", "description": "Firebase UID. Can also use system|value form." },
+                { "key": "_count",      "value": "20",          "disabled": true },
+                { "key": "_page_token", "value": "",            "disabled": true },
+                { "key": "_sort",       "value": "",            "disabled": true }
+              ]
+            },
+            "description": "Looks up the FHIR Person resource for the logged-in Firebase user.\n\nExpected: 200 Bundle(total:1) | 200 Bundle(total:0) for unknown UID — NOT 404"
+          }
+        },
+
+        {
+          "name": "2.4.2 FHIR Organization Lookup by Tenant ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/Organization?identifier={{tenantId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", "Organization"],
+              "query": [
+                { "key": "identifier", "value": "{{tenantId}}", "description": "EHR tenant ID" }
+              ]
+            },
+            "description": "Looks up the FHIR Organization resource for the current tenant.\n\nExpected: 200 Bundle(total:1) | 200 Bundle(total:0) — NOT 404"
+          }
+        }
+
+      ]
+    },
+
+    {
+      "name": "3. Patient, Location & Tasks",
+      "item": [
+
+        {
+          "name": "3.1 Get Patient by ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/Patient/{{patientId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", "Patient", "{{patientId}}"]
+            },
+            "description": "Fetches a single FHIR Patient (Subject/Participant in BARI UI) by ID.\n\nExpected: 200 Bundle(total:1) | 200 Bundle(total:0) for unknown id — NOT 404"
+          }
+        },
+
+        {
+          "name": "3.2.1 List Locations (Sites)",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/Location?type:not=enliv-internal-virtual-location",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", "Location"],
+              "query": [
+                { "key": "type:not",       "value": "enliv-internal-virtual-location", "description": "Filter out virtual locations" },
+                { "key": "name:contains",  "value": "",   "disabled": true, "description": "Optional. Filter by site name" },
+                { "key": "_count",         "value": "20", "disabled": true },
+                { "key": "_page_token",    "value": "",   "disabled": true },
+                { "key": "_sort",          "value": "",   "disabled": true }
+              ]
+            },
+            "description": "Lists all physical FHIR Location resources (Sites). Excludes virtual locations.\n\nQA: verify no entry has type = enliv-internal-virtual-location and each Location has the location-timezone extension."
+          }
+        },
+
+        {
+          "name": "3.2.2 Get Location by ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/Location/{{locationId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", "Location", "{{locationId}}"]
+            },
+            "description": "Fetches a single FHIR Location (Site) by ID.\n\nExpected: 200 Bundle(total:1) | 200 Bundle(total:0) — NOT 404"
+          }
+        },
+
+        {
+          "name": "3.3.1 Parent Outreach Tasks — List/Filter",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/Task?_tag=intake-form&_include=Task:subject&_revinclude=Task:part-of",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", "Task"],
+              "query": [
+                { "key": "_tag",           "value": "intake-form",          "description": "Required. Use intake-form for parent outreach tasks" },
+                { "key": "_include",       "value": "Task:subject",         "description": "Pulls referenced Patient into bundle" },
+                { "key": "_revinclude",    "value": "Task:part-of",         "description": "Pulls Communication Sub-Tasks" },
+                { "key": "business-status","value": "outreach",             "disabled": true, "description": "draft|outreach|scheduled|assigned|in-progress|completed|failed|dormant|retired|cancelled — comma-separate for multiple" },
+                { "key": "based-on",       "value": "Location/{{locationId}}","disabled": true, "description": "Scope to a specific site" },
+                { "key": "subject.name",   "value": "",                     "disabled": true, "description": "Free-text search by patient name" },
+                { "key": "subject.telecom","value": "",                     "disabled": true, "description": "Search by patient phone" },
+                { "key": "_count",         "value": "10",                   "disabled": true },
+                { "key": "_page_token",    "value": "",                     "disabled": true },
+                { "key": "_sort",          "value": "-_lastUpdated",        "disabled": true }
+              ]
+            },
+            "description": "Queries Parent Outreach Tasks. Powers Outreach/Scheduled/Onboarded/Dormant tabs and MIA list.\n\nCommon business-status filters per UI tab:\n- Draft: draft\n- Outreach Scheduled: outreach\n- Onboarded: completed\n- Dormant: dormant\n- Campaign audience: draft,dormant"
+          }
+        },
+
+        {
+          "name": "3.3.2 Communication Sub-Tasks — Search by Parent",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/Task?part-of={{taskId}}&_tag=patient-communication-task&status:not=requested",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", "Task"],
+              "query": [
+                { "key": "part-of",     "value": "{{taskId}}", "description": "Parent outreach task ID" },
+                { "key": "_tag",        "value": "patient-communication-task" },
+                { "key": "status:not",  "value": "requested",  "description": "Drop sub-tasks not yet acted on" },
+                { "key": "code:not",    "value": "SEND_REFERRAL_SMS_INTAKE", "disabled": true, "description": "Drop SMS-noise tasks — repeat param for each" },
+                { "key": "_count",      "value": "20",         "disabled": true },
+                { "key": "_sort",       "value": "-_lastUpdated", "disabled": true }
+              ]
+            },
+            "description": "Lists Communication Sub-Tasks (SMS/call/email attempts) for a Parent Task. Used when expanding a patient row."
+          }
+        },
+
+        {
+          "name": "3.3.4 Get Any Task by ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/Task/{{taskId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", "Task", "{{taskId}}"],
+              "query": [
+                { "key": "_include", "value": "*", "disabled": true, "description": "Pull all referenced resources (Patient, Location, Questionnaire, Sub-Tasks) in one bundle" }
+              ]
+            },
+            "description": "Generic single-Task fetch. Works for Parent Outreach, Communication Sub-Task, or LRO Task.\n\nExpected: 200 Bundle(total:1) | 200 Bundle(total:0) — NOT 404"
+          }
+        },
+
+        {
+          "name": "3.4.1 DELETE Composition by ID",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/deleteResource?resourceType=Composition&resourceId={{compositionId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "deleteResource"],
+              "query": [
+                { "key": "resourceType", "value": "Composition" },
+                { "key": "resourceId",   "value": "{{compositionId}}" }
+              ]
+            },
+            "description": "Deletes a FHIR Composition (Schedule Plan or Task Job Schedule Entry). No cascade — dangling references are NOT cleaned up.\n\nExpected: 200 (empty body) | 404 OperationOutcome (already deleted) | 401"
+          }
+        },
+
+        {
+          "name": "3.4.2 GET Compositions — Free-Form Search",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/Composition?type=schedule-plan",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", "Composition"],
+              "query": [
+                { "key": "type",         "value": "schedule-plan", "description": "schedule-plan | patient-intake-task-job-schedule-entry" },
+                { "key": "section",      "value": "",              "disabled": true, "description": "e.g. noki-code-system/schedule-plan/schedule-type|recurring" },
+                { "key": "subject",      "value": "",              "disabled": true, "description": "Patient/{patientId} to scope to one patient" },
+                { "key": "status",       "value": "",              "disabled": true, "description": "preliminary|final" },
+                { "key": "_count",       "value": "20",            "disabled": true },
+                { "key": "_page_token",  "value": "",              "disabled": true }
+              ]
+            },
+            "description": "Searches FHIR Composition resources. Used for Schedule Plans and Task Job Schedule Entries."
+          }
+        }
+
+      ]
+    },
+
+    {
+      "name": "5. Intake — Create Patients & Schedule Plans",
+      "item": [
+
+        {
+          "name": "5.1 Create Patients Bulk (CSV Upload)",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "file",
+                  "type": "file",
+                  "src": "",
+                  "description": "CSV file. Required columns: firstName, lastName, phone, email, dob, gender"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/agent/v1/intake/tenant/{{tenantId}}/patient-create-bulk",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "agent", "v1", "intake", "tenant", "{{tenantId}}", "patient-create-bulk"]
+            },
+            "description": "Uploads a CSV of patients for bulk creation. Returns an LRO Task ID. Poll §3.3.4 GET Task/{taskId} every 10s (max 5 retries) to check progress.\n\nContent-Type: multipart/form-data\nExpected: 200 {taskId} | 400 {message} | 401"
+          }
+        },
+
+        {
+          "name": "5.2 Create Single Patient",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" },
+              { "key": "Content-Type",  "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"patientInfo\": {\n    \"firstName\": \"Jane\",\n    \"lastName\": \"Doe\",\n    \"phone\": \"+15551234567\",\n    \"dob\": \"1990-04-12\",\n    \"gender\": \"female\",\n    \"email\": \"jane.doe@example.com\"\n  },\n  \"patientConfig\": {\n    \"patientDefinition\": {\n      \"additionalParams\": {\n        \"conditionalCreateFHIRSearchQuery\": \"telecom=+15551234567\"\n      }\n    }\n  },\n  \"taskConfig\": {\n    \"author\": { \"reference\": \"Organization/{{organizationId}}\" },\n    \"medium\": \"sms\",\n    \"maxAttempts\": 3,\n    \"taskDefinition\": {\n      \"for\": { \"reference\": \"Patient/{{patientId}}\" },\n      \"requester\": { \"reference\": \"Organization/{{organizationId}}\" },\n      \"code\": { \"coding\": [{ \"system\": \"noki-code-system\", \"code\": \"mft-intake-task\" }] },\n      \"businessStatus\": {\n        \"coding\": [{\n          \"system\": \"http://enliv.com/fhir/coding/task/business-status\",\n          \"code\": \"draft\"\n        }]\n      },\n      \"basedOn\": [\n        { \"reference\": \"Questionnaire/{{questionnaireId}}\" },\n        { \"reference\": \"Location/{{locationId}}\" }\n      ],\n      \"authoredOn\": \"2026-06-01T00:00:00Z\",\n      \"lastModified\": \"2026-06-01T00:00:00Z\",\n      \"location\": { \"reference\": \"Location/{{locationId}}\" },\n      \"input\": [{\n        \"type\": { \"coding\": [{ \"system\": \"noki-code-system/task/input/type\", \"code\": \"questionnaire\" }] },\n        \"valueReference\": { \"reference\": \"Questionnaire/{{questionnaireId}}\" }\n      }],\n      \"additionalParams\": {\n        \"conditionalCreateFHIRSearchQuery\": \"patient={{patientId}}&business-status=draft,outreach,scheduled,onboarded,dormant\"\n      }\n    }\n  }\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/agent/v1/intake/tenant/{{tenantId}}/patient-create-single",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "agent", "v1", "intake", "tenant", "{{tenantId}}", "patient-create-single"]
+            },
+            "description": "Creates a single patient + outreach task. Deduplicates via conditionalCreateFHIRSearchQuery.\n\nExpected: 200 {patient:{...}, assignment:{intakeTaskEntryStats,taskStats}} | 400 {code,message} | 400 {code:\"auth/phone-number-already-exists\",...}"
+          }
+        },
+
+        {
+          "name": "5.3 Create Schedule Plan Composition",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" },
+              { "key": "Content-Type",  "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Q1 Outreach Plan\",\n  \"mediums\": [\"sms\", \"call\"],\n  \"fallbackDelayMinutes\": 30,\n  \"maxAttempts\": 3,\n  \"author\": { \"reference\": \"Organization/{{organizationId}}\" },\n  \"schedules\": [\n    {\n      \"type\": \"recurring\",\n      \"expression\": \"0 9 * * 1\",\n      \"startDate\": \"2026-07-01\",\n      \"endDate\": \"2026-12-31\",\n      \"timezone\": \"America/New_York\",\n      \"duration\": { \"value\": 2, \"unit\": \"hour\" }\n    },\n    {\n      \"type\": \"fixed\",\n      \"version\": \"v1\",\n      \"startDate\": \"2026-07-15\",\n      \"startTime\": \"14:30\",\n      \"timezone\": \"America/New_York\",\n      \"duration\": { \"value\": 60, \"unit\": \"minute\" }\n    }\n  ]\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/ai/v1/intake/tenants/{{tenantId}}/schedule-plan",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "ai", "v1", "intake", "tenants", "{{tenantId}}", "schedule-plan"]
+            },
+            "description": "Creates a Schedule Plan Composition (tenant-level outreach cadence template). Returns 201 with the full Composition resource.\n\nSide effects: Creates GCP Cloud Scheduler jobs (recurring) or Cloud Tasks entries (fixed) — may leave Composition at status:preliminary on partial failure."
+          }
+        }
+
+      ]
+    },
+
+    {
+      "name": "6. Questionnaires",
+      "item": [
+
+        {
+          "name": "6.1 Search Questionnaires — Free-Form",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/Questionnaire",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", "Questionnaire"],
+              "query": [
+                { "key": "status",        "value": "active",  "disabled": true, "description": "draft|active|retired|unknown" },
+                { "key": "title:contains","value": "",        "disabled": true },
+                { "key": "_count",        "value": "20",      "disabled": true },
+                { "key": "_page_token",   "value": "",        "disabled": true }
+              ]
+            },
+            "description": "Generic Questionnaire search. Without _tag filter returns ALL kinds mixed. Use 6.2 for kind-specific queries."
+          }
+        },
+
+        {
+          "name": "6.2.A Questionnaire by Research Study Tag",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/Questionnaire?_tag=http%3A%2F%2Fenliv.com%2Ffhir%2Fquestionnaire%2Ftag%2Fresearch-study-id%7C{{studyId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", "Questionnaire"],
+              "query": [
+                { "key": "_tag", "value": "http%3A%2F%2Fenliv.com%2Ffhir%2Fquestionnaire%2Ftag%2Fresearch-study-id%7C{{studyId}}", "description": "Full system|value token — must be encodeURIComponent encoded" }
+              ]
+            },
+            "description": "Kind A: Research Study Intake Questionnaires. Full _tag token must be URL-encoded: http%3A%2F%2Fenliv.com%2Ffhir%2Fquestionnaire%2Ftag%2Fresearch-study-id%7C{studyId}"
+          }
+        },
+
+        {
+          "name": "6.2.B Questionnaire — Default (Tenant-Wide)",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/Questionnaire?_tag=default",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", "Questionnaire"],
+              "query": [
+                { "key": "_tag", "value": "default" }
+              ]
+            },
+            "description": "Kind B: Default tenant-wide intake form."
+          }
+        },
+
+        {
+          "name": "6.2.C Questionnaire — Site-Specific",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/Questionnaire?_tag=Location/{{locationId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", "Questionnaire"],
+              "query": [
+                { "key": "_tag", "value": "Location/{{locationId}}" }
+              ]
+            },
+            "description": "Kind C: Custom intake form for one specific site."
+          }
+        },
+
+        {
+          "name": "6.2.D Questionnaire — Medical Intake Form",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/Questionnaire?_tag=questionnaire-medical-intake-form",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", "Questionnaire"],
+              "query": [
+                { "key": "_tag", "value": "questionnaire-medical-intake-form" }
+              ]
+            },
+            "description": "Kind D: Clinical intake form shown after a patient transitions to onboarded."
+          }
+        },
+
+        {
+          "name": "6.3 Questionnaire by URL (Canonical)",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/Questionnaire?url=https%3A%2F%2Fenliv.com%2FQuestionnaire%2Fintake-2026-q1",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", "Questionnaire"],
+              "query": [
+                { "key": "url", "value": "https%3A%2F%2Fenliv.com%2FQuestionnaire%2Fintake-2026-q1", "description": "encodeURIComponent the canonical URL" }
+              ]
+            },
+            "description": "Finds Questionnaire by its FHIR canonical URL. URL must be encodeURIComponent encoded."
+          }
+        },
+
+        {
+          "name": "6.4 Questionnaire by Identifier",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/Questionnaire?identifier=http%3A%2F%2Fenliv.com%2Fquestionnaire%2Fbusiness-id%7Cintake-2026-q1",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", "Questionnaire"],
+              "query": [
+                { "key": "identifier", "value": "http%3A%2F%2Fenliv.com%2Fquestionnaire%2Fbusiness-id%7Cintake-2026-q1", "description": "system|value form — encodeURIComponent the whole token" }
+              ]
+            },
+            "description": "Finds Questionnaire by business identifier. system|value token must be fully URL-encoded."
+          }
+        }
+
+      ]
+    },
+
+    {
+      "name": "6A. Research Studies & Subject Pools",
+      "item": [
+
+        {
+          "name": "6A.1.a List Research Studies",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/ResearchStudy",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", "ResearchStudy"],
+              "query": [
+                { "key": "status",      "value": "active",    "disabled": true },
+                { "key": "title",       "value": "",          "disabled": true },
+                { "key": "_count",      "value": "20",        "disabled": true },
+                { "key": "_page_token", "value": "",          "disabled": true }
+              ]
+            },
+            "description": "Lists FHIR ResearchStudy resources. Used by the Studies screen."
+          }
+        },
+
+        {
+          "name": "6A.1.b Get Research Study by ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/ResearchStudy/{{studyId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", "ResearchStudy", "{{studyId}}"]
+            },
+            "description": "Fetches a single FHIR ResearchStudy by ID."
+          }
+        },
+
+        {
+          "name": "6A.2 List Group (Subject Pool)",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/Group?code=subject-pool",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", "Group"],
+              "query": [
+                { "key": "code",        "value": "subject-pool" },
+                { "key": "_count",      "value": "20",  "disabled": true },
+                { "key": "_page_token", "value": "",    "disabled": true }
+              ]
+            },
+            "description": "Lists FHIR Group resources representing subject pools."
+          }
+        },
+
+        {
+          "name": "6B.1 List QuestionnaireResponses",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/QuestionnaireResponse",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", "QuestionnaireResponse"],
+              "query": [
+                { "key": "questionnaire","value": "",  "disabled": true, "description": "Filter by Questionnaire canonical URL" },
+                { "key": "subject",      "value": "",  "disabled": true, "description": "Patient/{patientId}" },
+                { "key": "_count",       "value": "20","disabled": true },
+                { "key": "_page_token",  "value": "",  "disabled": true }
+              ]
+            },
+            "description": "Searches FHIR QuestionnaireResponse resources."
+          }
+        }
+
+      ]
+    },
+
+    {
+      "name": "6C. Onboarding — Book Appointment",
+      "item": [
+        {
+          "name": "6C.2 Book Appointment / Move to Onboarding",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}", "description": "Optional — backend ignores auth. Sent by frontend interceptor." },
+              { "key": "Content-Type",  "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"tenant_id\": \"{{tenantId}}\",\n  \"language\": \"en\",\n  \"main_task_id\": \"{{taskId}}\",\n  \"patient_name\": \"Jane Doe\",\n  \"start_date_time\": \"2026-07-01T14:00:00.000Z\",\n  \"duration\": 30,\n  \"location_id\": \"{{locationId}}\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/agent/ai/v1/assistants/tools/book_appointment",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "agent", "ai", "v1", "assistants", "tools", "book_appointment"]
+            },
+            "description": "⚠️ SECURITY NOTE: No auth middleware — public endpoint. tenant_id is taken from request body, not JWT.\n\nBooks an appointment for a patient. Idempotent — repeated calls update the existing Appointment.\n\nstart_date_time MUST include milliseconds and Z suffix: 2026-07-01T14:00:00.000Z\nEither main_task_id OR subtask_id is required.\n\nExpected: 200 {message, details:\"Appointment ID: <id>\"} | 400 {detail:\"...\"} | 500 {error:\"Internal server error\"}"
+          }
+        }
+      ]
+    },
+
+    {
+      "name": "7. Calendar / Holidays",
+      "item": [
+        {
+          "name": "7.1 Get Calendar Holidays Config",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/?resourceType=Basic&code=organization.preference.calendar&subject=Organization/{{organizationId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", ""],
+              "query": [
+                { "key": "resourceType", "value": "Basic" },
+                { "key": "code",         "value": "organization.preference.calendar" },
+                { "key": "subject",      "value": "Organization/{{organizationId}}" }
+              ]
+            },
+            "description": "Returns the holiday config Basic resource for an Organization. Frontend silently returns [] for all error paths.\n\nExpected: 200 Bundle(total:1 with extension.valueString JSON) | 200 Bundle(total:0) for unconfigured org"
+          }
+        },
+
+        {
+          "name": "7.2 Get User Config (UI Preferences)",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/?resourceType=Basic&code=user.preference.ui&subject=Organization/{{organizationId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", ""],
+              "query": [
+                { "key": "resourceType", "value": "Basic" },
+                { "key": "code",         "value": "user.preference.ui" },
+                { "key": "subject",      "value": "Organization/{{organizationId}}" }
+              ]
+            },
+            "description": "Returns the user UI preferences Basic resource."
+          }
+        },
+
+        {
+          "name": "7.3 Get Org Config",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/?resourceType=Basic&code=organization.preference.configuration&subject=Organization/{{organizationId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", ""],
+              "query": [
+                { "key": "resourceType", "value": "Basic" },
+                { "key": "code",         "value": "organization.preference.configuration" },
+                { "key": "subject",      "value": "Organization/{{organizationId}}" }
+              ]
+            },
+            "description": "Returns the organization configuration Basic resource."
+          }
+        }
+      ]
+    },
+
+    {
+      "name": "8. Analytics",
+      "item": [
+
+        {
+          "name": "8.1 Call/SMS Analytics (Range) — ⚠️ No Auth Middleware",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/ai/v1/intake/tenants/{{tenantId}}/analytics?startDate=2026-06-01T00:00:00Z&endDate=2026-06-30T23:59:59Z",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "ai", "v1", "intake", "tenants", "{{tenantId}}", "analytics"],
+              "query": [
+                { "key": "startDate", "value": "2026-06-01T00:00:00Z", "description": "Required. Format: YYYY-MM-DDTHH:MM:SSZ (trailing Z required)" },
+                { "key": "endDate",   "value": "2026-06-30T23:59:59Z", "description": "Required. Format: YYYY-MM-DDTHH:MM:SSZ" }
+              ]
+            },
+            "description": "⚠️ SECURITY DEFECT: Missing verifyAuth middleware. Anyone with a tenantId can call this.\n\nReturns SMS count (from FHIR Task search) and call metrics (from Vapi /analytics).\n\nExpected: 200 {smsCount, callMetrics} | 400 {code:400,message:\"...format\"}"
+          }
+        },
+
+        {
+          "name": "8.2 Call/SMS Usage Quota",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/ai/v1/intake/tenants/{{tenantId}}/call-and-sms-usage",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "ai", "v1", "intake", "tenants", "{{tenantId}}", "call-and-sms-usage"]
+            },
+            "description": "Returns call/SMS quota usage from Firestore. Requires auth (verifyAuth present)."
+          }
+        }
+
+      ]
+    },
+
+    {
+      "name": "9. SMS Form Link Flow (unauthenticated)",
+      "item": [
+
+        {
+          "name": "9.2 Authorize Form Link (Get Questionnaire)",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/agent/ai/v1/questionnaire/form_link/{{tenantId}}/authorize/{{formLinkId}}?organization_id={{organizationId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "agent", "ai", "v1", "questionnaire", "form_link", "{{tenantId}}", "authorize", "{{formLinkId}}"],
+              "query": [
+                { "key": "organization_id", "value": "{{organizationId}}" }
+              ]
+            },
+            "description": "First step in SMS form flow. No auth required.\n\nExpected: 200 {questionnaire, language, ...} | 400 {error:\"Composition not found\"} | 409 {error:\"Form already submitted\"} | 409 {error:\"Form link has expired\"} | 500"
+          }
+        },
+
+        {
+          "name": "9.3 Submit Form",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"language\": \"en\",\n  \"item\": [\n    { \"linkId\": \"patient-info-first-name\", \"text\": \"First Name\", \"answer\": [{ \"valueString\": \"Jane\" }] },\n    { \"linkId\": \"patient-info-last-name\",  \"text\": \"Last Name\",  \"answer\": [{ \"valueString\": \"Doe\" }] },\n    { \"linkId\": \"patient-info-email\",      \"text\": \"Email\",      \"answer\": [{ \"valueString\": \"jane.doe@example.com\" }] },\n    { \"linkId\": \"patient-info-phone\",      \"text\": \"Phone\",      \"answer\": [{ \"valueString\": \"+15551234567\" }] },\n    { \"linkId\": \"patient-info-dob\",        \"text\": \"Date of Birth\", \"answer\": [{ \"valueDate\": \"1990-04-12\" }] },\n    {\n      \"linkId\": \"patient-info-study-interest\",\n      \"text\": \"What study are you interested in?\",\n      \"answer\": [{ \"valueCoding\": { \"code\": \"Location/{{locationId}}/study/study-001\", \"display\": \"Study Name - Site Name\" } }]\n    },\n    { \"linkId\": \"consent-share-data\", \"text\": \"Do you consent?\", \"answer\": [{ \"valueBoolean\": true }] },\n    {\n      \"linkId\": \"subject-appointment-preferredDateTime\",\n      \"text\": \"Preferred Appointment\",\n      \"answer\": [{ \"valueDateTime\": \"2026-07-10T14:30:00.000Z\" }]\n    }\n  ]\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/agent/ai/v1/questionnaire/form_link/{{tenantId}}/submit/{{formLinkId}}?organization_id={{organizationId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "agent", "ai", "v1", "questionnaire", "form_link", "{{tenantId}}", "submit", "{{formLinkId}}"],
+              "query": [
+                { "key": "organization_id", "value": "{{organizationId}}" }
+              ]
+            },
+            "description": "Submits the completed intake form. No auth required.\n\nlinkId subject-appointment-preferredDateTime triggers appointment booking.\n\nExpected: 200 {message:\"Your pre-screening...\"} | 403 {error:\"Not qualified\"} | 409 {error:\"Form already submitted\"} | 409 {error:\"Form link has expired\"}"
+          }
+        },
+
+        {
+          "name": "9.4 User Not Interested",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/agent/ai/v1/questionnaire/form_link/{{tenantId}}/not_interested/{{formLinkId}}?organization_id={{organizationId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "agent", "ai", "v1", "questionnaire", "form_link", "{{tenantId}}", "not_interested", "{{formLinkId}}"],
+              "query": [
+                { "key": "organization_id", "value": "{{organizationId}}" }
+              ]
+            },
+            "description": "Records that the user declined the form. Returns 200 with null body.\n\nNo deduplication — calling twice publishes two not_interested events to pub/sub."
+          }
+        }
+
+      ]
+    },
+
+    {
+      "name": "10. Facebook Ad Campaign",
+      "item": [
+
+        {
+          "name": "10.2 Get Questionnaires & Locations (unauthenticated)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/agent/v1/intake/tenant/{{tenantId}}/questionnaires",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "agent", "v1", "intake", "tenant", "{{tenantId}}", "questionnaires"]
+            },
+            "description": "Returns available questionnaires and locations for the Facebook campaign intake form. No auth required."
+          }
+        },
+
+        {
+          "name": "10.3 Submit Facebook Campaign Intake",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"questionnaireResponseItems\": [\n    { \"linkId\": \"patient-info-first-name\", \"text\": \"First Name\", \"answer\": [{ \"valueString\": \"Jane\" }] },\n    { \"linkId\": \"patient-info-last-name\",  \"text\": \"Last Name\",  \"answer\": [{ \"valueString\": \"Doe\" }] },\n    { \"linkId\": \"patient-info-email\",      \"text\": \"Email\",      \"answer\": [{ \"valueString\": \"jane.doe@example.com\" }] },\n    { \"linkId\": \"patient-info-phone\",      \"text\": \"Phone\",      \"answer\": [{ \"valueString\": \"+15551234567\" }] },\n    { \"linkId\": \"patient-info-dob\",        \"text\": \"Date of Birth\", \"answer\": [{ \"valueDate\": \"1990-04-12\" }] },\n    {\n      \"linkId\": \"patient-info-study-interest\",\n      \"text\": \"What study are you interested in?\",\n      \"answer\": [{ \"valueCoding\": { \"code\": \"Location/{{locationId}}/study/diabetes-2026\", \"display\": \"Type 2 Diabetes Study 2026 - DCT Research Center - Boston\" } }]\n    },\n    { \"linkId\": \"consent-share-data\", \"text\": \"Do you consent to share your data?\", \"answer\": [{ \"valueBoolean\": true }] },\n    { \"linkId\": \"preferred-appointment\", \"text\": \"Preferred Appointment Date/Time\", \"answer\": [{ \"valueDateTime\": \"2026-07-10T14:30:00.000Z\" }] },\n    {\n      \"linkId\": \"preferred-language\", \"text\": \"Preferred Language\",\n      \"answer\": [{ \"valueCoding\": { \"code\": \"en\", \"display\": \"English\" } }]\n    }\n  ],\n  \"questionnaireUrl\": \"https://enliv.com/Questionnaire/dct-fb-campaign-001\",\n  \"source\": \"facebook_ad_campaign\",\n  \"reCaptchaToken\": \"{{recaptchaToken}}\",\n  \"organizationId\": \"{{organizationId}}\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/ai/v1/intake/tenants/{{tenantId}}/facebook-campaign/submit",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "ai", "v1", "intake", "tenants", "{{tenantId}}", "facebook-campaign", "submit"]
+            },
+            "description": "Submits a Facebook Ad Campaign intake form. No auth required but reCAPTCHA v3 token is mandatory.\n\n⚠️ reCAPTCHA tokens are single-use with ~2 min TTL. Capture from DevTools Network tab immediately before sending.\n\nExpected: 201 {message:\"Thank you for your submission...\"} | 400 {code:400,message:\"...\"} | 400 {code:\"INVALID_RECAPTCHA_TOKEN\",...}"
+          }
+        }
+
+      ]
+    },
+
+    {
+      "name": "Clinical — Observations",
+      "item": [
+        {
+          "name": "6C.1 Get Observations by Encounter",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{idToken}}" }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/fhir/tenants/{{tenantId}}/search/?resourceType=Observation&encounter={{encounterId}}&_sort=date",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "fhir", "tenants", "{{tenantId}}", "search", ""],
+              "query": [
+                { "key": "resourceType", "value": "Observation" },
+                { "key": "encounter",    "value": "{{encounterId}}", "description": "FHIR Encounter resource id" },
+                { "key": "_sort",        "value": "date",            "description": "Ascending chronological order" }
+              ]
+            },
+            "description": "Returns all Observations for an encounter. Frontend filters client-side:\n- code.text === 'Soap Note First Visit' → SOAP note\n- code.coding[].code === 'gen-clinical-notes' → clinical impressions\n- All other codes dropped.\n\nNote: patientId parameter is NOT used by the backend (dead code).\nExpected: 200 Bundle | 200 Bundle(total:0) for no Observations — NOT 404"
+          }
+        }
+      ]
+    }
+
+  ]
+}

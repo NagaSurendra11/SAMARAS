@@ -1,0 +1,191 @@
+{
+    "section":  "Hematologic/Lymphatic",
+    "cases":  [
+                  {
+                      "caseNum":  1,
+                      "name":  "Iron Deficiency Anemia",
+                      "conditionLabel":  "Iron Deficiency Anemia",
+                      "scopeAttr":  "data-iron-deficiency-anemia-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "ferrous sulfate",
+                                   "select":  "ferrous sulfate"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "15",
+                                        "year":  "2025"
+                                    },
+                      "doseUnit":  "Other",
+                      "otherDoseUnitText":  "mg (65 mg iron)",
+                      "dose":  "325",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "ferrous gluconate",
+                                   "select":  "ferrous gluconate"
+                               },
+                      "med3":  {
+                                   "search":  "ferrous fumarate",
+                                   "select":  "ferrous fumarate"
+                               },
+                      "observeBelow":  "Bleeding Disorder (not uterine)",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  2,
+                      "name":  "Bleeding Disorder",
+                      "conditionLabel":  "Bleeding Disorder (not uterine)",
+                      "scopeAttr":  "data-bleeding-disorder-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "desmopressin",
+                                   "select":  "desmopressin"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "15",
+                                        "year":  "2021"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "0.2",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "tranexamic acid",
+                                   "select":  "tranexamic acid"
+                               },
+                      "med3":  {
+                                   "search":  "aminocaproic acid",
+                                   "select":  "aminocaproic acid"
+                               },
+                      "observeBelow":  "Sickle Cell Anemia",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  3,
+                      "name":  "Sickle Cell Anemia",
+                      "conditionLabel":  "Sickle Cell Anemia",
+                      "scopeAttr":  "data-sickle-cell-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "hydroxyurea",
+                                   "select":  "hydroxyurea"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "10",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "500",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "folic acid",
+                                   "select":  "folic acid"
+                               },
+                      "med3":  {
+                                   "search":  "L-glutamine",
+                                   "select":  "L-glutamine"
+                               },
+                      "observeBelow":  "Thrombosis (deep vein)",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  4,
+                      "name":  "Deep Vein Thrombosis",
+                      "conditionLabel":  "Thrombosis (deep vein)",
+                      "scopeAttr":  "data-dvt-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Xarelto",
+                                   "select":  "Xarelto"
+                               },
+                      "startDate":  {
+                                        "month":  "April",
+                                        "day":  "11",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "2.5",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "warfarin",
+                                   "select":  "warfarin"
+                               },
+                      "med3":  {
+                                   "search":  "dabigatran etexilate",
+                                   "select":  "dabigatran etexilate"
+                               },
+                      "observeBelow":  "Thrombosis (pulmonary embolism)",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  5,
+                      "name":  "Pulmonary Embolism",
+                      "conditionLabel":  "Thrombosis (pulmonary embolism)",
+                      "scopeAttr":  "data-pe-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Eliquis",
+                                   "select":  "Eliquis"
+                               },
+                      "startDate":  {
+                                        "month":  "April",
+                                        "day":  "11",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "2.5",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "heparin (porcine)",
+                                   "select":  "heparin (porcine)"
+                               },
+                      "med3":  {
+                                   "search":  "Savaysa",
+                                   "select":  "Savaysa"
+                               },
+                      "navigateNext":  true,
+                      "nextSectionLabel":  "Immunologic/Autoimmune",
+                      "nextSectionKeywords":  [
+                                                  "immunologic",
+                                                  "autoimmune"
+                                              ],
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  }
+              ]
+}

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Path 'd:\\\\Samaras\\\\pia-playwright-js\\\\reports' -Recurse -Directory | Select-Object -ExpandProperty FullName | ForEach-Object { $_.Replace\\('d:\\\\Samaras\\\\pia-playwright-js\\\\reports', 'reports'\\) })",
+      "Bash(cd d:\\\\\\\\Samaras\\\\\\\\pia-playwright-js)",
+      "Bash(node -e ' *)"
+    ]
+  }
+}

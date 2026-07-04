@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="8" failures="0" skipped="0" tests="8" time="0.176" timestamp="2026-05-28T09:43:04.488783+05:30" hostname="THINHYDL070.local"><testcase classname="" name="tests.test_01_auth_flow" time="0.000"><error message="collection failure">tests/test_01_auth_flow.py:18: in &lt;module&gt;
+    from utils.helpers import (
+utils/helpers.py:100: in &lt;module&gt;
+    mediums: list | None = None,
+E   TypeError: unsupported operand type(s) for |: 'type' and 'NoneType'</error></testcase><testcase classname="" name="tests.test_02_sites_flow" time="0.000"><error message="collection failure">tests/test_02_sites_flow.py:19: in &lt;module&gt;
+    from utils.helpers import (
+utils/helpers.py:100: in &lt;module&gt;
+    mediums: list | None = None,
+E   TypeError: unsupported operand type(s) for |: 'type' and 'NoneType'</error></testcase><testcase classname="" name="tests.test_03_patient_subject_flow" time="0.000"><error message="collection failure">tests/test_03_patient_subject_flow.py:20: in &lt;module&gt;
+    from utils.helpers import (
+utils/helpers.py:100: in &lt;module&gt;
+    mediums: list | None = None,
+E   TypeError: unsupported operand type(s) for |: 'type' and 'NoneType'</error></testcase><testcase classname="" name="tests.test_04_tasks_flow" time="0.000"><error message="collection failure">tests/test_04_tasks_flow.py:23: in &lt;module&gt;
+    from utils.helpers import (
+utils/helpers.py:100: in &lt;module&gt;
+    mediums: list | None = None,
+E   TypeError: unsupported operand type(s) for |: 'type' and 'NoneType'</error></testcase><testcase classname="" name="tests.test_05_schedule_plan_flow" time="0.000"><error message="collection failure">tests/test_05_schedule_plan_flow.py:28: in &lt;module&gt;
+    from utils.helpers import (
+utils/helpers.py:100: in &lt;module&gt;
+    mediums: list | None = None,
+E   TypeError: unsupported operand type(s) for |: 'type' and 'NoneType'</error></testcase><testcase classname="" name="tests.test_06_questionnaires_flow" time="0.000"><error message="collection failure">tests/test_06_questionnaires_flow.py:28: in &lt;module&gt;
+    from utils.helpers import assert_fhir_bundle
+utils/helpers.py:100: in &lt;module&gt;
+    mediums: list | None = None,
+E   TypeError: unsupported operand type(s) for |: 'type' and 'NoneType'</error></testcase><testcase classname="" name="tests.test_07_research_studies_flow" time="0.000"><error message="collection failure">tests/test_07_research_studies_flow.py:25: in &lt;module&gt;
+    from utils.helpers import (
+utils/helpers.py:100: in &lt;module&gt;
+    mediums: list | None = None,
+E   TypeError: unsupported operand type(s) for |: 'type' and 'NoneType'</error></testcase><testcase classname="" name="tests.test_08_e2e_full_workflow" time="0.000"><error message="collection failure">tests/test_08_e2e_full_workflow.py:20: in &lt;module&gt;
+    from utils.helpers import (
+utils/helpers.py:100: in &lt;module&gt;
+    mediums: list | None = None,
+E   TypeError: unsupported operand type(s) for |: 'type' and 'NoneType'</error></testcase></testsuite></testsuites>

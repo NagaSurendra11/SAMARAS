@@ -1,0 +1,554 @@
+{
+    "section":  "Gastrointestinal",
+    "cases":  [
+                  {
+                      "caseNum":  1,
+                      "name":  "Chronic Constipation",
+                      "conditionLabel":  "Chronic Constipation",
+                      "scopeAttr":  "data-chronic-constipation-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "polyethylene glycol 3350",
+                                   "select":  "polyethylene glycol 3350"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "11",
+                                        "year":  "2023"
+                                    },
+                      "doseUnit":  "Other",
+                      "otherDoseUnitText":  "gram/dose",
+                      "dose":  "17",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "lubiprostone",
+                                   "select":  "lubiprostone"
+                               },
+                      "med3":  {
+                                   "search":  "docusate calcium",
+                                   "select":  "docusate calcium"
+                               },
+                      "observeBelow":  "Chronic Diarrhea",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  2,
+                      "name":  "Chronic Diarrhea",
+                      "conditionLabel":  "Chronic Diarrhea",
+                      "scopeAttr":  "data-chronic-diarrhea-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "loperamide",
+                                   "select":  "loperamide"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "12",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "2",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "Xifaxan",
+                                   "select":  "Xifaxan"
+                               },
+                      "med3":  {
+                                   "search":  "Cholestyramine Light",
+                                   "select":  "Cholestyramine Light"
+                               },
+                      "observeBelow":  "Crohn\u0027s Disease",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  3,
+                      "name":  "Crohn\u0027s Disease",
+                      "conditionLabel":  "Crohn\u0027s Disease",
+                      "scopeAttr":  "data-crohns-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "mesalamine",
+                                   "select":  "mesalamine"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "11",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "Other",
+                      "otherDoseUnitText":  "gram/60 mL",
+                      "dose":  "4",
+                      "route":  "Rectal",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "Cyltezo (CF) Pen",
+                                   "select":  "Cyltezo (CF) Pen"
+                               },
+                      "med3":  {
+                                   "search":  "prednisone",
+                                   "select":  "prednisone"
+                               },
+                      "observeBelow":  "Irritable Bowel Syndrome (IBS)",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  4,
+                      "name":  "Irritable Bowel Syndrome",
+                      "conditionLabel":  "Irritable Bowel Syndrome (IBS)",
+                      "scopeAttr":  "data-ibs-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "dicyclomine",
+                                   "select":  "dicyclomine"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "10",
+                                        "year":  "2021"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "20",
+                      "route":  "Oral",
+                      "frequency":  "Four times a day",
+                      "med2":  {
+                                   "search":  "Linzess",
+                                   "select":  "Linzess"
+                               },
+                      "med3":  {
+                                   "search":  "loperamide",
+                                   "select":  "loperamide"
+                               },
+                      "observeBelow":  "Diverticulitis",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  5,
+                      "name":  "Diverticulitis",
+                      "conditionLabel":  "Diverticulitis",
+                      "scopeAttr":  "data-diverticulitis-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "ciprofloxacin HCl",
+                                   "select":  "ciprofloxacin HCl"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "9",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "750",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "metronidazole",
+                                   "select":  "metronidazole"
+                               },
+                      "med3":  {
+                                   "search":  "amoxicillin-clavulanate",
+                                   "select":  "amoxicillin-clavulanate"
+                               },
+                      "observeBelow":  "Diverticulosis",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  6,
+                      "name":  "Diverticulosis",
+                      "conditionLabel":  "Diverticulosis",
+                      "scopeAttr":  "data-diverticulosis-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "psyllium husk (Konsyl Daily Fiber)",
+                                   "select":  "psyllium husk (Konsyl Daily Fiber)"
+                               },
+                      "startDate":  {
+                                        "month":  "January",
+                                        "day":  "9",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "g",
+                      "dose":  "3.5",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "docusate sodium",
+                                   "select":  "docusate sodium"
+                               },
+                      "med3":  {
+                                   "search":  "polyethylene glycol 3350",
+                                   "select":  "polyethylene glycol 3350"
+                               },
+                      "observeBelow":  "Acid Reflux/Heartburn (GERD)",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  7,
+                      "name":  "Acid Reflux/Heartburn",
+                      "conditionLabel":  "Acid Reflux/Heartburn (GERD)",
+                      "scopeAttr":  "data-gerd-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "omeprazole",
+                                   "select":  "omeprazole"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "12",
+                                        "year":  "2023"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "20",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "pantoprazole",
+                                   "select":  "pantoprazole"
+                               },
+                      "med3":  {
+                                   "search":  "famotidine",
+                                   "select":  "famotidine"
+                               },
+                      "observeBelow":  "Gall Bladder Disease",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  8,
+                      "name":  "Gall Bladder Disease",
+                      "conditionLabel":  "Gall Bladder Disease",
+                      "scopeAttr":  "data-gallbladder-disease-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Reltone",
+                                   "select":  "Reltone"
+                               },
+                      "startDate":  {
+                                        "month":  "January",
+                                        "day":  "12",
+                                        "year":  "2023"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "200",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "Ctexli",
+                                   "select":  "Ctexli"
+                               },
+                      "med3":  {
+                                   "search":  "Advil",
+                                   "select":  "Advil"
+                               },
+                      "observeBelow":  "Hemorrhoids",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  9,
+                      "name":  "Hemorrhoids",
+                      "conditionLabel":  "Hemorrhoids",
+                      "scopeAttr":  "data-hemorrhoids-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "hydrocortisone",
+                                   "select":  "hydrocortisone"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "12",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "%",
+                      "dose":  "1",
+                      "route":  "Rectal",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "docusate calcium",
+                                   "select":  "docusate calcium"
+                               },
+                      "med3":  {
+                                   "search":  "hydrocortisone",
+                                   "select":  "hydrocortisone"
+                               },
+                      "observeBelow":  "Hiatal Hernia",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  10,
+                      "name":  "Hiatal Hernia",
+                      "conditionLabel":  "Hiatal Hernia",
+                      "scopeAttr":  "data-hiatal-hernia-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "pantoprazole",
+                                   "select":  "pantoprazole"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "12",
+                                        "year":  "2021"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "40",
+                      "route":  "Intravenous",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "omeprazole",
+                                   "select":  "omeprazole"
+                               },
+                      "med3":  {
+                                   "search":  "famotidine",
+                                   "select":  "famotidine"
+                               },
+                      "observeBelow":  "Malabsorption disorder (any)",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  11,
+                      "name":  "Malabsorption Disorder",
+                      "conditionLabel":  "Malabsorption disorder (any)",
+                      "scopeAttr":  "data-malabsorption-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Cholestyramine Light",
+                                   "select":  "Cholestyramine Light"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "3",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "g",
+                      "dose":  "4",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "loperamide",
+                                   "select":  "loperamide"
+                               },
+                      "med3":  {
+                                   "search":  "diphenoxylate-atropine",
+                                   "select":  "diphenoxylate-atropine"
+                               },
+                      "observeBelow":  "Ulcer (gastric)",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  12,
+                      "name":  "Ulcer",
+                      "conditionLabel":  "Ulcer (gastric)",
+                      "scopeAttr":  "data-ulcer-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "FIRST-Pantoprazole",
+                                   "select":  "FIRST-Pantoprazole"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "9",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "Other",
+                      "otherDoseUnitText":  "mL",
+                      "dose":  "4",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "sucralfate",
+                                   "select":  "sucralfate"
+                               },
+                      "med3":  {
+                                   "search":  "famotidine",
+                                   "select":  "famotidine"
+                               },
+                      "observeBelow":  "Ulcerative Colitis",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  13,
+                      "name":  "Ulcerative Colitis",
+                      "conditionLabel":  "Ulcerative Colitis",
+                      "scopeAttr":  "data-ulcerative-colitis-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "mesalamine",
+                                   "select":  "mesalamine"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "10",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "Other",
+                      "otherDoseUnitText":  "gram/60 mL",
+                      "dose":  "4",
+                      "route":  "Rectal",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "budesonide",
+                                   "select":  "budesonide"
+                               },
+                      "med3":  {
+                                   "search":  "sulfasalazine",
+                                   "select":  "sulfasalazine"
+                               },
+                      "observeBelow":  "Gall Bladder Stones (cholelithiasis)",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  14,
+                      "name":  "Gall Bladder Stones",
+                      "conditionLabel":  "Gall Bladder Stones (cholelithiasis)",
+                      "scopeAttr":  "data-cholelithiasis-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Reltone",
+                                   "select":  "Reltone"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "9",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "400",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "Ctexli",
+                                   "select":  "Ctexli"
+                               },
+                      "med3":  {
+                                   "search":  "Levsin",
+                                   "select":  "Levsin"
+                               },
+                      "observeBelow":  "Cholecystectomy (gallbladder removal)",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  15,
+                      "name":  "Cholecystectomy",
+                      "conditionLabel":  "Cholecystectomy (gallbladder removal)",
+                      "scopeAttr":  "data-cholecystectomy-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Cholestyramine Light",
+                                   "select":  "Cholestyramine Light"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "10",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "g",
+                      "dose":  "4",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "colesevelam",
+                                   "select":  "colesevelam"
+                               },
+                      "med3":  {
+                                   "search":  "loperamide",
+                                   "select":  "loperamide"
+                               },
+                      "navigateNext":  true,
+                      "nextSectionLabel":  "Endocrine/Metabolic",
+                      "nextSectionKeywords":  [
+                                                  "endocrine",
+                                                  "metabolic"
+                                              ],
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  }
+              ]
+}

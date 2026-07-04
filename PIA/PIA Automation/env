@@ -1,0 +1,21 @@
+BASE_URL=https://pia-stage-frontend-152128589088.us-east4.run.app/
+
+EMAIL=khurshid.bhuyan@thinkhat.ai
+PASSWORD=123123123
+
+STUDY_NAME=ADHD @ 2
+DOCUMENT_NAME=405-201-00180-Protocol-Amendment-1.2.pdf
+
+XRAY_CLIENT_ID=ABE9BDA4B6864BB1B19419389E18FEE3
+XRAY_CLIENT_SECRET=fff3647c3dd675ae64a1bc8508bf24c228b2d7a424091842f37af471e939061c
+XRAY_BASE_URL=https://xray.cloud.getxray.app/api/v2
+JIRA_PROJECT_KEY=PIA
+XRAY_TEST_EXEC_KEY=PIA-271
+XRAY_TEST_KEY=PIA-167
+
+JIRA_BASE_URL=https://thinkhat.atlassian.net
+JIRA_EMAIL=snigdha.uppula@thinkhat.ai
+JIRA_API_TOKEN=your_jira_api_token
+
+API_BASE_URL=https://pia-stage-api-152128589088.us-east4.run.app
+FIREBASE_API_KEY=AIzaSyCWUzeZ7-Xf8fZCWJULHYDbc7poG4F3_ik

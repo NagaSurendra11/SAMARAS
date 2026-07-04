@@ -1,0 +1,640 @@
+"Key","Summary","IssueType","Status","Priority","Reporter","Assignee","Created","Updated","Labels","Description","TestType","StepNum","StepAction","StepData","StepExpectedResult"
+"PIA-143","Verify Back to Studies Navigation","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 12:02:11 pm","13/5/2026, 12:02:11 pm","","Validate user can return to Studies page","Manual","1","1.Open Study Detail page
+2.Click Back to Studies
+3.Verify Studies page opens","Existing study detail page","User redirected back to Studies listing"
+"PIA-151","Verify Current Published Version card","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 12:09:18 pm","13/5/2026, 12:09:18 pm","","Validate default message in Current Published Version card","Manual","1","1.Open Study Detail page
+2.Stay on Overview tab
+3.Observe Current Published Version card
+4.Verify ""No published version yet"" message is displayed","New Study","""No published version yet"" message with clock icon displayed"
+"PIA-113","Verify New Study button visibility for Admin","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 11:35:39 am","13/5/2026, 11:35:39 am","","Validate New Study button is visible for admin users","Manual","1","1.Login as Admin user
+2.Navigate to Studies page
+3.Observe top-right corner
+4.Verify New Study button is visible","Admin role","Purple ""New Study"" button is visible at top-right"
+"PIA-115","Verify login fails with invalid password","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 11:38:00 am","13/5/2026, 11:38:00 am","","Validate system behaviour for incorrect password","Manual","1","Enter valid email
+Enter invalid password
+Click Sign In button","Email: [testuser@company.com|mailto:testuser@company.com]
+Password: Wrong@123","User should not be logged in and ""Invalid email or password"" error message should be displayed"
+"PIA-108","Verify Search Bar Visibility","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 11:27:59 am","13/5/2026, 11:27:59 am","","Validate search bar is available on Studies page","Manual","1","1.Open Studies page
+2.Observe top-right section
+3.Verify search input field","Existing studies and documents available","Search bar displayed with placeholder text"
+"PIA-130","Verify study creation entry is logged","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 11:49:55 am","13/5/2026, 11:49:55 am","","Validate audit entry generation when a study is created","Manual","1","Create a new study
+Open Audit Log","study_create","Audit entry with action badge ""study_create"" is displayed with correct details"
+"PIA-144","Verify sidebar links visible for all users","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:02:18 pm","13/5/2026, 12:02:18 pm","","Validate sidebar navigation links that should be visible for every logged-in user","Manual","1","Login to the PIA application with valid credentials
+Observe the left sidebar navigation menu","Valid user credentials
+[khurshid.bhuyan@thinkhat.ai|mailto:khurshid.bhuyan@thinkhat.ai]
+password: 123123123","User should able to see:
+Dashboard link
+Studies
+Documents
+Job Monitor/Ingestion
+Chat/Ask Pia"
+"PIA-148","Verify DETAIL column readability","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 12:07:35 pm","13/5/2026, 12:07:35 pm","","Validate that DETAIL column shows human-readable key:value pairs","Manual","1","Open Audit Log
+Review DETAIL column entries","Any audit entry","DETAIL column displays formatted readable values instead of raw JSON"
+"PIA-129","Verify placeholders are displayed correctly","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 11:49:38 am","13/5/2026, 11:49:38 am","","Validate placeholder text for email and password fields","Manual","1","Observe Email field
+Observe Password field","Email  Place holder : [you@company.com|mailto:you@company.com]
+Password Placeholder: Password","Email placeholder displays ""you@company.com"" and password placeholder is displayed correctly"
+"PIA-120","Verify New Study button hidden for unauthorized users","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 11:41:31 am","13/5/2026, 11:41:32 am","","Validate non-admin users cannot create studies","Manual","1","1.Login as non-admin user
+2.Navigate to Studies page
+3.Observe top-right corner
+4.Verify New Study button is not visible","Non-admin role","New Study button is not visible"
+"PIA-139","Verify default study status is set to Draft","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 11:59:45 am","13/5/2026, 11:59:45 am","","Ensure newly created studies are assigned Draft status by default","Manual","1","1.Create a new study
+2.Open Study Detail page
+3.Observe study status badge
+4.Verify status shows DRAFT","New Study","DRAFT status badge displayed at top"
+"PIA-147","Verify tabs display","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 12:07:04 pm","13/5/2026, 12:07:04 pm","","Validate Study Detail page shows all required tabs","Manual","1","1.Open Study Detail page
+2.Observe tabs section
+3.Verify Overview tab is visible
+4.Verify Referance Manual Tab is Visible
+5.Verify Process Maps Tab is Visible
+6.Verify Amendments tab is visible
+7.Verify Members tab is visible
+8.Verify Audit Log tab is visible","N/A","Tabs displayed: Overview, Amendments, Members, Audit Log"
+"PIA-141","Verify query action entry is logged","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 12:01:02 pm","13/5/2026, 12:01:02 pm","","Validate audit entry generation for every chat question asked","Manual","","","",""
+"PIA-137","Verify all left navigation menu items, user credentials, and sign out button are displayed ","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 11:58:13 am","13/5/2026, 11:58:13 am","","Validate visibility of all left navigation menu items, logged-in user credentials, and sign out button on the Dashboard page","Manual","1","Login to the PIA application with valid credentials
+Observe the left navigation menu section
+Observe the logged-in user details section at the bottom left","Email: [testuser@company.com|mailto:testuser@company.com]
+Password: Test@123","Sidebar should display
+Platform Workspace dropdown
+Overview menu
+Studies menu
+Ask Pia menu
+Documents menu
+Ingestion menu is displayed
+Invites menu
+Sites menu
+Users menu
+Logged-in user credentials/details
+Sign out button is displayed successfully"
+"PIA-136","Verify successful study creation","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 11:57:29 am","13/5/2026, 11:57:29 am","","Validate study creation with valid details","Manual","1","1.Click New Study button
+2.Enter Study Name
+3.Select Organization
+4.Enter Protocol Number
+5.Enter Phase
+6.Enter Sponsor
+7.Enter Description
+8.Click Create Study
+9.Verify Study Detail page opens","QA Test Study, TEST-001, Phase 1/2, Test Sponsor","Study created successfully and redirected to Study Detail page"
+"PIA-134","Verify Dashboard page is displayed after successful Login","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 11:55:00 am","13/5/2026, 11:55:00 am","","Validate that the Dashboard/Overview page loads successfully after login","Manual","1","Login to the PIA application with valid credentials","[Email:khurshid.bhuyan@thinkhat.ai|mailto:Email:khurshid.bhuyan@thinkhat.ai]
+password: 123123123","Dashboard/Overview page should load successfully with all sections visible"
+"PIA-124","Verify Audit Log tab accessibility","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 11:46:24 am","13/5/2026, 11:46:25 am","","Validate that the Audit Log tab is visible and accessible from Study Detail page","Manual","1","Navigate to Study Detail page
+Click on Audit Log tab","Valid study record","Audit Log tab opens successfully without errors"
+"PIA-122","Verify Create Study form opens","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 11:44:22 am","13/5/2026, 11:44:23 am","","Validate clicking New Study opens study creation form","Manual","1","1.Navigate to Studies page
+2.Click New Study button
+3.Observe study creation form
+4.Verify form opens above study cards","N/A","Study creation form appears above study cards"
+"PIA-121","Verify study status badge changes from DRAFT to ACTIVE after publishing.","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 11:43:24 am","13/5/2026, 11:43:24 am","","Ensure that the study status badge displayed at the top-right of the study header updates correctly after successful publishing.","Manual","1","Publish the draft successfully.
+Observe the study status badge in the top-right corner of the study header.","Published study draft.","The study status badge should change from ""DRAFT"" to ""ACTIVE"".
+""DRAFT"" badge should appear in gray before publishing.
+""ACTIVE"" badge should appear in green after publishing."
+"PIA-109","Verify Filter Button Visibility","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 11:30:50 am","13/5/2026, 11:30:50 am","","Validate Filter button appears on Studies page","Manual","1","1.Open Studies page
+2.Observe top-right controls
+3.Verify Filter button","Studies page loaded successfully","Filter button displayed beside New Study"
+"PIA-123","Verify validation for empty password field","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 11:45:21 am","13/5/2026, 11:45:21 am","","Validate mandatory validation for password field","Manual","1","Enter valid email
+Leave password field empty
+Click Sign In button","Email:[khurshid.bhuyan@thinkhat.ai|mailto:khurshid.bhuyan@thinkhat.ai]","User should not be logged in and ""Please fill in this field."" validation message should be displayed for the Password field"
+"PIA-116","Verify New Study button visibility for Sponsor Admin","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 11:38:05 am","13/5/2026, 11:38:06 am","","Validate New Study button is visible for sponsor admin users","Manual","1","1.Login as Sponsor Admin
+2.Navigate to Studies page
+3.Observe top-right corner
+4.Verify New Study button is visible","Sponsor Admin role","Purple ""New Study"" button is visible"
+"PIA-125","Verify mandatory Study Name validation","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 11:46:42 am","13/5/2026, 11:46:42 am","","Validate Study Name field is mandatory","Manual","1","1.Click New Study button
+2.Leave Study Name field empty
+3.Enter remaining fields
+4.Click Create Study
+5.Verify validation error message appears
+6.Verify study is not created","Empty Study Name","Validation error displayed and study not created"
+"PIA-153","Verify theme toggle icons are displayed at the bottom of the sidebar","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:11:06 pm","13/5/2026, 12:11:06 pm","","Validate visibility of theme/light-dark mode toggle icons in the sidebar footer","Manual","1","Login to the PIA application with valid credentials
+Observe the bottom section of the left sidebar","Valid user credentials
+[khurshid.bhuyan@thinkhat.ai|mailto:khurshid.bhuyan@thinkhat.ai]
+password: 123123123","Theme toggle icons/settings icons should be displayed successfully at the bottom of the sidebar"
+"PIA-105","Verify PIA login page is displayed successfully","Test","To Do","Medium","Santhoshini Gandham","Unassigned","12/5/2026, 1:59:59 pm","12/5/2026, 2:00:00 pm","","Validate that the PIA login page loads with all required UI elements","Manual","1","Open the PIA application URL","URL: [https://pia-frontend-152128589088.us-east4.run.app|https://pia-frontend-152128589088.us-east4.run.app]","Login page is displayed successfully with title, subtitle, email field, password field, and Sign In button"
+"PIA-138","Verify version publish entry is logged","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 11:59:34 am","13/5/2026, 11:59:34 am","","Validate audit entry generation when a draft version is published","Manual","1","Publish draft version
+Open Audit Log","version_publish","Audit entry with ""version_publish"" action appears successfully"
+"PIA-135","Verify workspace name is displayed","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 11:56:37 am","13/5/2026, 11:56:37 am","","Validate workspace information visibility on Dashboard","Manual","1","Observe Dashboard header section","Workspace Name: Khurshid's workspace","Workspace name should be displayed successfully on the Dashboard page"
+"PIA-110","Verify password field accepts password input","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 11:32:47 am","13/5/2026, 11:32:47 am","","Validate that user can enter password in the password field","Manual","1","Click Password field
+Enter password","Test@123","Password is entered successfully and displayed in masked format"
+"PIA-142","Verify query action entry is logged","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 12:02:04 pm","13/5/2026, 12:02:04 pm","","Validate audit entry generation for every chat question asked","Manual","1","Ask a question in chat
+Open Audit Log","query","Audit entry for query action is displayed"
+"PIA-127","Verify all fields are available in Create Study form","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 11:48:38 am","13/5/2026, 11:48:39 am","","Validate presence of all required fields","Manual","1","1.Click New Study button
+2.Observe Study Name field
+3.Observe Organization field
+4.Observe Protocol Number field
+5.Observe Phase field
+6.Observe Sponsor field
+7.Observe Description field","N/A","Fields displayed: Study Name, Organization, Protocol Number, Phase, Sponsor, Description"
+"PIA-145","Verify sidebar links visible for Admin/Sponsor users","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:04:09 pm","13/5/2026, 12:04:09 pm","","Validate sidebar navigation links visibility only for Admin/Sponsor users","Manual","1","Login with Admin/Sponsor role credentials 2. Observe the sidebar navigation menu","Admin/Sponsor credentials","Upload link
+Invites link
+Dashboard link
+Studies
+Documents
+Job Monitor/Ingestion
+Chat/Ask Pia
+The Upload/invites links are additionally visible only for  Admin/Sponsor"
+"PIA-104","Verify Publish button functionality after all documents are marked READY.","Test","To Do","Medium","Pavani Guvvala","Unassigned","12/5/2026, 1:20:11 pm","12/5/2026, 1:20:13 pm","","Ensure that the Publish (green button) becomes enabled and successfully publishes the documents once all uploaded documents display READY status with green badges.","Manual","1","Login to application
+Click Studies from left sidebar
+Select existing create study
+Select New Draft > Enter draft name & Click on Crate
+Draft created
+Select & open draft
+Upload all required documents.
+Wait until all documents display READY status with green badges.
+Click on the Publish button(display in green colour).","Valid document set uploaded successfully","All documents display READY status with green badges.
+Publish button is enabled.
+User is able to click Publish successfully.
+Documents are published without errors.
+Success confirmation message is displayed"
+"PIA-128","Verify Audit Log table structure","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 11:48:45 am","13/5/2026, 11:48:45 am","","Validate that Audit Log table displays required columns","Manual","1","Open Audit Log tab
+Observe table headers","NA","Table displays TIME, ACTION, ROLE, and DETAIL columns"
+"PIA-118","Verify validation for empty email field","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 11:39:46 am","13/5/2026, 11:39:46 am","","Validate mandatory validation for email field","Manual","1","Leave email field empty
+Enter password
+Click Sign In button","Password: Test@123","User should not be logged in and ""Please fill in this field."" validation message should be displayed for the Email field"
+"PIA-117","Verify browser confirmation dialog appears before publishing the draft.","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 11:39:06 am","13/5/2026, 11:39:06 am","","Ensure that a confirmation dialog is displayed when the user clicks Publish, informing that publishing will create a new version and make it active.","Manual","1","Navigate to the document publishing page.
+Ensure all documents are in READY status.
+Click on the Publish button.","Valid READY status documents.","A browser confirmation dialog should appear.
+Dialog message should display:
+""Publish this draft? This creates a new version and makes it active.""
+User should be provided with confirmation options such as Confirm/Cancel."
+"PIA-132","Verify document upload entry is logged","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 11:53:19 am","13/5/2026, 11:53:19 am","","Validate audit entry generation for every uploaded document","Manual","1","Upload one or more documents
+Open Audit Log","document_upload","Separate audit entry is created for each uploaded document"
+"PIA-131","Verify Organization dropdown behavior for Platform Admin","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 11:51:11 am","13/5/2026, 11:51:11 am","","Validate Organization dropdown is editable for platform admin","Manual","1","1.Login as Platform Admin
+2.Click New Study
+3.Observe Organization dropdown
+4.Click Organization dropdown
+5.Verify dropdown is editable","Platform Admin role","Organization dropdown is enabled and selectable"
+"PIA-149","Verify sidebar links visible for Platform Admin users","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:08:36 pm","13/5/2026, 12:08:36 pm","","Validate sidebar navigation links visibility only  for Platform Admin users","Manual","1","Login with Platform Admin role credentials
+Observe the sidebar navigation menu","Platform Admin credentials","Organizations link
+Users
+Dashboard link
+Studies
+Documents
+Job Monitor/Ingestion
+Chat/Ask Pia ""
+The Organization/Users links is visible only for Platform admins and along with all the other links"
+"PIA-133","Verify Organization field behavior for Sponsor Admin","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 11:53:33 am","13/5/2026, 11:53:33 am","","Validate Organization is fixed for sponsor admin","Manual","1","1.Login as Sponsor Admin
+2.Click New Study
+3.Observe Organization field
+4.Verify field is fixed/read-only","Sponsor Admin role","Organization field is fixed/read-only"
+"PIA-119","Confirmation dialog is displayed after clicking the Publish button.","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 11:40:58 am","13/5/2026, 11:40:58 am","","Ensure that after confirming the publish action by clicking OK, the draft is published successfully and all related UI sections are updated accordingly.","Manual","1","Navigate to the document publishing page.
+Ensure all documents are in READY status.
+Click on the Publish button.
+In the confirmation dialog, click OK.","Valid draft containing READY status documents.","The draft card should disappear from the Drafts section.
+The ""Current Published Version"" section should be updated.
+""v1 PUBLISHED"" should be displayed with a green badge.
+Published timestamp should be visible.
+Document count should display as ""N docs"".
+A document table should display all documents with their statuses.
+A blue Chat button should be visible.
+The Drafts section should display:
+""No drafts""
+""Create a new draft to start working on changes"""
+"PIA-152","Verify ROLE column accuracy","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 12:10:37 pm","13/5/2026, 12:10:37 pm","","Validate that ROLE column displays correct user role at action time","Manual","1","Perform actions using different roles
+Verify Audit Log","Admin/User roles","Correct role is displayed for each audit entry"
+"PIA-106","Verify Studies navigation","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 11:23:25 am","13/5/2026, 11:23:25 am","","Validate that the user can navigate to the Studies page from the left sidebar","Manual","1","1.Launch the application
+2.Login with valid Admin/Sponsor credentials
+3.Wait for dashboard to load
+4.Click Studies from the left sidebar
+5.Verify Studies page is displayed","Valid Admin/Sponsor account","Studies page opens successfully
+with study cards displayed in tabular/list layout"
+"PIA-140","Verify Sign out functionality works successfully","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:00:52 pm","13/5/2026, 12:00:52 pm","","Validate that user can log out successfully from the application","Manual","1","Click Sign out button/profile logout option","Logged-in user session","User should be logged out successfully and redirected to Login page"
+"PIA-111","Verify Study Cards Layout","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 11:33:29 am","13/5/2026, 11:33:30 am","","Validate study cards show required information","Manual","1","1.Navigate to Studies page
+2.Wait for study cards to load
+3.Observe all displayed study cards
+4.Verify Study Name is visible
+5.Verify Status Badge is visible
+6.Verify Protocol Number is visible
+7.Verify Phase is visible
+8.Verify Sponsor is visible","Existing studies","Each card shows Study Name, Status Badge, Protocol Number, Phase, and Sponsor"
+"PIA-107","Verify email field accepts valid email input","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 11:23:27 am","13/5/2026, 11:26:53 am","","Validate that user can enter email in the email field","Manual","1","Click Email field
+Enter valid email address","[testuser@company.com|mailto:testuser@company.com]","Email is entered successfully in the email field"
+"PIA-126","Verify validation for invalid email format","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 11:47:36 am","13/5/2026, 11:47:36 am","","Validate email format validation functionality","Manual","1","Enter invalid email format
+Enter password
+Click Sign In button","Email: [testuser.com|http://testuser.com]
+Password: Test@123","User should not be logged in and validation message ""Please include an '@' in the email address. '[testuser.com|http://testuser.com]' is missing an '@'."" should be displayed"
+"PIA-112","Verify successful login with valid credentials","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 11:34:22 am","13/5/2026, 11:34:22 am","","Validate that user can log in successfully using valid credentials","Manual","1","Enter valid email
+Enter valid password
+Click Sign In button","Email: [khurshid.bhuyan@thinkhat.ai|mailto:khurshid.bhuyan@thinkhat.ai]
+Password: 123123123","User is redirected to the Dashboard page successfully"
+"PIA-150","Verify Test in Chat button remains disabled while documents are not READY","Test","To Do","Medium","shiva kumari","Unassigned","13/5/2026, 12:08:51 pm","13/5/2026, 12:08:51 pm","","Ensure chat testing cannot start until document processing completes","Manual","1","Launch the application
+Login with valid Admin/Sponsor credentials
+Wait for dashboard to load
+Click Studies from the left sidebar
+Select & click existing study
+Create/open a draft.
+Upload documents.
+Observe document processing state before completion.","Documents with Processing/In Progress status","""Test in Chat"" button remains grayed out and unclickable until all documents become READY"
+"PIA-114","Verify Sign In button shows loading state","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 11:35:58 am","13/5/2026, 11:35:58 am","","Validate loading state functionality during login processing","Manual","1","Enter valid credentials
+Click Sign In button","Valid credentials
+""Email: [khurshid.bhuyan@thinkhat.ai|mailto:khurshid.bhuyan@thinkhat.ai]
+Password: 123123123""","Sign In button displays ""Signing in..."" while processing"
+"PIA-146","Verify study edit icon visibility","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 12:04:43 pm","13/5/2026, 12:04:43 pm","","Validate edit icon appears beside study title","Manual","1","1.Open Study Detail page
+2.Observe study title section
+3.Verify pencil/edit icon","Existing study with editable permissions","Edit icon displayed beside study name"
+"PIA-200","Verify published version is displayed in the Overview tab","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:56:59 pm","13/5/2026, 12:57:00 pm","","Validate Active Version Banner visibility after publishing the draft","Manual","1","Publish the draft
+Navigate to the Overview tab
+Observe the ActiveVersionBanner section","Published draft version","Overview tab should display ""v2 PUBLISHED"" with the updated document set"
+"PIA-179","Verify user can create a draft successfully","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:36:46 pm","13/5/2026, 12:36:46 pm","","Validate draft creation functionality with valid inputs","Manual","1","Enter draft title
+Enter change summary
+Click Create Draft","Title: Amendment Update Change
+Summary: Testing document modification","New draft should be created successfully in the Drafts section"
+"PIA-188","Verify remove document confirmation dialog is displayed","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:45:32 pm","13/5/2026, 12:45:32 pm","","Validate remove document confirmation dialog functionality","Manual","1","Click the trash icon next to a document","Existing inherited document","Browser confirmation dialog ""Remove '[filename]' from this draft?"" should be displayed"
+"PIA-183","Verify created draft card is displayed in the Drafts section","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:40:00 pm","13/5/2026, 12:40:00 pm","","Validate visibility of the newly created draft card","Manual","1","Create a new draft
+Observe the Drafts section","Title: Amendment Update","Newly created draft card should be displayed successfully in the Drafts section"
+"PIA-167","Chat Questions Answers & Citation validation","Test","To Do","Medium","shiva kumari","Unassigned","13/5/2026, 12:20:57 pm","13/5/2026, 2:40:30 pm","","","Cucumber","","","",""
+"PIA-194","Verify Chat page dropdown auto-selection when navigating through sidebar.","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 12:52:57 pm","13/5/2026, 12:52:57 pm","","Ensure that the Chat page loads correct default values and dynamic dropdown selections when the user accesses Chat from the left sidebar.","Manual","1","Click Chat from the left sidebar.
+Select a study from the first dropdown in the top-right section of the chat area.
+Observe the Version dropdown.
+Observe the Document dropdown.
+Observe the Strategy dropdown.","Published study with available versions and documents.","User should successfully navigate to the Chat page.
+Study dropdown should display the selected study name.
+Version dropdown should briefly display ""Loading versions..."" and then auto-select ""v1 Published"".
+Document dropdown should briefly display ""Loading documents..."" and then auto-select ""All Documents"".
+Strategy dropdown should display ""Hybrid (RAG + KG)"" as the default selected value."
+"PIA-162","Verify feedback icons are displayed below AI responses","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:17:18 pm","13/5/2026, 12:17:18 pm","","Validate visibility of thumbs up and thumbs down feedback icons below AI responses","Manual","1","Open any chat conversation with at least one AI response
+Observe below the AI response message","Existing AI response","Thumbs up and thumbs down icons should be displayed below the AI response"
+"PIA-198","Verify draft can be published successfully","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:55:28 pm","13/5/2026, 12:55:28 pm","","Validate draft publishing functionality","Manual","1","Click Publish button","Draft with READY document","Draft should be published successfully"
+"PIA-189","Verify Delete button availability","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 12:47:00 pm","13/5/2026, 12:47:00 pm","","Validate Delete button is active","Manual","1","1.Expand Initial version draft
+2.Observe Delete button
+3.Verify Delete button is enabled","N/A","Delete button visible and enabled in red color"
+"PIA-197","Verify browse file upload","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 12:55:00 pm","13/5/2026, 12:55:00 pm","","Validate user can upload files using browse option","Manual","1","1.Expand Initial version draft
+2.Click browse files link
+3.Select supported files
+4.Click Open
+5.Verify files appear in staging area","Protocol PDF and User Manual PDF","Files selected successfully"
+"PIA-170","Validate dislike feedback functionality","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:23:03 pm","13/5/2026, 12:23:03 pm","","Verify thumbs down feedback panel opens automatically","Manual","1","Ask a new question to generate a fresh AI response
+Click thumbs down icon","New AI response","Thumbs down icon should turn red
+Feedback panel should expand automatically"
+"PIA-193","Verify uploaded document status changes to READY","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:52:25 pm","13/5/2026, 12:52:25 pm","","Validate uploaded document processing completion","Manual","1","Wait for uploaded document processing","Uploaded replacement file","Uploaded document status should change to READY successfully"
+"PIA-182","""Verify upload supported formats text PDF, DOCX, DOC, PNG, JPG, TIFF""","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 12:39:29 pm","13/5/2026, 12:39:29 pm","","Validate supported file types and size information","Manual","1","1.Expand Initial version draft
+2.Observe upload sub-text
+3.Verify supported file formats are displayed
+4.Verify max file size is displayed","N/A","Text displays PDF, DOCX, DOC, PNG, JPG, TIFF — max 500 MB — multiple files"
+"PIA-172","Verify dislike feedback panel fields are displayed","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:25:18 pm","13/5/2026, 12:25:18 pm","","Validate visibility of dislike feedback form fields","Manual","1","Click thumbs down icon
+Observe the feedback panel","New AI response","""What went wrong? (optional)"" header is displayed
+Tags are displayed: Inaccurate, Incomplete, Wrong citation, Hallucination, Bad formatting, Off topic, Outdated
+""Additional comments..."" text area is displayed
+""What should the correct answer be?"" text area is displayed
+Submit button is displayed"
+"PIA-157","Verify all significant actions are captured","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 12:13:46 pm","13/5/2026, 12:13:46 pm","","Validate no significant action is missed in audit tracking","Manual","1","Perform multiple actions sequentially
+Verify Audit Log entries","study_create, document_upload, version_publish, query","All performed actions appear in Audit Log without missing entries"
+"PIA-196","Verify Chat page layout and UI components.","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 12:54:35 pm","13/5/2026, 1:03:25 pm","","Ensure that the Chat page displays all required layout sections and UI elements correctly","Manual","1","Navigate to the Chat page.
+Observe the page layout and available UI components.
+Click the sidebar collapse/expand icon.","Valid published study with chat access.","Left sidebar should display a list of past chat sessions.
+A blue ""+ New Chat"" button should be visible in the sidebar.
+Center section should display the chat conversation/message area.
+Chat input box should appear at the bottom with placeholder text:
+""Ask a question about the protocol...""
+Sidebar should collapse and expand successfully using the icon button.
+UI layout should remain responsive and aligned properly."
+"PIA-187","Verify disabled action buttons before processing","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 12:44:38 pm","13/5/2026, 12:44:39 pm","","Validate Test in Chat and Publish buttons are disabled initially","Manual","1","1.Expand Initial version draft
+2.Observe Test in Chat button
+3.Observe Publish button
+4.Verify both buttons are disabled","No uploaded documents","Test in Chat and Publish buttons are grayed out"
+"PIA-190","Validate remove document functionality","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:47:38 pm","13/5/2026, 12:48:10 pm","","Verify document is removed successfully from the draft","Manual","1","Click OK on the confirmation dialog","Existing inherited document","Selected document should be removed successfully from the draft table"
+"PIA-180","Verify upload area UI","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 12:37:36 pm","13/5/2026, 12:37:36 pm","","Validate dashed-border upload area is displayed correctly","Manual","1","1.Expand Initial version draft
+2.Scroll to upload section
+3.Observe dashed-border upload area
+4.Verify upload instructions are visible","N/A","Upload area with drag-drop message displayed"
+"PIA-178","Verify New Draft button is displayed in the Drafts section","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:35:14 pm","13/5/2026, 12:35:14 pm","","Validate visibility of the + New Draft button in the Drafts section header","Manual","1","Navigate to Studies
+Open an existing study
+Scroll to the Drafts section
+4.Observe the Drafts section header","Existing study","New Draft button should be displayed successfully in the Drafts section header"
+"PIA-154","Verify default draft section display","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 12:11:27 pm","13/5/2026, 12:11:27 pm","","Validate Initial version draft is created automatically","Manual","1","1.Open Study Detail page
+2.Stay on Overview tab
+3.Observe Drafts section
+4.Verify Initial version draft exists
+5.Verify draft shows 0 docs","New Study","Draft section displayed with Draft badge and document count"
+"PIA-169","Verify draft accordion expansion","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 12:22:26 pm","13/5/2026, 12:22:27 pm","","Validate Initial version row expands on click","Manual","1","1.Open Study Detail page
+2.Click Initial version row
+3.Verify accordion expands successfully","Initial version draft","Accordion expands successfully"
+"PIA-160","Verify audit entries ordering","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 12:14:57 pm","13/5/2026, 12:14:57 pm","","Validate latest audit entries appear in correct chronological order","Manual","1","Perform actions
+Observe audit entry sequence","Multiple actions","Latest action appears at top or based on defined sorting logic"
+"PIA-165","Verify feedback icons are grayed out by default","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:19:40 pm","13/5/2026, 12:19:40 pm","","Validate default state of feedback icons","Manual","1","Open any chat conversation with at least one AI response
+Observe feedback icons","Existing AI response","Thumbs up and thumbs down icons should appear grayed out by default"
+"PIA-155","Verify timestamp correctness","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 12:11:40 pm","13/5/2026, 12:11:40 pm","","Validate that timestamps match performed action times","Manual","1","Perform action
+Compare system time with audit entry time","Any action","Timestamp is accurate and correctly formatted"
+"PIA-158","Verify Settings button is displayed at the bottom of the sidebar","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:13:47 pm","13/5/2026, 12:13:47 pm","","Validate visibility of the Settings button in the sidebar footer section","Manual","1","Login to the PIA application with valid credentials
+Observe the bottom section of the left sidebar","Valid user credentials
+[khurshid.bhuyan@thinkhat.ai|mailto:khurshid.bhuyan@thinkhat.ai]
+password: 123123123","Settings button/icon should be displayed successfully at the bottom of the sidebar"
+"PIA-192","Verify replacement file can be uploaded successfully","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:50:54 pm","13/5/2026, 12:50:54 pm","","Validate replacement document upload functionality in draft","Manual","1","Upload a replacement file using the upload area","Valid replacement document file","Replacement file should be uploaded successfully into the draft"
+"PIA-191","Verify dropdown pre-selection values in Chat page when accessed through Method A.","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 12:50:19 pm","13/5/2026, 12:50:20 pm","","Ensure that all dropdown fields are automatically pre-filled with the correct default values when the user navigates to the Chat page from the Study Detail page using the Chat button.","Manual","1","1.Navigate to the Study Detail page.
+Click the blue Chat button from the published version banner.
+Observe the dropdown selections on the Chat page.","Published study with available chat configuration.","Study dropdown should be pre-filled with the selected study name.
+Version dropdown should display ""v1 Published"".
+Document dropdown should display ""All Documents"".
+Strategy dropdown should display ""Hybrid (RAG + KG)""."
+"PIA-203","Verify staging area display","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 1:01:49 pm","13/5/2026, 1:01:49 pm","","Validate uploaded files appear in staging area","Manual","1","1.Upload multiple files
+2.Observe staging area
+3.Verify filenames are displayed
+4.Verify type dropdown is displayed
+5.Verify remove button is displayed","Protocol PDF and User Manual PDF","Both files displayed with filename, type dropdown, and remove button"
+"PIA-163","Verify draft date display","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 12:18:19 pm","13/5/2026, 12:18:19 pm","","Validate created/updated date appears for draft","Manual","1","1.Open Drafts section
+2.Observe right-side date field","Study draft with created/updated date","Draft date displayed correctly"
+"PIA-175","Verify correct draft version is selected in version dropdown","Test","To Do","Medium","shiva kumari","Unassigned","13/5/2026, 12:27:55 pm","13/5/2026, 12:27:55 pm","","Ensure chat session is linked to the selected draft and not published content","Manual","1","Launch the application
+Login with valid Admin/Sponsor credentials
+Wait for dashboard to load
+Click Studies from the left sidebar
+Select & click existing study
+Create/open a draft.
+Upload documents.
+Documents are ready
+Click ""Test in Chat""
+Observe the version dropdown in chat page.","Draft title: ""Version 2 Draft""","Version dropdown displays ""Draft: Version 2 Draft"" as the active source."
+"PIA-171","Verify editable draft title","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 12:24:18 pm","13/5/2026, 12:24:18 pm","","Validate pencil icon allows editing draft title","Manual","1","1.Expand Initial version draft
+2.Click pencil icon
+3.Edit draft title
+4.Save changes
+5.Verify updated title is displayed","Initial version","Draft title becomes editable"
+"PIA-156","Verify application theme changes successfully using theme toggle","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:12:33 pm","13/5/2026, 12:12:33 pm","","Validate light and dark theme switching functionality","Manual","1","Login to the PIA application
+Click the theme toggle icon at the bottom of the sidebar
+Observe the application theme change","Valid user credentials
+[khurshid.bhuyan@thinkhat.ai|mailto:khurshid.bhuyan@thinkhat.ai]
+password: 123123123","Application theme should switch successfully between dark mode and light mode"
+"PIA-159","Verify Draft count display","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 12:13:54 pm","13/5/2026, 12:13:55 pm","","Validate draft count appears correctly","Manual","1","1.Open Overview tab
+2.Observe Drafts section
+3.Verify draft count","Study containing multiple drafts","Draft count displayed beside Drafts label"
+"PIA-184","Verify empty document table","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 12:41:28 pm","13/5/2026, 12:41:28 pm","","Validate document table structure before upload","Manual","1","1.Expand Initial version draft
+2.Observe DOCUMENTS table
+3.Verify columns are displayed correctly","N/A","Empty table with columns: Filename, Type, Status, RAG, KG, Actions"
+"PIA-181","Verify Create Draft button is disabled when Title field is empty","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:38:13 pm","13/5/2026, 12:38:13 pm","","Validate mandatory validation behaviour for the Title field in draft creation form","Manual","1","Leave the Title field empty
+Enter Change Summary
+Observe the Create Draft button","Summary: Testing document modification","Create Draft button should remain disabled when the Title field is empty"
+"PIA-166","Verify New Draft button","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 12:20:33 pm","13/5/2026, 12:20:33 pm","","Validate New Draft button availability","Manual","1","1.Open Study Detail page
+2.Observe Overview tab
+3.Verify + New Draft button is visible","N/A","Purple ""+ New Draft"" button displayed"
+"PIA-176","Verify feedback rating can be removed successfully","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:28:04 pm","13/5/2026, 12:28:04 pm","","Validate toggle-off functionality for feedback ratings","Manual","1","Click the active green/red thumb icon again","Existing saved feedback","Feedback rating should be removed and both icons should return to gray state"
+"PIA-173","Verify change summary placeholder (Brief change description)","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 12:26:22 pm","13/5/2026, 12:26:22 pm","","Validate default change summary placeholder","Manual","1","1.Expand Initial version draft
+2.Observe change summary section
+3.Verify placeholder text is displayed as 'Brief change description'","N/A","""No change summary — click to add"" displayed in gray italic text"
+"PIA-164","Verify navigation to Chat page from Study Detail page using Chat button.","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 12:18:47 pm","13/5/2026, 12:18:47 pm","","Ensure that clicking the blue Chat button from the published version banner redirects the user to the Chat page successfully.","Manual","1","Navigate to the Study Detail page.
+Locate the blue Chat button on the published version banner.
+Click the Chat button.","Published study with active Chat option.","User should be redirected to the Chat page successfully.
+Chat interface should load without errors.
+Selected study context should be available in the Chat page."
+"PIA-168","Verify thumbs up feedback can be submitted successfully","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:21:15 pm","13/5/2026, 12:21:15 pm","","Validate like feedback submission functionality","Manual","1","Click thumbs up icon
+Click the speech bubble icon
+Select tags
+Click Submit","Tags: Accurate, Well cited, Good format","Thumbs up icon should turn green
+Feedback panel should open successfully
+Selected tags should be saved successfully"
+"PIA-161","Verify Audit Log refresh behavior","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 12:17:07 pm","13/5/2026, 12:17:08 pm","","Validate newly performed actions appear without delay","Manual","1","Perform action
+Refresh/open Audit Log","Any action","New audit entry appears immediately or after refresh"
+"PIA-195","Verify tooltip on disabled buttons","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 12:53:16 pm","13/5/2026, 12:53:16 pm","","Validate tooltip appears on disabled action buttons","Manual","1","1.Hover over Test in Chat button
+2.Observe tooltip message
+3.Hover over Publish button
+4.Verify tooltip text is displayed","N/A","Tooltip displays ""All documents must be READY before testing/publishing"""
+"PIA-186","Verify all documents from v1 are inherited automatically into the draft","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:43:59 pm","13/5/2026, 12:43:59 pm","","Validate automatic inheritance of v1 documents into the draft","Manual","1","Expand the created draft
+Observe draft documents table","Existing study v1 documents","All documents from v1 should be displayed automatically in the draft"
+"PIA-202","Verify Test in Chat button is enabled when all draft documents are READY","Test","To Do","Medium","shiva kumari","Unassigned","13/5/2026, 1:00:22 pm","13/5/2026, 1:00:22 pm","","Ensure admins can access chat testing only after all documents in the draft are processed successfully","Manual","1","Launch the application
+Login with valid Admin/Sponsor credentials
+Wait for dashboard to load
+Click Studies from the left sidebar
+Select & click existing study
+Create/open a draft.
+Upload documents.
+Wait until all document badges show READY (green).
+Observe test chat button","Draft containing READY documents","""Test in Chat"" button is active and clickable (not grayed out)."
+"PIA-201","Verify Drafts section is empty after publishing","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:58:54 pm","13/5/2026, 12:58:54 pm","","Validate Drafts section behavior after successful publish","Manual","1","Publish the draft
+Scroll to the Drafts section","Published draft","Drafts section should be empty after successful publishing"
+"PIA-199","Verify drag-and-drop upload","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 12:56:44 pm","13/5/2026, 12:56:44 pm","","Validate drag-and-drop upload functionality","Manual","1","1.Open local file explorer
+2.Select supported files
+3.Drag files to upload area
+4.Drop files into upload box
+5.Verify files appear in staging area","Multiple supported files","Files appear in staging area"
+"PIA-174","Verify dislike feedback can be submitted successfully","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:26:41 pm","13/5/2026, 12:26:41 pm","","Validate dislike feedback submission functionality","Manual","1","Select one or more tags
+Enter comments
+Click Submit","Tags: Inaccurate, Incomplete Comments: Response is missing expected details","Selected tags should highlight in red
+Feedback should be submitted successfully
+Feedback panel should close after submission"
+"PIA-185","Verify created draft can be expanded","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:41:48 pm","13/5/2026, 12:41:48 pm","","Validate expand/collapse functionality of draft card","Manual","1","Click on the created draft card","Draft Title: Amendment Update","Draft card should expand successfully and display inherited documents"
+"PIA-177","Verify feedback state persists after page reload","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 12:29:18 pm","13/5/2026, 12:29:18 pm","","Validate persistence of saved feedback after refresh and reopening the chat","Manual","1","Reload the page
+Open the same chat session from the left sidebar
+Observe feedback icons","Existing saved feedback","Previously submitted feedback icons should retain their saved green/red state"
+"PIA-233","Verify study version rollback works successfully","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 1:28:39 pm","13/5/2026, 1:28:40 pm","","Validate rollback functionality for published versions","Manual","1","Click OK on the rollback confirmation dialog","v1 published version","v1 should display as ""Published"" with green badge in the Active Version Banner
+v2 should display as ""Superseded"" with amber badge in Version History
+Chat against the study should use v1’s document set"
+"PIA-211","Verify published version is displayed in the Overview tab","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 1:10:14 pm","13/5/2026, 1:10:14 pm","","Validate Active Version Banner visibility after publishing the draft","Manual","1","Publish the draft
+Navigate to the Overview tab
+Observe the ActiveVersionBanner section","Published draft version","Overview tab should display ""v2 PUBLISHED"" with the updated document set"
+"PIA-214","Verify User Manual type selection","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 1:12:29 pm","13/5/2026, 1:12:29 pm","","Validate User Manual type can be assigned","Manual","1","1.Upload files
+2.Click type dropdown
+3.Select User Manual
+4.Verify selection is applied","User Manual PDF","File type updated successfully"
+"PIA-208","Verify document type dropdown options","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 1:08:43 pm","13/5/2026, 1:08:43 pm","","Validate all document type options are available","Manual","1","1.Upload files
+2.Click document type dropdown
+3.Verify Protocol option is visible
+4.Verify User Manual option is visible
+5.Verify Lab Manual option is visible
+6.Verify CRF option is visible","Uploaded file","Options available: Protocol, User Manual, Lab Manual, CRF, Other"
+"PIA-235","Verify streaming response generation in chat answers.","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 1:29:44 pm","13/5/2026, 1:29:44 pm","","Ensure the chat system displays responses progressively in streaming mode during answer generation.","Manual","1","Navigate to the Chat page.
+Enter a valid protocol-related question.
+Press Enter or click the send arrow button.
+Observe the response generation behavior.","Any valid study-related question.","Response should generate progressively in real time.
+Text should appear word-by-word or line-by-line during generation.
+Loading/streaming behavior should continue until the complete answer is displayed.
+UI should remain responsive during streaming.
+Final response should render completely without truncation or formatting issues."
+"PIA-207","Verify previous version is marked as Superseded","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 1:08:35 pm","13/5/2026, 1:08:36 pm","","Validate previous version status after publishing a new version","Manual","1","Publish the draft
+Open Version History section
+Observe v1 version details","Existing v1 version","v1 should display ""Superseded"" with an amber badge and Rollback button"
+"PIA-217","Verify cross-document RAG search using User Manual content.","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 1:14:40 pm","13/5/2026, 1:14:40 pm","","Ensure the chat system retrieves data from documents outside the protocol, specifically from the User Manual document.","Manual","1","Navigate to the Chat page.
+Enter the question:
+""What is the endpoint IRT technical support phone number for United States and United Kingdom?""
+Press Enter or click the send arrow button.","""What is the endpoint IRT technical support phone number for United States and United Kingdom?""","System should return:
+United States: 877-810-4786 or +1-415-970-5546
+United Kingdom: 0800-014-8130
+Response should indicate the data is retrieved from the User Manual document.
+System should not display:
+""I couldn't find relevant context""
+Cross-document search should function successfully."
+"PIA-228","Verify superseded versions are displayed in Version History","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 1:24:52 pm","13/5/2026, 1:24:53 pm","","Validate visibility of superseded versions in Version History section","Manual","1","Expand the Version History section
+Observe listed versions","Existing published versions","Superseded versions such as ""v1 Superseded"" with amber badge should be displayed successfully"
+"PIA-224","Verify interconnected dropdown behavior in Chat page","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 1:17:38 pm","13/5/2026, 1:17:38 pm","","Ensure all dropdowns are interconnected and reload dependent values correctly when selections are changed.","Manual","1","Navigate to the Chat page.
+Select a study from the Study dropdown.
+Observe the Version dropdown loading behavior.
+Select a different version.
+Observe the Document dropdown loading behavior.
+Change the Study selection again.
+Verify all dependent dropdowns refresh accordingly.","Multiple studies with multiple published versions and documents.","1.Selecting a study should reload available versions.
+Version dropdown should briefly display ""Loading versions..."".
+Selecting a version should reload available documents.
+Document dropdown should briefly display ""Loading documents..."".
+Default values should auto-select after loading completes.
+Strategy dropdown should remain populated correctly.
+Dropdown selections should update without UI issues or stale data."
+"PIA-230","Verify version details are displayed in Version History","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 1:26:17 pm","13/5/2026, 1:26:17 pm","","Validate visibility of version details in Version History rows","Manual","1","Expand the Version History section
+Observe version details row","Existing published versions","Each version row should display version number, status badge, document count, change summary, date, and Rollback button"
+"PIA-229","Verify document rows added to table","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 1:25:12 pm","13/5/2026, 1:25:12 pm","","Validate uploaded documents appear in DOCUMENTS table","Manual","1","1.Upload documents
+2.Observe DOCUMENTS table
+3.Verify uploaded documents are listed","Uploaded files","Two document rows displayed in table"
+"PIA-247","Verify KG skipped progress text","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 1:50:35 pm","13/5/2026, 1:50:35 pm","","Validate progress text indicates KG skipped","Manual","1","1.Upload non-protocol document
+2.Observe progress text
+3.Verify KG skipped message appears","User Manual PDF","Progress text shows ""KG skipped (non-protocol)"""
+"PIA-231","Verify UPLOADED status","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 1:26:57 pm","13/5/2026, 1:26:57 pm","","Validate initial upload status badge","Manual","1","1.Upload documents
+2.Observe STATUS column
+3.Verify UPLOADED badge is displayed","Uploaded document","Status shows UPLOADED (yellow)"
+"PIA-245","Verify trash icon is displayed for Platform Admin/Sponsor Admin users in Studies page","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 1:49:15 pm","13/5/2026, 1:49:15 pm","","Validate red trash icon is visible on study cards only for Admin/Sponsor Admin users","Manual","1","1.Navigate to sidebar → Studies
+2.Find study card
+3.Verify trash icon visibility on study card","Admin/Sponsor Admin user","Red trash icon displayed successfully for Admin/Sponsor Admin users on study cards"
+"PIA-246","Verify complete warning message display in Delete Study confirmation popup","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 1:50:31 pm","13/5/2026, 1:50:31 pm","","Validate complete warning message and confirmation details are displayed correctly before permanently deleting a study","Manual","1","1.Navigate to Studies page
+2.Click trash icon for study record
+3.Verify Delete Study confirmation popup content","Study record","Confirmation popup displayed with message: ""Permanently delete study?"" ""This will remove all documents, vectors, knowledge graph data, and chat history for (Study name).  This action cannot be undone."" Type the study name to confirm: (Study name)"
+"PIA-234","Verify PARSING status","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 1:28:40 pm","13/5/2026, 1:28:40 pm","","Validate parsing status updates in real-time","Manual","1","1.Upload documents
+2.Observe STATUS column
+3.Verify PARSING badge appears automatically","Uploaded document","Status changes to PARSING (yellow) without page refresh"
+"PIA-223","Verify auto Protocol selection for single file","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 1:17:06 pm","13/5/2026, 1:17:06 pm","","Validate single uploaded file defaults to Protocol","Manual","1","1.Upload only one file
+2.Observe assigned document type
+3.Verify file auto-selects as Protocol","One PDF file","File type auto-selected as Protocol"
+"PIA-212","Verify Protocol type selection","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 1:10:47 pm","13/5/2026, 1:10:47 pm","","Validate Protocol type can be assigned to a file","Manual","1","1.Upload files
+2.Click type dropdown for protocol file
+3.Select Protocol
+4.Verify Protocol tag is highlighted","Protocol document","File type updated to Protocol with indigo highlight"
+"PIA-226","Verify Upload Documents button","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 1:21:05 pm","13/5/2026, 1:21:06 pm","","Validate upload button count reflects selected files","Manual","1","1.Upload files
+2.Observe Upload button text
+3.Verify count matches selected files","2 selected files","Button label displays ""Upload 2 Documents"""
+"PIA-205","Verify Version History section is displayed after publishing","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 1:06:33 pm","13/5/2026, 1:06:33 pm","","Validate Version History section visibility after publish","Manual","1","Publish the draft
+Scroll to the bottom of the page
+Expand Version History section if collapsed","Published draft","Version History section should be displayed successfully"
+"PIA-222","Verify chat session management functionality in the Chat page.","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 1:16:37 pm","13/5/2026, 1:16:37 pm","","Ensure users can create, access, reload, and delete chat sessions successfully from the left sidebar.","Manual","1","Navigate to the Chat page.
+Ask a question and verify it appears in the current session.
+Click the ""+ New Chat"" button.
+Ask a new question in the new session.
+Click any previous session from the sidebar.
+Hover over a session item.
+Click the trash icon to delete the session","Multiple chat questions and sessions.","New questions should be added to the currently active session.
+Clicking ""+ New Chat"" should start a fresh conversation session.
+Previous chat sessions should appear in the left sidebar.
+Clicking a past session should reload:
+Previous messages
+Saved feedback/history
+Hovering over a session should display a trash/delete icon.
+Clicking the trash icon should delete the selected session successfully.
+Deleted sessions should no longer appear in the sidebar."
+"PIA-219","Verify single Protocol restriction","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 1:15:23 pm","13/5/2026, 1:15:23 pm","","Validate only one document can remain Protocol at a time","Manual","1","1.Upload multiple files
+2.Select Protocol for first file
+3.Select Protocol for second file
+4.Verify first file changes to Other automatically","Two uploaded files","Previous Protocol document automatically changes to Other"
+"PIA-216","Verify RAG text search response for inclusion criteria.","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 1:13:32 pm","13/5/2026, 1:13:32 pm","","Ensure the chat system retrieves inclusion criteria information correctly from study documents using RAG search.","Manual","1","Navigate to the Chat page.
+Enter the question:
+""What are the inclusion criteria for this study?""
+Press Enter or click the send arrow button.","""What are the inclusion criteria for this study?""","System should return a numbered list of inclusion criteria.
+Response should include details such as:
+Age requirements (50+ years)
+Health status
+Consent requirements
+Response should be relevant and properly formatted."
+"PIA-215","Verify Version History section is displayed after publishing","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 1:13:03 pm","13/5/2026, 1:13:03 pm","","Validate Version History section visibility after publish","Manual","1","Publish the draft
+Scroll to the bottom of the page
+Expand Version History section if collapsed","Published draft","Version History section should be displayed successfully"
+"PIA-240","Verify READY status","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 1:40:10 pm","13/5/2026, 1:40:10 pm","","Validate final READY status appears","Manual","1","1.Wait for processing completion
+2.Observe STATUS column
+3.Verify READY badge appears in green","Uploaded document","Status changes to READY (green)"
+"PIA-249","Verify Delete Study button is enabled only after entering correct study name","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 1:52:54 pm","13/5/2026, 1:52:54 pm","","Validate Delete Study button remains disabled for empty or incorrect study name and becomes enabled only after entering the exact study name in confirmation popup","Manual","1","1.Navigate to Studies page
+2.Click trash icon for study record
+3.Verify Delete Study popup
+4.Leave study name field empty or enter incorrect value
+5.Verify Delete Study button is disabled
+6.Enter exact study name
+7.Verify Delete Study button is enabled","Study Name: Test 2 siva","Delete Study button remains disabled for empty/incorrect study name and becomes enabled only after entering the exact study name correctly"
+"PIA-238","Verify CHUNKED status","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 1:36:23 pm","13/5/2026, 1:36:24 pm","","Validate chunked status appears correctly","Manual","1","1.Wait for chunking completion
+2.Observe STATUS column
+3.Verify CHUNKED badge appears","Uploaded document","Status changes to CHUNKED (yellow)"
+"PIA-213","Verify Drafts section is empty after publishing","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 1:11:42 pm","13/5/2026, 1:11:42 pm","","Validate Drafts section behaviour after successful publish","Manual","1","Publish the draft
+Scroll to the Drafts section","Published draft","Drafts section should be empty after successful publishing"
+"PIA-242","Verify KG completion for protocol document","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 1:44:59 pm","13/5/2026, 1:44:59 pm","","Validate KG checkmark appears for protocol file","Manual","1","1.Upload protocol document
+2.Wait for KG completion
+3.Observe KG column
+4.Verify green checkmark appears","Protocol PDF","Green checkmark displayed in KG column"
+"PIA-210","Verify KG structured data response for study arms and participant counts.","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 1:09:38 pm","13/5/2026, 1:09:38 pm","","Ensure the chat system retrieves and displays structured study arm data correctly using KG search.","Manual","1","Navigate to the Chat page.
+Enter the question:
+""What are the study arms and how many participants are in each?""
+Press Enter or click the send arrow button.","""What are the study arms and how many participants are in each?""","System should return a structured/table response containing 8 study arms.
+Response should include:
+Part 1: 5 arms with 100 participants each = 500 total
+Part 2: 3 arms with 50 participants each = 150 total
+Grand total: 650 participants
+Response should load without errors."
+"PIA-248","Verify real-time updates without refresh","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 1:52:15 pm","13/5/2026, 1:52:15 pm","","Validate status updates occur dynamically","Manual","1","1.Upload documents
+2.Start processing
+[3.Do|http://3.Do] not refresh browser
+4.Observe automatic status updates
+5.Verify progress changes in real time","Uploaded documents","Status and progress update automatically without manual refresh"
+"PIA-227","Verify successful upload banner","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 1:23:12 pm","13/5/2026, 1:23:12 pm","","Validate success message after upload","Manual","1","1.Upload valid files
+2.Click Upload Documents
+3.Wait for upload completion
+4.Verify green success banner appears","2 valid files","Green success banner displayed: ""Uploaded 2 documents"""
+"PIA-220","Verify unremoved document content questions still function correctly after other documents are removed.","Test","To Do","Medium","shiva kumari","Unassigned","13/5/2026, 1:15:28 pm","13/5/2026, 1:15:28 pm","","Ensure available documents continue to provide valid responses in chat testing","Manual","1","Remove any document from draft.
+Keep other documents in READY state.
+Click ""Test in Chat"".
+Ask a valid question related from existed documents..","Example protocol question: ""What is the patient screening procedure?""","Chat provides accurate response based on available protocol documents."
+"PIA-225","Verify Version History section can be expanded successfully","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 1:20:16 pm","13/5/2026, 1:20:16 pm","","Validate Version History section expand/collapse functionality","Manual","1","Navigate to Study Detail → Overview tab
+Scroll past the ActiveVersionBanner and Drafts section
+Locate the Version History section
+Click the chevron/header to expand","Study with v1 and v2 published versions","Version History section should expand successfully and display superseded versions"
+"PIA-250","Verify Delete Study popup is closed using cross icon or Cancel button","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 1:54:14 pm","13/5/2026, 1:54:15 pm","","Validate Delete Study confirmation popup closes without deleting the study when user clicks cross icon or Cancel button","Manual","1","1.Navigate to Studies page
+2.Click trash icon for study record
+3.Verify Delete Study confirmation popup
+4.Click cross icon or Cancel button","Study record","Delete Study popup closes successfully and study record remains unchanged"
+"PIA-243","Verify RAG completion for non-protocol document","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 1:47:00 pm","13/5/2026, 1:47:01 pm","","Validate RAG checkmark appears for user manual","Manual","1","1.Upload User Manual document
+2.Wait for processing completion
+3.Observe RAG column
+4.Verify green checkmark appears","User Manual PDF","Green checkmark displayed in RAG column"
+"PIA-244","Verify KG skipped for non-protocol document","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 1:48:44 pm","13/5/2026, 1:48:44 pm","","Validate KG is skipped for non-protocol documents","Manual","1","1.Upload User Manual document
+2.Wait for processing completion
+3.Observe KG column
+4.Verify n/a is displayed","User Manual PDF","KG column shows ""n/a"""
+"PIA-241","Verify RAG completion for protocol document","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 1:42:51 pm","13/5/2026, 1:42:51 pm","","Validate RAG checkmark appears for protocol file","Manual","1","1.Upload protocol document
+2.Wait for processing completion
+3.Observe RAG column
+4.Verify green checkmark appears","Protocol PDF","Green checkmark displayed in RAG column"
+"PIA-239","Verify RAG and KG progress","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 1:38:14 pm","13/5/2026, 1:38:14 pm","","Validate RAG and KG progress text updates","Manual","1","1.Upload protocol document
+2.Observe progress text section
+3.Verify pages count appears
+4.Verify chunks count appears
+5.Verify vectors count appears
+6.Verify entities count appears","Protocol document","Progress text updates with pages, chunks, vectors, entities information"
+"PIA-218","Verify previous version is marked as Superseded after publishing new version","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 1:15:18 pm","13/5/2026, 1:15:18 pm","","Validate previous version status after publishing a new version","Manual","1","Publish the draft
+Open Version History section
+Observe v1 version details","Existing v1 version","v1 should display ""Superseded"" with an amber badge and Rollback button"
+"PIA-237","Verify CHUNKING status","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 1:32:48 pm","13/5/2026, 1:32:48 pm","","Validate chunking status updates","Manual","1","1.Wait for chunking process
+2.Observe STATUS column
+3.Verify CHUNKING badge appears","Uploaded document","Status changes to CHUNKING (yellow)"
+"PIA-236","Verify PARSED status","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 1:31:03 pm","13/5/2026, 1:31:03 pm","","Validate parsed status appears correctly","Manual","1","1.Wait for parsing completion
+2.Observe STATUS column
+3.Verify PARSED badge appears","Uploaded document","Status changes to PARSED (yellow)"
+"PIA-204","Verify navigation to Chat page from Test in Chat","Test","To Do","Medium","shiva kumari","Unassigned","13/5/2026, 1:05:52 pm","16/5/2026, 11:20:45 pm","","Ensure clicking Test in Chat opens the chat interface with the selected draft version","Manual","1","Launch the application
+Login with valid Admin/Sponsor credentials
+Wait for dashboard to load
+Click Studies from the left sidebar
+Select & click existing study
+Create/open a draft.
+Upload documents.
+Wait until all document badges show READY (green).
+Click on Test chat","Draft title: ""Clinical Protocol Draft""","User is redirected to the Chat page and the version dropdown displays ""Draft: Clinical Protocol Draft""."
+"PIA-232","Verify rollback confirmation dialog is displayed","Test","To Do","Medium","Santhoshini Gandham","Unassigned","13/5/2026, 1:27:27 pm","13/5/2026, 1:27:27 pm","","Validate rollback confirmation dialog functionality","Manual","1","Expand the Version History section
+Click Rollback next to v1","v1 published version","Browser confirmation dialog ""Rollback to version 1? This creates a new published version with the same documents."" should be displayed"
+"PIA-209","Verify removed document content is not available in draft chat","Test","To Do","Medium","shiva kumari","Unassigned","13/5/2026, 1:08:52 pm","13/5/2026, 1:08:52 pm","","Ensure removed documents are excluded from chat responses during draft testing","Manual","1","Open an existing draft.
+Remove the user manual document from the draft.
+Ensure remaining documents are READY.
+Click ""Test in Chat"".
+Ask: ""What is the endpoint IRT support phone number?""","Question: ""What is the endpoint IRT support phone number?""","Chat responds with ""I couldn't find relevant context"" or equivalent no-context response because the related document was removed."
+"PIA-206","Verify remove file option","Test","To Do","Medium","Dinesh Veeranki","Unassigned","13/5/2026, 1:06:54 pm","13/5/2026, 1:06:54 pm","","Validate X button removes selected file","Manual","1","1.Upload files
+2.Click X button beside one file
+3.Verify selected file is removed","Uploaded file","Selected file removed from staging area"
+"PIA-221","Verify citation badges and PDF source viewer functionality in chat responses.","Test","To Do","Medium","Pavani Guvvala","Unassigned","13/5/2026, 1:15:39 pm","13/5/2026, 1:15:39 pm","","Ensure that citations are displayed correctly within chat responses and that clicking citation badges opens the related PDF source viewer with navigation controls.","Manual","1","Navigate to the Chat page.
+Ask a question that returns citation-supported responses.
+Observe the citation badges in the response.
+Verify the Sources section below the answer.
+Click a blue citation badge.
+Observe the PDF viewer functionality.","Question containing protocol/document-related information.","Chat response should contain citation references such as [1], [2], [3].
+Citation references should appear as blue clickable badges.
+Some citations may appear as gray badges, which is expected behavior.
+A ""Sources"" section should appear below the response.
+Sources section should display:
+Section name
+Page number
+Clicking a blue citation badge should open the PDF viewer on the right side.
+PDF viewer should open the referenced page correctly.
+PDF viewer should contain:
+Left/right page navigation arrows
+Zoom in/out controls
+PDF viewer should function without UI or loading issues"

@@ -1,0 +1,19 @@
+{
+  "name": "pia-playwright-js",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:report": "playwright test --reporter=junit",
+    "generate:allure": "allure generate reports/allure-results -o reports/allure-html --clean",
+    "report:allure": "allure open reports/allure-html",
+    "upload:xray": "node utils/xray_uploader.js",
+    "report": "allure serve reports/allure-results"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.0",
+    "allure-commandline": "^2.29.0",
+    "allure-playwright": "^3.0.0",
+    "dotenv": "^16.6.1"
+  }
+}

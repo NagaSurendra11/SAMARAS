@@ -1,0 +1,343 @@
+{
+  "info": {
+    "_postman_id": "c7a1e2f0-0000-4000-9000-craife000001",
+    "name": "MIA",
+    "description": "All APIs used by the CRAI frontend (crai-fe). Generated from source on 2026-06-05.\n\n**Auth:** Most orie.ai backend endpoints use HTTP Basic Auth (collection-level, via {{api_username}}/{{api_password}}). Session-create and validate endpoints send NO auth (matching frontend behavior) — auth is explicitly disabled on those requests.\n\n**WebSockets (test separately — not importable as collection requests):**\n- wss://demo.orie.ai/api/ai/v1/crai-poc/ws/{{session_id}} — CRAI POC agent: real-time voice-agent ↔ form sync\n- wss://demo.orie.ai/api/ai/v1/mia/ws/{{session_id}} — MIA inline widget: streaming chat/validation\nUse Postman's 'New > WebSocket' request type with a session_id obtained from the session-create endpoints.\n\n**Happy-path order:** Get Questionnaire → Create Session → (WS) → Validate Questions → OTP Start/Check → Submit Consent → Submit Questionnaire Response.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "basic",
+    "basic": [
+      { "key": "username", "value": "{{api_username}}", "type": "string" },
+      { "key": "password", "value": "{{api_password}}", "type": "string" }
+    ]
+  },
+  "variable": [
+    { "key": "session_id", "value": "" },
+    { "key": "patient_sha", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "Core Backend (orie.ai)",
+      "item": [
+        {
+          "name": "Get Questionnaire (Render Form)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/{{form_route}}/{{tenant_id}}/crai/render/{{form_id}}",
+              "host": ["{{base_url}}"],
+              "path": ["{{form_route}}", "{{tenant_id}}", "crai", "render", "{{form_id}}"]
+            },
+            "description": "Fetches the FHIR questionnaire definition the patient fills in. Called when the Questionnaire screen loads.\n\nAuth: Basic (inherited).\nSource: form.service.js → GET_QUESTIONNAIRE"
+          }
+        },
+        {
+          "name": "Create CRAI POC Session",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code === 200 || pm.response.code === 201) {",
+                  "  const json = pm.response.json();",
+                  "  if (json.session_id) {",
+                  "    pm.collectionVariables.set('session_id', json.session_id);",
+                  "    console.log('session_id saved:', json.session_id);",
+                  "  }",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"form_id\": \"{{form_id}}\",\n  \"agent_name\": \"Test Agent\",\n  \"patient_name\": \"Test Patient\",\n  \"date_of_birth\": \"1990-01-01\",\n  \"patient_gender\": \"male\",\n  \"selected_language\": \"en\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/crai-poc/{{tenant_id}}/session",
+              "host": ["{{base_url}}"],
+              "path": ["crai-poc", "{{tenant_id}}", "session"]
+            },
+            "description": "Creates an AI session on the CRAI POC backend before opening the voice/chat agent. Returns { session_id, questionnaire_response }; session_id is used for the /v1/crai-poc/ws WebSocket.\n\nOptional body fields: form_url, form, agent_code, prompt, mode, service_config.\n\nAuth: NONE (matches frontend).\nSource: form.service.js → createSession\n\nTest script auto-saves session_id to collection variable."
+          }
+        },
+        {
+          "name": "Create MIA Session",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code === 200 || pm.response.code === 201) {",
+                  "  const json = pm.response.json();",
+                  "  if (json.session_id) {",
+                  "    pm.collectionVariables.set('session_id', json.session_id);",
+                  "    console.log('session_id saved:', json.session_id);",
+                  "  }",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"form_id\": \"{{form_id}}\",\n  \"patient_name\": \"Test Patient\",\n  \"date_of_birth\": \"1990-01-01\",\n  \"patient_gender\": \"male\",\n  \"agent_name\": \"MIA\",\n  \"selected_language\": \"en\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/mia/{{tenant_id}}/session",
+              "host": ["{{base_url}}"],
+              "path": ["mia", "{{tenant_id}}", "session"]
+            },
+            "description": "Starts a MIA (Medical Intake Assistant) session for the inline MIA widget. Returns { session_id }; pairs with the /v1/mia/ws WebSocket. Pass session_id in the body to resume an existing session.\n\nOptional body fields: session_id, form_url, mode, service_config.\n\nAuth: NONE (matches frontend).\nSource: form.service.js → createMiaSession\n\nTest script auto-saves session_id to collection variable."
+          }
+        },
+        {
+          "name": "Create MIA Daily (WebRTC) Session",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"form_id\": \"{{form_id}}\",\n  \"patient_name\": \"Test Patient\",\n  \"date_of_birth\": \"1990-01-01\",\n  \"patient_gender\": \"male\",\n  \"agent_name\": \"MIA\",\n  \"selected_language\": \"en\",\n  \"enable_tools\": true\n}"
+            },
+            "url": {
+              "raw": "{{webrtc_base}}/v1/mia-webrtc/{{tenant_id}}/daily/session",
+              "host": ["{{webrtc_base}}"],
+              "path": ["v1", "mia-webrtc", "{{tenant_id}}", "daily", "session"]
+            },
+            "description": "Creates a Daily.co WebRTC voice session with MIA. Returns { session_id, room_url, token } — the frontend joins the room via @daily-co/daily-js.\n\nIn the browser this is called as /proxy/mia-webrtc/... and rewritten by the CRA dev proxy (setupProxy.js) to {{webrtc_base}}/v1/mia-webrtc/... — this request hits the target directly.\n\nOptional body fields: session_id, form_url, mode, service_config.\n\nAuth: Basic (inherited).\nSource: form.service.js → createMiaDailySession"
+          }
+        },
+        {
+          "name": "Validate Questions",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"session_id\": \"{{session_id}}\",\n  \"timezone\": \"America/New_York\",\n  \"questions\": [\n    {\n      \"linkId\": \"EXAMPLE_LINK_ID\",\n      \"text\": \"What is your date of birth?\",\n      \"answer\": \"1990-01-01\"\n    }\n  ]\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/mia/{{tenant_id}}/validate",
+              "host": ["{{base_url}}"],
+              "path": ["mia", "{{tenant_id}}", "validate"]
+            },
+            "description": "AI-side validation of answered questions over HTTP (same logic the WebSocket validation uses). Returns isValid, result, linkId, message, etc.\n\nReplace the questions array with real linkIds/answers from the rendered questionnaire.\n\nAuth: NONE (matches frontend).\nSource: form.service.js → validateQuestions"
+          }
+        },
+        {
+          "name": "Get Questionnaire Context (by Session)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/assistants/{{tenant_id}}/get_context/sessionid/{{session_id}}",
+              "host": ["{{base_url}}"],
+              "path": ["assistants", "{{tenant_id}}", "get_context", "sessionid", "{{session_id}}"]
+            },
+            "description": "Retrieves saved conversation/answer context for an existing AI session so the form can resume/prefill.\n\nAuth: Basic (inherited).\nSource: form.service.js → GET_QUESTIONNAIRE_CONTEXT"
+          }
+        },
+        {
+          "name": "Initiate Outbound Call",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"phone_number\": \"+10000000000\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/assistants/{{tenant_id}}/call",
+              "host": ["{{base_url}}"],
+              "path": ["assistants", "{{tenant_id}}", "call"]
+            },
+            "description": "Triggers an outbound voice-agent (Vapi) phone call to the patient. Payload is passed through from the UI — adjust body to match backend contract.\n\n⚠️ Places a real phone call — use a test number.\n\nAuth: Basic (inherited).\nSource: form.service.js → INITIATE_CALL"
+          }
+        },
+        {
+          "name": "Submit Consent (Related Person)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"consent_given\": true,\n  \"related_person\": {\n    \"name\": \"Test Guardian\",\n    \"relationship\": \"parent\"\n  }\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/mia/tenant/{{tenant_id}}/consent/related-person/{{patient_sha}}",
+              "host": ["{{base_url}}"],
+              "path": ["mia", "tenant", "{{tenant_id}}", "consent", "related-person", "{{patient_sha}}"]
+            },
+            "description": "Records consent given by a related person (guardian/caregiver) on behalf of the patient. {{patient_sha}} is the patient/session identifier from earlier in the flow.\n\nAuth: Basic (inherited).\nSource: form.service.js → SUBMIT_CONSENT"
+          }
+        },
+        {
+          "name": "Submit Questionnaire Response",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"resourceType\": \"QuestionnaireResponse\",\n  \"status\": \"completed\",\n  \"item\": []\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/mia/tenant/{{tenant_id}}/submit/{{patient_sha}}",
+              "host": ["{{base_url}}"],
+              "path": ["mia", "tenant", "{{tenant_id}}", "submit", "{{patient_sha}}"]
+            },
+            "description": "Final submission of the patient's completed questionnaire (FHIR QuestionnaireResponse). {{patient_sha}} is the patient/session identifier.\n\nAuth: Basic (inherited).\nSource: form.service.js → SUBMIT_QUESTIONNAIRE_RESPONSE"
+          }
+        }
+      ],
+      "description": "Orie.ai backend APIs (base = {{base_url}}). Mixed auth: Basic on most, none on session-create/validate (matches frontend exactly)."
+    },
+    {
+      "name": "Twilio Verify (OTP)",
+      "item": [
+        {
+          "name": "Start OTP Verification",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "urlencoded",
+              "urlencoded": [
+                { "key": "channel", "value": "sms" },
+                { "key": "locale", "value": "en" },
+                { "key": "to", "value": "{{phone_number}}" }
+              ]
+            },
+            "url": {
+              "raw": "{{twilio_base}}/start-verify",
+              "host": ["{{twilio_base}}"],
+              "path": ["start-verify"]
+            },
+            "description": "Sends an SMS OTP to the patient's phone for identity verification. Twilio serverless function — no auth. Phone number must be E.164 (+1xxxxxxxxxx).\n\n⚠️ Sends a real SMS — use a test number.\n\nSource: form.service.js → startVerifyOTP"
+          }
+        },
+        {
+          "name": "Check OTP Verification",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "urlencoded",
+              "urlencoded": [
+                { "key": "to", "value": "{{phone_number}}" },
+                { "key": "code", "value": "{{otp_code}}" }
+              ]
+            },
+            "url": {
+              "raw": "{{twilio_base}}/check-verify",
+              "host": ["{{twilio_base}}"],
+              "path": ["check-verify"]
+            },
+            "description": "Verifies the OTP code the patient entered. Set {{otp_code}} to the code received via SMS.\n\nSource: form.service.js → checkVerifyOTP"
+          }
+        }
+      ],
+      "description": "Twilio Verify serverless functions used for patient phone verification. Base: https://verify-9433-aubqel.twil.io"
+    },
+    {
+      "name": "External / Demo Screens",
+      "item": [
+        {
+          "name": "RxNorm — Drug Search",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://rxnav.nlm.nih.gov/REST/drugs.json?name=aspirin",
+              "protocol": "https",
+              "host": ["rxnav", "nlm", "nih", "gov"],
+              "path": ["REST", "drugs.json"],
+              "query": [{ "key": "name", "value": "aspirin" }]
+            },
+            "description": "Drug name search/autocomplete (public NIH API, no auth). Used by demo screen RXnormautocomplete.jsx."
+          }
+        },
+        {
+          "name": "RxNorm — RxCUI Lookup",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=aspirin",
+              "protocol": "https",
+              "host": ["rxnav", "nlm", "nih", "gov"],
+              "path": ["REST", "rxcui.json"],
+              "query": [{ "key": "name", "value": "aspirin" }]
+            },
+            "description": "Look up the RxCUI code for a drug name. Public NIH API."
+          }
+        },
+        {
+          "name": "RxNorm — Approximate Term Match",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://rxnav.nlm.nih.gov/REST/approximateTerm.json?term=asprin",
+              "protocol": "https",
+              "host": ["rxnav", "nlm", "nih", "gov"],
+              "path": ["REST", "approximateTerm.json"],
+              "query": [{ "key": "term", "value": "asprin" }]
+            },
+            "description": "Fuzzy/approximate drug name matching (handles typos). Public NIH API."
+          }
+        },
+        {
+          "name": "RxNorm — Display Names List",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://rxnav.nlm.nih.gov/REST/displaynames.json",
+              "protocol": "https",
+              "host": ["rxnav", "nlm", "nih", "gov"],
+              "path": ["REST", "displaynames.json"]
+            },
+            "description": "Full display-name list for client-side autocomplete. Large response. Public NIH API."
+          }
+        },
+        {
+          "name": "Enliv FDB — Drug Allergy Search",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://slicfhir.cloud.enliv.com/api/fdb/searchDrugAllergy?query=penicillin",
+              "protocol": "https",
+              "host": ["slicfhir", "cloud", "enliv", "com"],
+              "path": ["api", "fdb", "searchDrugAllergy"],
+              "query": [{ "key": "query", "value": "penicillin" }]
+            },
+            "description": "Drug-allergy autocomplete backed by First Databank (FDB). Responses use FHIR extension http://enliv.com/fhir/StructureDefinition/drug-allergy-autocomplete. Used by demo screen MedicinesAutocomplete.jsx — verify the exact query param name against the backend if this 4xxs."
+          }
+        }
+      ],
+      "description": "Third-party/public APIs used by demo/POC screens only."
+    }
+  ]
+}

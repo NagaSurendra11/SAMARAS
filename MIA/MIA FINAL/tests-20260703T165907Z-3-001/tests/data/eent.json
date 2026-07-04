@@ -1,0 +1,486 @@
+{
+    "section":  "EENT (Eyes, Ears, Nose \u0026 Throat)",
+    "cases":  [
+                  {
+                      "caseNum":  1,
+                      "name":  "Hearing Loss",
+                      "conditionLabel":  "Hearing Loss",
+                      "scopeAttr":  "data-hearing-loss-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "prednisone",
+                                   "select":  "prednisone"
+                               },
+                      "startDate":  {
+                                        "month":  "January",
+                                        "day":  "11",
+                                        "year":  "2020"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "5",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "methylprednisolone",
+                                   "select":  "methylprednisolone"
+                               },
+                      "med3":  {
+                                   "search":  "Dexamethasone",
+                                   "select":  "Dexamethasone"
+                               },
+                      "observeBelow":  "Tinnitus",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  2,
+                      "name":  "Tinnitus",
+                      "conditionLabel":  "Tinnitus",
+                      "scopeAttr":  "data-tinnitus-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Betahistine bulk",
+                                   "select":  "Betahistine bulk"
+                               },
+                      "startDate":  {
+                                        "month":  "January",
+                                        "day":  "11",
+                                        "year":  "2021"
+                                    },
+                      "doseUnit":  "%",
+                      "dose":  "100",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "Amitriptyline",
+                                   "select":  "Amitriptyline"
+                               },
+                      "med3":  {
+                                   "search":  "Clonazepam",
+                                   "select":  "Clonazepam"
+                               },
+                      "observeBelow":  "Vertigo",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  3,
+                      "name":  "Vertigo",
+                      "conditionLabel":  "Vertigo",
+                      "scopeAttr":  "data-vertigo-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Meclizine",
+                                   "select":  "Meclizine"
+                               },
+                      "startDate":  {
+                                        "month":  "January",
+                                        "day":  "11",
+                                        "year":  "2021"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "25",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "Dimenhydrinate",
+                                   "select":  "Dimenhydrinate"
+                               },
+                      "med3":  {
+                                   "search":  "Prochlorperazine",
+                                   "select":  "Prochlorperazine"
+                               },
+                      "observeBelow":  "Cataracts",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  4,
+                      "name":  "Cataracts",
+                      "conditionLabel":  "Cataracts",
+                      "scopeAttr":  "data-cataracts-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Nevanac",
+                                   "select":  "Nevanac"
+                               },
+                      "startDate":  {
+                                        "month":  "January",
+                                        "day":  "11",
+                                        "year":  "2021"
+                                    },
+                      "doseUnit":  "%",
+                      "dose":  "0.1",
+                      "route":  "Other",
+                      "otherRouteText":  "ophth",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "Vigamox",
+                                   "select":  "Vigamox"
+                               },
+                      "med3":  {
+                                   "search":  "Prednisolone acetate",
+                                   "select":  "Prednisolone acetate"
+                               },
+                      "observeBelow":  "Glasses/Contacts",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  5,
+                      "name":  "Glasses/Contacts",
+                      "conditionLabel":  "Glasses/Contacts",
+                      "scopeAttr":  "data-glasses-scope",
+                      "skipYes":  true,
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Olopatadine",
+                                   "select":  "Olopatadine"
+                               },
+                      "startDate":  {
+                                        "month":  "January",
+                                        "day":  "14",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "%",
+                      "dose":  "0.1",
+                      "route":  "Other",
+                      "otherRouteText":  "opht",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "Systane (PF)",
+                                   "select":  "Systane (PF)"
+                               },
+                      "med3":  {
+                                   "search":  "Vigamox",
+                                   "select":  "Vigamox"
+                               },
+                      "observeBelow":  "Diabetic Retinopathy",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  6,
+                      "name":  "Diabetic Retinopathy",
+                      "conditionLabel":  "Diabetic Retinopathy",
+                      "scopeAttr":  "data-diabetic-retinopathy-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Byooviz",
+                                   "select":  "Byooviz"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "13",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "Other",
+                      "otherDoseUnitText":  "mg/0.05 mL",
+                      "dose":  "0.5",
+                      "route":  "Other",
+                      "otherRouteText":  "vtre",
+                      "frequency":  "Once a month",
+                      "med2":  {
+                                   "search":  "Eylea",
+                                   "select":  "Eylea"
+                               },
+                      "med3":  {
+                                   "search":  "Bevacizumab",
+                                   "select":  "Bevacizumab"
+                               },
+                      "observeBelow":  "Glaucoma",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  7,
+                      "name":  "Glaucoma",
+                      "conditionLabel":  "Glaucoma",
+                      "scopeAttr":  "data-glaucoma-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Latanoprost",
+                                   "select":  "Latanoprost"
+                               },
+                      "startDate":  {
+                                        "month":  "June",
+                                        "day":  "13",
+                                        "year":  "2023"
+                                    },
+                      "doseUnit":  "%",
+                      "dose":  "0.005",
+                      "route":  "Other",
+                      "otherRouteText":  "opht",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "Timolol",
+                                   "select":  "Timolol"
+                               },
+                      "med3":  {
+                                   "search":  "Dorzolamide",
+                                   "select":  "Dorzolamide"
+                               },
+                      "observeBelow":  "Macular Degeneration",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  8,
+                      "name":  "Macular Degeneration",
+                      "conditionLabel":  "Macular Degeneration",
+                      "scopeAttr":  "data-macular-degeneration-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Eylea",
+                                   "select":  "Eylea"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "11",
+                                        "year":  "2023"
+                                    },
+                      "doseUnit":  "Other",
+                      "otherDoseUnitText":  "mg/0.05 mL",
+                      "dose":  "2",
+                      "route":  "Other",
+                      "otherRouteText":  "vtre",
+                      "frequency":  "Once a month",
+                      "med2":  {
+                                   "search":  "Bevacizumab",
+                                   "select":  "Bevacizumab"
+                               },
+                      "med3":  {
+                                   "search":  "Lucentis",
+                                   "select":  "Lucentis"
+                               },
+                      "observeBelow":  "Seasonal Allergies",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  9,
+                      "name":  "Seasonal Allergies",
+                      "conditionLabel":  "Seasonal Allergies",
+                      "scopeAttr":  "data-seasonal-allergies-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "cetirizine",
+                                   "select":  "cetirizine"
+                               },
+                      "startDate":  {
+                                        "month":  "January",
+                                        "day":  "9",
+                                        "year":  "2020"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "5",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "loratadine",
+                                   "select":  "loratadine"
+                               },
+                      "med3":  {
+                                   "search":  "montelukast",
+                                   "select":  "montelukast"
+                               },
+                      "observeBelow":  "Sinus Congestion",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  10,
+                      "name":  "Sinus Congestion",
+                      "conditionLabel":  "Sinus Congestion",
+                      "scopeAttr":  "data-sinus-congestion-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "pseudoephedrine HCl",
+                                   "select":  "pseudoephedrine HCl"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "12",
+                                        "year":  "2023"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "30",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "No Drip Nasal Mist",
+                                   "select":  "No Drip Nasal Mist"
+                               },
+                      "med3":  {
+                                   "search":  "cetirizine",
+                                   "select":  "cetirizine"
+                               },
+                      "observeBelow":  "Recurrent Sinusitis",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  11,
+                      "name":  "Recurrent Sinusitis",
+                      "conditionLabel":  "Recurrent Sinusitis (Infection)",
+                      "scopeAttr":  "data-recurrent-sinusitis-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "prednisone",
+                                   "select":  "prednisone"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "10",
+                                        "year":  "2021"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "5",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "doxycycline hyclate",
+                                   "select":  "doxycycline hyclate"
+                               },
+                      "med3":  {
+                                   "search":  "mometasone",
+                                   "select":  "mometasone"
+                               },
+                      "observeBelow":  "Otosclerosis",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  12,
+                      "name":  "Otosclerosis",
+                      "conditionLabel":  "Otosclerosis (Bone Abnormality)",
+                      "scopeAttr":  "data-otosclerosis-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "risedronate",
+                                   "select":  "risedronate"
+                               },
+                      "startDate":  {
+                                        "month":  "January",
+                                        "day":  "10",
+                                        "year":  "2025"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "5",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "alendronate",
+                                   "select":  "alendronate"
+                               },
+                      "med3":  {
+                                   "search":  "sodium fluoride",
+                                   "select":  "sodium fluoride"
+                               },
+                      "observeBelow":  "Otitis",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  13,
+                      "name":  "Otitis",
+                      "conditionLabel":  "Otitis (Recurrent Ear Infections)",
+                      "scopeAttr":  "data-otitis-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "amoxicillin",
+                                   "select":  "amoxicillin"
+                               },
+                      "startDate":  {
+                                        "month":  "January",
+                                        "day":  "11",
+                                        "year":  "2020"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "500",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "cefdinir",
+                                   "select":  "cefdinir"
+                               },
+                      "med3":  {
+                                   "search":  "acetaminophen",
+                                   "select":  "acetaminophen"
+                               },
+                      "navigateNext":  true,
+                      "nextSectionLabel":  "Pulmonary/Respiratory",
+                      "nextSectionKeywords":  [
+                                                  "pulmonary",
+                                                  "respiratory"
+                                              ],
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  }
+              ]
+}

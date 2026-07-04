@@ -1,0 +1,626 @@
+{
+    "section":  "Cardiovascular",
+    "cases":  [
+                  {
+                      "caseNum":  1,
+                      "name":  "Angina",
+                      "conditionLabel":  "Angina (Unexplained Chest Pain)",
+                      "scopeAttr":  "data-angina-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "nitroglycerin",
+                                   "select":  "nitroglycerin"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "14",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "0.3",
+                      "route":  "Other",
+                      "otherRouteText":  "SL",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "atorvastatin",
+                                   "select":  "atorvastatin"
+                               },
+                      "med3":  {
+                                   "search":  "metoprolol succinate",
+                                   "select":  "metoprolol succinate"
+                               },
+                      "observeBelow":  "Arrythmia",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  2,
+                      "name":  "Arrhythmia",
+                      "conditionLabel":  "Arrythmia (Abnormal Heart Rate/Rhythm)",
+                      "scopeAttr":  "data-arrhythmia-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "metoprolol tartrate",
+                                   "select":  "metoprolol tartrate"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "14",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "50",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "warfarin",
+                                   "select":  "warfarin"
+                               },
+                      "med3":  {
+                                   "search":  "diltiazem HCl",
+                                   "select":  "diltiazem HCl"
+                               },
+                      "observeBelow":  "Blood Clots",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  3,
+                      "name":  "Blood Clots",
+                      "conditionLabel":  "Blood Clots",
+                      "scopeAttr":  "data-blood-clots-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Eliquis",
+                                   "select":  "Eliquis"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "14",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "5",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "Xarelto",
+                                   "select":  "Xarelto"
+                               },
+                      "med3":  {
+                                   "search":  "heparin (porcine)",
+                                   "select":  "heparin (porcine)"
+                               },
+                      "observeBelow":  "Carotid Artery Disease",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  4,
+                      "name":  "Carotid Artery Disease",
+                      "conditionLabel":  "Carotid Artery Disease (CAD)",
+                      "scopeAttr":  "data-cad-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "atorvastatin",
+                                   "select":  "atorvastatin"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "14",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "40",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "rosuvastatin",
+                                   "select":  "rosuvastatin"
+                               },
+                      "med3":  {
+                                   "search":  "simvastatin",
+                                   "select":  "simvastatin"
+                               },
+                      "observeBelow":  "Claudication",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  5,
+                      "name":  "Claudication",
+                      "conditionLabel":  "Claudication (Pain Caused by Low Blood Flow)",
+                      "scopeAttr":  "data-claud-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "cilostazol",
+                                   "select":  "cilostazol"
+                               },
+                      "startDate":  {
+                                        "month":  "May",
+                                        "day":  "7",
+                                        "year":  "2021"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "50",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "clopidogrel",
+                                   "select":  "clopidogrel"
+                               },
+                      "med3":  {
+                                   "search":  "pentoxifylline",
+                                   "select":  "pentoxifylline"
+                               },
+                      "observeBelow":  "Congestive Heart Failure",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  6,
+                      "name":  "Congestive Heart Failure",
+                      "conditionLabel":  "Congestive Heart Failure",
+                      "scopeAttr":  "data-chf-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "furosemide",
+                                   "select":  "furosemide"
+                               },
+                      "startDate":  {
+                                        "month":  "May",
+                                        "day":  "7",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "40",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "spironolactone",
+                                   "select":  "spironolactone"
+                               },
+                      "med3":  {
+                                   "search":  "digoxin",
+                                   "select":  "digoxin"
+                               },
+                      "observeBelow":  "Coronary Artery Disease",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  7,
+                      "name":  "Coronary Artery Disease",
+                      "conditionLabel":  "Coronary Artery Disease",
+                      "scopeAttr":  "data-coad-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "rosuvastatin",
+                                   "select":  "rosuvastatin"
+                               },
+                      "startDate":  {
+                                        "month":  "May",
+                                        "day":  "7",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "5",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "ticagrelor",
+                                   "select":  "ticagrelor"
+                               },
+                      "med3":  {
+                                   "search":  "Effient",
+                                   "select":  "Effient"
+                               },
+                      "observeBelow":  "Peripheral Vascular Disease",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  8,
+                      "name":  "Peripheral Vascular Disease",
+                      "conditionLabel":  "Peripheral Vascular Disease (PAD)",
+                      "scopeAttr":  "data-pad-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "clopidogrel",
+                                   "select":  "clopidogrel"
+                               },
+                      "startDate":  {
+                                        "month":  "May",
+                                        "day":  "7",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "75",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "ramipril",
+                                   "select":  "ramipril"
+                               },
+                      "med3":  {
+                                   "search":  "pentoxifylline",
+                                   "select":  "pentoxifylline"
+                               },
+                      "observeBelow":  "High Cholesterol",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  9,
+                      "name":  "High Cholesterol",
+                      "conditionLabel":  "High Cholesterol (Hyperlipidemia or Hypercholesterolemia)",
+                      "scopeAttr":  "data-hc-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "ezetimibe",
+                                   "select":  "ezetimibe"
+                               },
+                      "startDate":  {
+                                        "month":  "May",
+                                        "day":  "7",
+                                        "year":  "2023"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "10",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "rosuvastatin",
+                                   "select":  "rosuvastatin"
+                               },
+                      "med3":  {
+                                   "search":  "simvastatin",
+                                   "select":  "simvastatin"
+                               },
+                      "observeBelow":  "High Triglycerides",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  10,
+                      "name":  "High Triglycerides",
+                      "conditionLabel":  "High Triglycerides (Hypertriglyceridemia)",
+                      "scopeAttr":  "data-ht-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "niacin",
+                                   "select":  "niacin"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "6",
+                                        "year":  "2023"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "500",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "fenofibrate",
+                                   "select":  "fenofibrate"
+                               },
+                      "med3":  {
+                                   "search":  "icosapent ethyl",
+                                   "select":  "icosapent ethyl"
+                               },
+                      "observeBelow":  "Hypertension",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  11,
+                      "name":  "Hypertension",
+                      "conditionLabel":  "Hypertension (High Blood Pressure)",
+                      "scopeAttr":  "data-htn-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "losartan",
+                                   "select":  "losartan"
+                               },
+                      "startDate":  {
+                                        "month":  "May",
+                                        "day":  "6",
+                                        "year":  "2021"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "50",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "hydrochlorothiazide",
+                                   "select":  "hydrochlorothiazide"
+                               },
+                      "med3":  {
+                                   "search":  "enalapril-hydrochlorothiazide",
+                                   "select":  "enalapril-hydrochlorothiazide"
+                               },
+                      "observeBelow":  "Hypotension",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  12,
+                      "name":  "Hypotension",
+                      "conditionLabel":  "Hypotension (Low Blood Pressure)",
+                      "scopeAttr":  "data-hyp-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "midodrine",
+                                   "select":  "midodrine"
+                               },
+                      "startDate":  {
+                                        "month":  "May",
+                                        "day":  "6",
+                                        "year":  "2021"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "5",
+                      "route":  "Oral",
+                      "frequency":  "Three times a day",
+                      "med2":  {
+                                   "search":  "fludrocortisone",
+                                   "select":  "fludrocortisone"
+                               },
+                      "med3":  {
+                                   "search":  "droxidopa",
+                                   "select":  "droxidopa"
+                               },
+                      "observeBelow":  "Heart Attack",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  13,
+                      "name":  "Heart Attack",
+                      "conditionLabel":  "Heart Attack (Myocardial Infarction)",
+                      "scopeAttr":  "data-ha-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "clopidogrel",
+                                   "select":  "clopidogrel"
+                               },
+                      "startDate":  {
+                                        "month":  "May",
+                                        "day":  "15",
+                                        "year":  "2024"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "75",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "carvedilol",
+                                   "select":  "carvedilol"
+                               },
+                      "med3":  {
+                                   "search":  "ticagrelor",
+                                   "select":  "ticagrelor"
+                               },
+                      "observeBelow":  "Palpitation",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  14,
+                      "name":  "Palpitation",
+                      "conditionLabel":  "Palpitation",
+                      "scopeAttr":  "data-palp-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "propranolol",
+                                   "select":  "propranolol"
+                               },
+                      "startDate":  {
+                                        "month":  "April",
+                                        "day":  "6",
+                                        "year":  "2022"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "80",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "bisoprolol fumarate",
+                                   "select":  "bisoprolol fumarate"
+                               },
+                      "med3":  {
+                                   "search":  "atenolol",
+                                   "select":  "atenolol"
+                               },
+                      "observeBelow":  "CABG",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  15,
+                      "name":  "CABG",
+                      "conditionLabel":  "Coronary Artery Bypass Graft Surgery (CABG)",
+                      "scopeAttr":  "data-cabg-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "warfarin",
+                                   "select":  "warfarin"
+                               },
+                      "startDate":  {
+                                        "month":  "March",
+                                        "day":  "9",
+                                        "year":  "2021"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "4",
+                      "route":  "Oral",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "spironolactone",
+                                   "select":  "spironolactone"
+                               },
+                      "med3":  {
+                                   "search":  "prasugrel HCl",
+                                   "select":  "prasugrel HCl"
+                               },
+                      "observeBelow":  "Thrombophlebitis",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  16,
+                      "name":  "Thrombophlebitis",
+                      "conditionLabel":  "Thrombophlebitis (Blood Clot, Often in Legs)",
+                      "scopeAttr":  "data-tphleb-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "enoxaparin",
+                                   "select":  "enoxaparin"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "5",
+                                        "year":  "2023"
+                                    },
+                      "doseUnit":  "Other",
+                      "otherDoseUnitText":  "mg",
+                      "dose":  "150",
+                      "route":  "Other",
+                      "otherRouteText":  "subcutaneous",
+                      "frequency":  "Once a day",
+                      "med2":  {
+                                   "search":  "dabigatran etexilate",
+                                   "select":  "dabigatran etexilate"
+                               },
+                      "med3":  {
+                                   "search":  "Savaysa",
+                                   "select":  "Savaysa"
+                               },
+                      "observeBelow":  "Deep Vein Thrombosis",
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  },
+                  {
+                      "caseNum":  17,
+                      "name":  "Deep Vein Thrombosis",
+                      "conditionLabel":  "Deep Vein Thrombosis (DVT)",
+                      "scopeAttr":  "data-dvt-scope",
+                      "onset":  {
+                                    "month":  "January",
+                                    "day":  "1",
+                                    "year":  "2020"
+                                },
+                      "med1":  {
+                                   "search":  "Pradaxa",
+                                   "select":  "Pradaxa"
+                               },
+                      "startDate":  {
+                                        "month":  "February",
+                                        "day":  "5",
+                                        "year":  "2023"
+                                    },
+                      "doseUnit":  "mg",
+                      "dose":  "75",
+                      "route":  "Oral",
+                      "frequency":  "Twice a day",
+                      "med2":  {
+                                   "search":  "Lovenox",
+                                   "select":  "Lovenox"
+                               },
+                      "med3":  {
+                                   "search":  "Xarelto",
+                                   "select":  "Xarelto"
+                               },
+                      "navigateNext":  true,
+                      "nextSectionLabel":  "Gastrointestinal",
+                      "nextSectionKeywords":  [
+                                                  "gastrointestinal",
+                                                  "digestive",
+                                                  "gi"
+                                              ],
+                      "step3Answer":  "yes",
+                      "step4Answer":  "yes",
+                      "step5Answer":  null
+                  }
+              ]
+}
